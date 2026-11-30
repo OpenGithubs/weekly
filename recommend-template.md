@@ -4,7 +4,7 @@
 2. **提交推荐内容**：按下方模板填写，在 `recommend/` 目录新建 `<项目名>-<YYYYMMDD>.md`。
 3. **发起 PR**：提交 Pull Request。合并后，推荐内容将被收录，你也将成为开源推荐者，并展示在贡献者名单中。
 
-参考示例：[recommend/firecrawl-20261130.md](recommend/firecrawl-20261130.md)。
+参考示例：[recommend/firecrawl-20261130.md](recommend/firecrawl-20261130.md)
 
 ---
 
