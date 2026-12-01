@@ -1,20 +1,26 @@
 # Github开源项目精选周刊
 
-> 用户最新推荐（更新于2026-12-01,展示近一周开源推荐）
+> 用户最新推荐（仅展示最近一周；按推荐文件日期倒序）
 
 | 日期 | 项目 | 简介 | 详情 |
 | --- | --- | --- | --- |
 | 2026-12-01 | [Folkbench Switch](https://github.com/Folkbench/folkbench) | 管理并切换多家 API 服务配置的开源桌面客户端。 | [查看](recommend/folkbench-20261201.md) |
 | 2026-12-01 | [帧舟 FrameSkiff](https://github.com/hafung/LocalVideoFactory) | 全本地 AI 短视频工作台，支持文案成片、字幕对齐及口播精剪。 | [查看](recommend/FrameSkiff-20261201.md) |
 | 2026-12-01 | [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | 面向 AI Agent 的 Google Trends 校准工具，提供 CLI 与本地 MCP 服务。 | [查看](recommend/google-trends-for-agent-20261201.md) |
+| 2026-12-01 | [轻录 QingLu](https://github.com/jiusi1-cpu/QingLu) | 面向 Android 的离线录屏工具，支持硬件编码、悬浮计时和高光打点。 | [查看](recommend/QingLu-20261201.md) |
+| 2026-12-01 | [Agenterm](https://github.com/Heming9/agenterm) | 远程终端协助工具，让 AI Agent 经对方授权临时连接电脑。 | [查看](recommend/agenterm-20261201.md) |
+| 2026-12-01 | [BrewPage MCP](https://github.com/kochetkov-ma/brewpage-openapi) | 通过 API 或 MCP 发布 HTML、Markdown 等内容并获取分享链接。 | [查看](recommend/brewpage-openapi-20261201.md) |
+| 2026-12-01 | [How to Train Your GPT 中文版](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) | 从零手写并训练 GPT 的中文教程，包含 LoRA、QLoRA 和 DPO 微调专题。 | [查看](recommend/how-to-train-your-gpt-zh-20261201.md) |
+| 2026-12-01 | [Markstream](https://github.com/Simon-He95/markstream-vue) | 支持多框架的流式 Markdown 渲染器，适用于 AI 对话和长回复。 | [查看](recommend/markstream-20261201.md) |
+| 2026-12-01 | [md-to-word](https://github.com/ls-open/md-to-word) | 将 Markdown 确定性排版为 Word 的 Python 引擎，面向论文、报告和公文。 | [查看](recommend/md-to-word-20261201.md) |
 | 2026-11-30 | [Taku OS](https://github.com/Taku-OS/taku-os) | 面向开发与测试的 Android 开源系统 ROM，便于观察 AI 助手跨应用执行任务。 | [查看](recommend/Taku-OS-20261130.md) |
 | 2026-11-30 | [douyin-downloader](https://github.com/jiji262/douyin-downloader) | 面向 AI Agent 的抖音 Skill 与命令行工具。 | [查看](recommend/douyin-downloader-20261130.md) |
 | 2026-11-30 | [Firecrawl](https://github.com/firecrawl/firecrawl) | 将网页搜索、抓取与站点爬取转换为适合 AI 使用的内容。 | [查看](recommend/firecrawl-20261130.md) |
 | 2026-11-30 | [Mimi](https://github.com/yuxino/mimi) | 免费开源的实时翻译字幕工具。 | [查看](recommend/mimi-20261130.md) |
 
-[查看所有用户推荐 →](recommend/README.md)
+[查看全部用户推荐 →](recommend/README.md)
 
-🤝 **欢迎投稿，如何参与推荐** :参考示例：[推荐模板](recommend-template.md)
+🤝 **欢迎投稿，如何参与推荐**：参考[推荐模板](recommend-template.md)，在 `recommend/` 目录提交项目推荐。
 
 ## 期刊内容
 

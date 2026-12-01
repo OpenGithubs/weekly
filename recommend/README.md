@@ -1,24 +1,28 @@
-# 最新项目推荐
+# 项目推荐总列表
 
-按推荐文件名中的日期倒序展示；此处为全量目录，首页展示最新最新一周。
+按推荐文件名中的日期倒序整理全部项目；首页 [`Readme.md`](../Readme.md) 仅展示最近一周的推荐。
 
 🤝 **欢迎投稿，如何参与推荐**
-- 1.Fork 并新建分支：Fork 本仓库，在自己的仓库中新建分支。
-- 2.提交推荐内容：按下方模板填写，在 recommend/ 目录新建 <项目名>-<YYYYMMDD>.md。
-- 3.发起 PR：提交 Pull Request。合并后，推荐内容将被收录，你也将成为开源推荐者，并展示在贡献者名单中。
-
-参考示例模版：[recommend/firecrawl-20261130.md](https://github.com/OpenGithubs/weekly/blob/main/recommend-template.md)
+- Fork 本仓库并新建分支。
+- 按[推荐模板](../recommend-template.md)填写，在 `recommend/` 目录新建 `<项目名>-<YYYYMMDD>.md`。
+- 提交 Pull Request。合并后，推荐内容将被收录。
 
 ## 用户推荐项目列表
 
 | 日期 | 项目 | 项目地址 | 项目简介 | 推荐详情 |
 | --- | --- | --- | --- | --- |
 | 2026-12-01 | Folkbench Switch | [Folkbench/folkbench](https://github.com/Folkbench/folkbench) | 管理多家 API 服务连接配置，并预览后写入 Claude Code、Codex、Gemini CLI 等工具。 | [查看](folkbench-20261201.md) |
-| 2026-12-01 | 帧舟 FrameSkiff | [hafung/LocalVideoFactory](https://github.com/hafung/LocalVideoFactory) | 全本地运行的开源 AI 短视频工作台，支持文案自动配音、字幕对齐、配画面成片及真人口播精剪。 | [查看](FrameSkiff-20261201.md) |
+| 2026-12-01 | 帧舟 FrameSkiff | [hafung/LocalVideoFactory](https://github.com/hafung/LocalVideoFactory) | 全本地 AI 短视频工作台，支持文案自动配音、字幕对齐、配画面成片及真人口播精剪。 | [查看](FrameSkiff-20261201.md) |
 | 2026-12-01 | google-trends-for-agent | [meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | 开源的 Google Trends 校准工具，提供 TypeScript CLI 与本地 MCP 服务。 | [查看](google-trends-for-agent-20261201.md) |
+| 2026-12-01 | 轻录 QingLu | [jiusi1-cpu/QingLu](https://github.com/jiusi1-cpu/QingLu) | Android 离线录屏工具，支持硬件编码、悬浮计时和高光打点。 | [查看](QingLu-20261201.md) |
+| 2026-12-01 | Agenterm | [Heming9/agenterm](https://github.com/Heming9/agenterm) | 远程终端协助工具，可让 AI Agent 经用户授权临时连接对方电脑。 | [查看](agenterm-20261201.md) |
+| 2026-12-01 | BrewPage MCP | [kochetkov-ma/brewpage-openapi](https://github.com/kochetkov-ma/brewpage-openapi) | OpenAPI 规范和 MCP 服务器，用于发布 HTML、Markdown、静态站点、文件和 JSON 并取得分享链接。 | [查看](brewpage-openapi-20261201.md) |
+| 2026-12-01 | How to Train Your GPT 中文版 | [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) | 从零手写并训练 GPT 的中文教程，另含 LoRA、QLoRA、DPO 微调专题。 | [查看](how-to-train-your-gpt-zh-20261201.md) |
+| 2026-12-01 | Markstream | [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstream-vue) | 面向 AI 对话的多框架流式 Markdown 渲染器。 | [查看](markstream-20261201.md) |
+| 2026-12-01 | md-to-word | [ls-open/md-to-word](https://github.com/ls-open/md-to-word) | 纯 Python Markdown 到 Word 确定性排版引擎，适合论文、报告和公文。 | [查看](md-to-word-20261201.md) |
 | 2026-11-30 | Taku OS | [Taku-OS/taku-os](https://github.com/Taku-OS/taku-os) | 基于 Android 的开源系统 ROM，用于开发和测试 AI 助手跨应用执行任务。 | [查看](Taku-OS-20261130.md) |
 | 2026-11-30 | douyin-downloader | [jiji262/douyin-downloader](https://github.com/jiji262/douyin-downloader) | 面向 AI Agent 的抖音 Skill 与命令行工具。 | [查看](douyin-downloader-20261130.md) |
 | 2026-11-30 | Firecrawl | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 网页搜索、抓取与站点爬取工具，可输出适合 AI 应用使用的内容。 | [查看](firecrawl-20261130.md) |
 | 2026-11-30 | Mimi | [yuxino/mimi](https://github.com/yuxino/mimi) | 免费开源的实时翻译字幕工具，可采集电脑或麦克风声音并显示双语字幕。 | [查看](mimi-20261130.md) |
 
-> 新增推荐时，请将对应的 Markdown 文件放在本目录，并按文件名中的日期倒序更新本清单。此处保留全量目录，首页最多展示最新 10 条。
+> 新增推荐时，请将对应的 Markdown 文件放在本目录，并按文件名中的日期倒序更新本清单。首页只保留最近一周的项目。
