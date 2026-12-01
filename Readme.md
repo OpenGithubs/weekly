@@ -1,10 +1,12 @@
 # Github开源项目精选周刊
 
-> 用户最新推荐（最后更新于 2026-12-01）
+> 用户最新推荐（按日期倒序，当前共 7 条）
 
 | 日期 | 项目 | 简介 | 详情 |
 | --- | --- | --- | --- |
 | 2026-12-01 | [Folkbench Switch](https://github.com/Folkbench/folkbench) | 管理并切换多家 API 服务配置的开源桌面客户端。 | [查看](recommend/folkbench-20261201.md) |
+| 2026-12-01 | [帧舟 FrameSkiff](https://github.com/hafung/LocalVideoFactory) | 全本地 AI 短视频工作台，支持文案成片、字幕对齐及口播精剪。 | [查看](recommend/FrameSkiff-20261201.md) |
+| 2026-12-01 | [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | 面向 AI Agent 的 Google Trends 校准工具，提供 CLI 与本地 MCP 服务。 | [查看](recommend/google-trends-for-agent-20261201.md) |
 | 2026-11-30 | [Taku OS](https://github.com/Taku-OS/taku-os) | 面向开发与测试的 Android 开源系统 ROM，便于观察 AI 助手跨应用执行任务。 | [查看](recommend/Taku-OS-20261130.md) |
 | 2026-11-30 | [douyin-downloader](https://github.com/jiji262/douyin-downloader) | 面向 AI Agent 的抖音 Skill 与命令行工具。 | [查看](recommend/douyin-downloader-20261130.md) |
 | 2026-11-30 | [Firecrawl](https://github.com/firecrawl/firecrawl) | 将网页搜索、抓取与站点爬取转换为适合 AI 使用的内容。 | [查看](recommend/firecrawl-20261130.md) |
@@ -17,7 +19,7 @@
 - 2. 提交推荐内容：按下方模板填写，在 `recommend/` 目录新建 `<项目名>-<YYYYMMDD>.md`。
 - 3. 发起 PR：提交 Pull Request。合并后，推荐内容将被收录，你也将成为开源推荐者，并展示在贡献者名单中。
 
-参考示例：[recommend/firecrawl-20261130.md](https://github.com/OpenGithubs/weekly/edit/main/recommend-template.md)
+参考示例：[推荐模板](recommend-template.md)
 
 ## 期刊内容
 
