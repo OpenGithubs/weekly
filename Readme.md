@@ -1,9 +1,10 @@
 # Github开源项目精选周刊
 
-> 用户最新推荐（仅展示最近一周；最后更新2026-12-01）
+> 用户最新推荐（仅展示最近一周；最后更新2026-12-02）
 
 | 日期 | 项目 | 简介 | 详情 |
 | --- | --- | --- | --- |
+| 2026-12-02 | [AVA](https://github.com/antvis/AVA) | AntV 开源的 AI 原生数据分析与可视化框架，为应用和 AI Agent 提供从数据接入到分析、图表生成的完整工作流。 | [查看](recommend/AVA-20261202.md) |
 | 2026-12-01 | [Folkbench Switch](https://github.com/Folkbench/folkbench) | 管理并切换多家 API 服务配置的开源桌面客户端。 | [查看](recommend/folkbench-20261201.md) |
 | 2026-12-01 | [帧舟 FrameSkiff](https://github.com/hafung/LocalVideoFactory) | 全本地 AI 短视频工作台，支持文案成片、字幕对齐及口播精剪。 | [查看](recommend/FrameSkiff-20261201.md) |
 | 2026-12-01 | [google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | 面向 AI Agent 的 Google Trends 校准工具，提供 CLI 与本地 MCP 服务。 | [查看](recommend/google-trends-for-agent-20261201.md) |
