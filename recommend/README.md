@@ -11,6 +11,7 @@
 
 | 日期 | 项目 | 项目地址 | 项目简介 | 推荐详情 |
 | --- | --- | --- | --- | --- |
+| 2026-12-02 | AVA | [antvis/AVA](https://github.com/antvis/AVA) | AntV 开源的 AI 原生数据分析与可视化框架，为应用和 AI Agent 提供从数据接入到分析、图表生成的完整工作流。 | [查看](AVA-20261202.md) |
 | 2026-12-01 | Folkbench Switch | [Folkbench/folkbench](https://github.com/Folkbench/folkbench) | 管理多家 API 服务连接配置，并预览后写入 Claude Code、Codex、Gemini CLI 等工具。 | [查看](folkbench-20261201.md) |
 | 2026-12-01 | 帧舟 FrameSkiff | [hafung/LocalVideoFactory](https://github.com/hafung/LocalVideoFactory) | 全本地 AI 短视频工作台，支持文案自动配音、字幕对齐、配画面成片及真人口播精剪。 | [查看](FrameSkiff-20261201.md) |
 | 2026-12-01 | google-trends-for-agent | [meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | 开源的 Google Trends 校准工具，提供 TypeScript CLI 与本地 MCP 服务。 | [查看](google-trends-for-agent-20261201.md) |
