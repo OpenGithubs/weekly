@@ -11,6 +11,7 @@
 
 | 日期 | 项目 | 项目地址 | 项目简介 | 推荐详情 |
 | --- | --- | --- | --- | --- |
+| 2026-12-02 | 造物 ZaoWu | [wqe1212/zaowu](https://github.com/wqe1212/zaowu) | Apache-2.0 开源本地桌面 AI 短片工作室，支持对话转明文 `.sop.json` 节点、3D 导演台与本机 FFmpeg 出片。 | [查看](ZaoWu-20261202.md) |
 | 2026-12-02 | AVA | [antvis/AVA](https://github.com/antvis/AVA) | AntV 的 AI 原生数据分析与可视化框架，支持数据接入、分析、图表生成及 Agent 集成。 | [查看](AVA-20261202.md) |
 | 2026-12-02 | AI Comic Builder | [LingyiChen-AI/AIComicBuilder](https://github.com/LingyiChen-AI/AIComicBuilder) | 端到端 AI 漫剧与短片生成平台，覆盖剧本解析、分镜、生图、视频插值和字幕合成。 | [查看](AIComicBuilder-20261202.md) |
 | 2026-12-02 | JadeAI | [LingyiChen-AI/JadeAI](https://github.com/LingyiChen-AI/JadeAI) | 开源 AI 简历编辑与模拟面试平台，支持模板、JD 匹配、ATS 评分和本地桌面版。 | [查看](JadeAI-20261202.md) |
