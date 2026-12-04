@@ -8,7 +8,7 @@
 | **11月** | [第 1 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261102.md) | [第 2 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261109.md) | [第 3 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261116.md) | [第 4 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261124.md) |
 | **10月** | [第 1 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/10/20261005.md) | [第 2 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/10/20261012.md) | [第 3 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/10/20261019.md) | [第 4 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/10/20261026.md) |
 
-[查看所有开源周刊 →](#期刊内容)
+📅[查看所有开源周刊 →](#期刊内容)
 
 > 用户最新推荐（展示最近一周；最后更新2026-12-02）
 
@@ -34,7 +34,7 @@
 
 ## 期刊内容
 
-记录每周 Github 精选项目，每周一更新。
+📅记录每周 Github 精选项目，每周一更新。
 
 > 2026年度
 
