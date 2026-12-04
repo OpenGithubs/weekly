@@ -1,6 +1,6 @@
 # Github开源项目精选周刊
 
-> **2026年近3月周刊**
+> **2026年最新周刊**  📅[查看所有开源周刊 →](#期刊内容)
 
 | 🏆 | 🥇 | 🥈 | 🥉 | 🏅 |
 | --- | --- | --- | --- | --- |
@@ -8,11 +8,10 @@
 | **11月** | [第 1 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261102.md) | [第 2 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261109.md) | [第 3 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261116.md) | [第 4 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261124.md) |
 | **10月** | [第 1 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/10/20261005.md) | [第 2 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/10/20261012.md) | [第 3 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/10/20261019.md) | [第 4 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/10/20261026.md) |
 
-📅[查看所有开源周刊 →](#期刊内容)
 
-> **用户最新开源推荐**（展示最近一周）
+> **用户最新开源推荐** [查看全部用户推荐 →](recommendlist-Readme.md)
 
-🤝 **欢迎投稿，如何参与推荐**：参考[推荐模板](recommend-template.md)，在 `recommend/` 目录提交项目推荐。[查看全部用户推荐 →](recommendlist-Readme.md)
+🤝 **欢迎投稿，如何参与推荐**：参考[推荐模板](recommend-template.md)，在 `recommend/` 目录提交项目推荐。
 
 | 日期 | 项目 | 简介 | 详情 |
 | --- | --- | --- | --- |
