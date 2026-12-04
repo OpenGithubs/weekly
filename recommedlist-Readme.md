@@ -9,9 +9,9 @@
 
 ## 用户推荐项目列表
 
-项目名称、仓库地址和详情页依据 `recommend/` 中的推荐文件整理，按推荐文件日期倒序排列。标签不含图标，并使用文字底色区分类型；热度级别依次为「热门 → 高热 → 人气 → 爆款」。
+项目名称、仓库地址和详情页依据 `recommend/` 中的推荐文件整理，按推荐文件日期倒序排列。热度级别依次为「热门 → 高热 → 人气 → 爆款」。
 
-| 日期 | 项目名 | 推荐标签（最多 2 个） | 项目地址 | 详情页 |
+| 日期 | 项目名 | 推荐标签 | 项目地址 | 详情页 |
 | --- | --- | --- | --- | --- |
 | 2026-12-03 | 知识创作空间 | <span style="background-color:#dbeafe;color:#1d4ed8;padding:2px 8px;border-radius:10px">项目活跃</span> | [madebyzan/knovum](https://github.com/madebyzan/knovum) | [查看](recommend/knovum-20261203.md) |
 | 2026-12-02 | 造物创作工坊 | <span style="background-color:#dbeafe;color:#1d4ed8;padding:2px 8px;border-radius:10px">项目活跃</span> | [wqe1212/zaowu](https://github.com/wqe1212/zaowu) | [查看](recommend/ZaoWu-20261202.md) |
