@@ -14,7 +14,7 @@
 - **社区活跃**：项目获得较多 Star 或 Fork，社区关注度和参与度较高。
 - **项目活跃**：仓库近期仍有代码更新、版本发布或维护反馈，更新节奏较稳定。
 
-| 日期 | 项目名 | 推荐标签（最多 2 个） | 项目地址 | AI 分类一 | AI 分类二 | 项目介绍（20字以内） | 详情页 |
+| 日期 | 项目名 | 推荐标签 | 项目地址 | AI 分类一 | AI 分类二 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-03 | 知识创作空间 | <span style="background-color:#dbeafe;color:#1d4ed8;padding:2px 8px;border-radius:10px">项目活跃</span> | [madebyzan/knovum](https://github.com/madebyzan/knovum) | AI 知识管理 | RAG 问答 | 本地资料知识化与内容创作工作台 | [查看](recommend/knovum-20261203.md) |
 | 2026-12-02 | 造物创作工坊 | <span style="background-color:#dbeafe;color:#1d4ed8;padding:2px 8px;border-radius:10px">项目活跃</span> | [wqe1212/zaowu](https://github.com/wqe1212/zaowu) | AI 视频生成 | 多智能体创作 | 本地短片剧本、分镜与成片工具 | [查看](recommend/ZaoWu-20261202.md) |
