@@ -8,9 +8,11 @@
 | **11月** | [第 1 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261102.md) | [第 2 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261109.md) | [第 3 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261116.md) | [第 4 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261124.md) |
 | **10月** | [第 1 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/10/20261005.md) | [第 2 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/10/20261012.md) | [第 3 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/10/20261019.md) | [第 4 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/10/20261026.md) |
 
-所有周刊 > 
+[查看所有开源周刊 →](#期刊内容)
 
 > 用户最新推荐（展示最近一周；最后更新2026-12-02）
+
+🤝 **欢迎投稿，如何参与推荐**：参考[推荐模板](recommend-template.md)，在 `recommend/` 目录提交项目推荐。[查看全部用户推荐 →](recommendlist-Readme.md)
 
 | 日期 | 项目 | 简介 | 详情 |
 | --- | --- | --- | --- |
@@ -29,10 +31,6 @@
 | 2026-11-30 | [douyin-downloader](https://github.com/jiji262/douyin-downloader) | 面向 AI Agent 的抖音 Skill 与命令行工具。 | [查看](recommend/douyin-downloader-20261130.md) |
 | 2026-11-30 | [Firecrawl](https://github.com/firecrawl/firecrawl) | 将网页搜索、抓取与站点爬取转换为适合 AI 使用的内容。 | [查看](recommend/firecrawl-20261130.md) |
 | 2026-11-30 | [Mimi](https://github.com/yuxino/mimi) | 免费开源的实时翻译字幕工具。 | [查看](recommend/mimi-20261130.md) |
-
-[查看全部用户推荐 →](recommend/README.md)
-
-🤝 **欢迎投稿，如何参与推荐**：参考[推荐模板](recommend-template.md)，在 `recommend/` 目录提交项目推荐。
 
 ## 期刊内容
 
