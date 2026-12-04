@@ -9,7 +9,7 @@
 
 ## ✍️ 推荐理由
 
-用 Claude Code、Codex 这类智能体把代码"改写成 Rust"很容易，难的是证明改完之后行为没变：四舍五入、Unicode、错误信息、map 顺序这些细节，往往上线后才暴露。
+用 Claude Code、Codex 这类智能体把代码"改写成 Rust"很容易，难的是证明改完之后行为没变：四舍五入、Unicode、错误类型、map 顺序这些细节，往往上线后才暴露。
 
 rust-anything 不自己翻译代码，而是负责验证：
 
