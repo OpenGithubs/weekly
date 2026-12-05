@@ -72,4 +72,4 @@
 | 2026-11-30 | AI 网页抓取搜索 | `爆款` · `社区活跃` | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | AI 网页抓取 | 将网页抓取、结构化转换和搜索能力提供给 AI 应用。 | [详情](recommend/firecrawl-20261130.md) |
 | 2026-11-30 | 实时翻译字幕 | `热门` · `社区活跃` | [yuxino/mimi](https://github.com/yuxino/mimi) | 音视频翻译 | 实时翻译音视频字幕，面向本地会议与观影场景。 | [详情](recommend/mimi-20261130.md) |
 
-> 新增推荐时，请将对应的 Markdown 文件放在本目录，并按文件名中的日期倒序更新本清单。首页只保留最近一周的项目。
+
