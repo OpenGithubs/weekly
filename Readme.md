@@ -1,10 +1,12 @@
 # Github开源项目精选周刊
 
+## 一、推荐你的项目
+
 > **用户最新开源推荐** [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
 
 🤝 **欢迎投稿，如何参与推荐**：参考[推荐模板](recommend-template.md)，在 `recommend/` 目录提交项目推荐。
 
-## 期刊内容
+## 二、期刊汇总
 
 📅记录每周 Github 精选项目，每周一更新。
 
