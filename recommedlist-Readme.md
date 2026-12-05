@@ -16,7 +16,7 @@
 
 ## 二、用户推荐项目列表
 
-推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」用于补充社区关注度与维护状态。
+推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」用于描述项目的社区关注度与维护状态。
 
 - **潜力**：较新的项目或仍在成长中的项目。
 - **人气**：已有一定关注度和用户规模。
@@ -28,41 +28,48 @@
 
 | 日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-04 | Rust 迁移验证工具 | `爆款` · `社区活跃` | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | Rust 迁移与测试 | 录制原程序行为并回放对比，验证逐块迁移到 Rust 后的行为一致性。 | [详情](recommend/rust-anything-20261204.md) |
+| 2026-12-04 | Arc 浏览器体验扩展 | `潜力` | [TalkWIthKeyboard/arc-next](https://github.com/TalkWIthKeyboard/arc-next) | 浏览器扩展 | 为 Chrome 带回 Arc 风格的收藏夹、Spaces、自动清理标签页和启动器。 | [详情](recommend/arc-next-20261204.md) |
+| 2026-12-04 | 家政薪资查证数据 | `项目活跃` | [malaodeng/china-homecare-open-index](https://github.com/malaodeng/china-homecare-open-index) | 家政信息与开放数据 | 汇集多地家政薪资信息、官方查证入口及法定加班工资规则数据。 | [详情](recommend/china-homecare-open-index-20261204.md) |
+| 2026-12-04 | AI 内容在线发布工具 | `潜力` | [io-oi-ai/inplain](https://github.com/io-oi-ai/inplain) | AI 内容发布 | 通过 CLI 和 MCP 创建、更新可编辑的演示文稿、报告与仪表盘，并生成分享链接。 | [详情](recommend/inplain-20261204.md) |
+| 2026-12-04 | 手机端 AI 编程助手伴侣 | `潜力` | [GHSaiMo/antigravity-mobile](https://github.com/GHSaiMo/antigravity-mobile) | AI Agent 移动工具 | 用手机远程监控 Google Antigravity、审批命令并追踪多智能体任务。 | [详情](recommend/multigravity-20261204.md) |
+| 2026-12-04 | Lean 数学证明工作台 | `潜力` | [HuggingMath/theorem-os-harness](https://github.com/HuggingMath/theorem-os-harness) | 数学形式化工具 | 提供 Lean 4 证明工作台与 CLI，用于查看、回放和核验数学证明。 | [详情](recommend/theoremos-20261204.md) |
+| 2026-12-03 | Claude 视频制作技能 | `潜力` | [munvard/video-skill](https://github.com/munvard/video-skill) | AI 视频创作 | Claude Code 技能，可根据项目资料编写分镜并生成动效、3D、音乐和音效视频。 | [详情](recommend/video-skill-20261203.md) |
 | 2026-12-03 | 知识创作空间 | `项目活跃` | [madebyzan/knovum](https://github.com/madebyzan/knovum) | AI 知识创作 | 本地知识创作空间，用于整理、检索和沉淀个人知识。 | [详情](recommend/knovum-20261203.md) |
 | 2026-12-02 | 造物创作工坊 | `项目活跃` | [wqe1212/zaowu](https://github.com/wqe1212/zaowu) | 创意生成 | 本地 AI 创作工具，可生成或组合创意内容。 | [详情](recommend/ZaoWu-20261202.md) |
 | 2026-12-02 | 智能可视分析 | `热门` · `社区活跃` | [antvis/AVA](https://github.com/antvis/AVA) | 数据可视化 | 自动分析数据并生成可视化图表与洞察。 | [详情](recommend/AVA-20261202.md) |
-| 2026-12-02 | AI 漫剧工坊 | `热门` · `社区活跃` | [LingyiChen-AI/AIComicBuilder](https://github.com/LingyiChen-AI/AIComicBuilder) | AI 视频创作 | 从创意、脚本到分镜，辅助制作 AI 漫剧视频。 | [详情](recommend/AIComicBuilder-20261202.md) |
-| 2026-12-02 | AI 简历助手 | `热门` · `社区活跃` | [LingyiChen-AI/JadeAI](https://github.com/LingyiChen-AI/JadeAI) | 求职与简历 | 按岗位定制简历，提供内容优化和模拟面试支持。 | [详情](recommend/JadeAI-20261202.md) |
+| 2026-12-02 | AI 漫剧工坊 | `热门` · `社区活跃` | [LingyiChen-AI/AIComicBuilder](https://github.com/LingyiChen-AI/AIComicBuilder) | AI 视频创作 | 从剧本解析、角色设定和分镜到视频合成的 AI 漫剧创作平台。 | [详情](recommend/AIComicBuilder-20261202.md) |
+| 2026-12-02 | AI 简历助手 | `热门` · `社区活跃` | [LingyiChen-AI/JadeAI](https://github.com/LingyiChen-AI/JadeAI) | 求职与简历 | AI 简历编辑与模拟面试平台，支持岗位匹配、ATS 评分和多种部署方式。 | [详情](recommend/JadeAI-20261202.md) |
 | 2026-12-02 | 智能表情工坊 | `潜力` | [LingyiChen-AI/Mako](https://github.com/LingyiChen-AI/Mako) | 图像与表情生成 | Gemini 驱动的表情与图片生成工作流工具。 | [详情](recommend/Mako-20261202.md) |
 | 2026-12-02 | Agent 技能框架 | `潜力` | [LingyiChen-AI/OpenSkills](https://github.com/LingyiChen-AI/OpenSkills) | AI Agent 工具 | 为 Python Agent 提供可复用技能和能力管理框架。 | [详情](recommend/OpenSkills-20261202.md) |
 | 2026-12-02 | 网页嵌入幻灯 | `项目活跃` | [Krocean/PPHTML-BD](https://github.com/Krocean/PPHTML-BD) | 演示文稿工具 | 将网页演示文稿嵌入网页，并支持在线展示与分享。 | [详情](recommend/PPHTML-BD-20261202.md) |
 | 2026-12-02 | 提示词方法库 | `潜力` | [LingyiChen-AI/boris-prompts](https://github.com/LingyiChen-AI/boris-prompts) | 提示词工程 | 收集 Claude 编程提示词与实践方法。 | [详情](recommend/boris-prompts-20261202.md) |
 | 2026-12-02 | 代理防休眠工具 | `项目活跃` | [s3onghyun/bulchimbeon](https://github.com/s3onghyun/bulchimbeon) | 桌面自动化 | macOS AI 开发代理防休眠与状态保持工具。 | [详情](recommend/bulchimbeon-20261202.md) |
-| 2026-12-02 | Comfy 工作流助手 | `社区活跃` | [LingyiChen-AI/comfyui-workflow-skill](https://github.com/LingyiChen-AI/comfyui-workflow-skill) | AI 图像工作流 | 为 Agent 自动化创建与执行 ComfyUI 工作流。 | [详情](recommend/comfyui-workflow-skill-20261202.md) |
-| 2026-12-02 | 全格式文件预览 | `高热` · `社区活跃` | [flyfish-dev/file-viewer](https://github.com/flyfish-dev/file-viewer) | 文件与文档处理 | 支持 Office、PDF 等多格式在线预览与展示。 | [详情](recommend/file-viewer-20261202.md) |
+| 2026-12-02 | Comfy 工作流助手 | `社区活跃` | [LingyiChen-AI/comfyui-workflow-skill](https://github.com/LingyiChen-AI/comfyui-workflow-skill) | AI 图像工作流 | 为 Agent 自动化创建可导入的 ComfyUI 工作流。 | [详情](recommend/comfyui-workflow-skill-20261202.md) |
+| 2026-12-02 | 全格式文件预览 | `高热` · `社区活跃` | [flyfish-dev/file-viewer](https://github.com/flyfish-dev/file-viewer) | 文件与文档处理 | 支持 Office、PDF 等多格式在浏览器中预览。 | [详情](recommend/file-viewer-20261202.md) |
 | 2026-12-02 | 离线会议助手 | `项目活跃` | [LingyiChen-AI/huiyi](https://github.com/LingyiChen-AI/huiyi) | 音频会议与转写 | 离线会议录音、转写与智能纪要生成工具。 | [详情](recommend/huiyi-20261202.md) |
-| 2026-12-02 | 绘画提示词库 | `潜力` | [LingyiChen-AI/image-prompts](https://github.com/LingyiChen-AI/image-prompts) | 提示词与图像生成 | 收集并整理绘画提示词，支持快速检索与复用。 | [详情](recommend/image-prompts-20261202.md) |
-| 2026-12-02 | 智能发票归档 | `社区活���` | [EthanYoQ/Invoice-Downloader](https://github.com/EthanYoQ/Invoice-Downloader) | 财务文档处理 | 使用 OCR 与智能识别整理发票，并导出到 Excel。 | [详情](recommend/invoiceflowai-20261202.md) |
+| 2026-12-02 | 绘画提示词库 | `潜力` | [LingyiChen-AI/image-prompts](https://github.com/LingyiChen-AI/image-prompts) | 提示词与图像生成 | 收集并整理绘画提示词，支持快速生成图像与视频创作提示词。 | [详情](recommend/image-prompts-20261202.md) |
+| 2026-12-02 | 智能发票归档 | `社区活跃` | [EthanYoQ/Invoice-Downloader](https://github.com/EthanYoQ/Invoice-Downloader) | 财务文档处理 | 使用 OCR 与智能识别整理发票，并支持导出 Excel。 | [详情](recommend/invoiceflowai-20261202.md) |
 | 2026-12-02 | 本地 MCP 运行时 | `社区活跃` | [opentokenz/mcpx](https://github.com/opentokenz/mcpx) | AI Agent 工具 | 本地运行 MCP，并支持免配置发现与调用。 | [详情](recommend/mcpx-20261202.md) |
 | 2026-12-02 | 去 AI 味写作技能 | `项目活跃` | [l0K1ngg/no-more-ai](https://github.com/l0K1ngg/no-more-ai) | AI 写作优化 | 去除文章中的 AI 味，并提升自然度与可读性。 | [详情](recommend/no-more-ai-20261202.md) |
 | 2026-12-02 | 长篇小说工作台 | `高热` · `社区活跃` | [EthanYoQ/Pagekin](https://github.com/EthanYoQ/Pagekin) | AI 创意写作 | 支持长篇小说创作、人物设定与章节管理。 | [详情](recommend/pagekin-20261202.md) |
 | 2026-12-02 | 图片学英语 | `项目活跃` | [zhaoolee/piclex-web](https://github.com/zhaoolee/piclex-web) | AI 教育学习 | 使用图片与视觉上下文辅助英语学习。 | [详情](recommend/piclex-web-20261202.md) |
 | 2026-12-02 | AI 漫剧开发实录 | `社区活跃` | [LingyiChen-AI/vibe-coding](https://github.com/LingyiChen-AI/vibe-coding) | AI 开发实践 | Claude 与 AI 编程实践案例及开发经验整理。 | [详情](recommend/vibe-coding-20261202.md) |
-| 2026-12-02 | 自然语言造工作流 | `社区活跃` | [LingyiChen-AI/workflow-skill](https://github.com/LingyiChen-AI/workflow-skill) | AI Agent 工作流 | 使用自然语言描述工作流并自动生成可执行流程。 | [详情](recommend/workflow-skill-20261202.md) |
-| 2026-12-01 | 多模型 API 切换 | `人气` · `项目活跃` | [Folkbench/folkbench](https://github.com/Folkbench/folkbench) | 模型路由与评测 | 支持多模型 API 切换、路由与统一调用。 | [详情](recommend/folkbench-20261201.md) |
-| 2026-12-01 | 本地短视频工厂 | `项目活跃` | [hafung/LocalVideoFactory](https://github.com/hafung/LocalVideoFactory) | AI 视频创作 | 在本地生成短视频，支持素材、剪辑与合成。 | [详情](recommend/FrameSkiff-20261201.md) |
+| 2026-12-02 | 自然语言造工作流 | `社区活跃` | [LingyiChen-AI/workflow-skill](https://github.com/LingyiChen-AI/workflow-skill) | AI Agent 工作流 | 使用自然语言描述工作流并生成可导入文件。 | [详情](recommend/workflow-skill-20261202.md) |
+| 2026-12-01 | 多模型 API 切换 | `人气` · `项目活跃` | [Folkbench/folkbench](https://github.com/Folkbench/folkbench) | 模型路由与评测 | 支持多模型 API 切换、路由与统一评测。 | [详情](recommend/folkbench-20261201.md) |
+| 2026-12-01 | 本地短视频工厂 | `项目活跃` | [hafung/LocalVideoFactory](https://github.com/hafung/LocalVideoFactory) | AI 视频创作 | 本地 AI 短视频与口播工作台，支持配音、字幕和视频剪辑。 | [详情](recommend/FrameSkiff-20261201.md) |
 | 2026-12-01 | 趋势数据 MCP | `项目活跃` | [meka-im/google-trends-for-agent](https://github.com/meka-im/google-trends-for-agent) | AI 数据与趋势 | 将 Google Trends 接入 Agent 的 MCP 工具。 | [详情](recommend/google-trends-for-agent-20261201.md) |
 | 2026-12-01 | 离线安卓录屏 | `项目活跃` | [jiusi1-cpu/QingLu](https://github.com/jiusi1-cpu/QingLu) | 安卓媒体工具 | 离线录屏与本地录制管理工具，无需云端上传。 | [详情](recommend/QingLu-20261201.md) |
 | 2026-12-01 | Agent 远程终端 | `项目活跃` | [Heming9/agenterm](https://github.com/Heming9/agenterm) | AI Agent 工具 | 从远程终端控制和管理本地 AI Agent。 | [详情](recommend/agenterm-20261201.md) |
-| 2026-12-01 | MCP 内容发布工具 | `项目活跃` | [kochetkov-ma/brewpage-openapi](https://github.com/kochetkov-ma/brewpage-openapi) | MCP 内容发布 | 使用 MCP 发布 HTML、Markdown 等格式内容。 | [详情](recommend/brewpage-openapi-20261201.md) |
+| 2026-12-01 | MCP 内容发布工具 | `项目活跃` | [kochetkov-ma/brewpage-openapi](https://github.com/kochetkov-ma/brewpage-openapi) | MCP 内容发布 | 使用 MCP 发布 HTML、Markdown 等格式内容并取得分享链接。 | [详情](recommend/brewpage-openapi-20261201.md) |
 | 2026-12-01 | 手搓 RAG 教程 | `潜力` | [Hyacehila/build-your-own-rag](https://github.com/Hyacehila/build-your-own-rag) | RAG 教程 | 从零实现 RAG 检索增强生成系统并学习其原理。 | [详情](recommend/build-your-own-rag-20261201.md) |
-| 2026-12-01 | 从零训练 GPT | `项目活跃` | [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) | 大模型训练教程 | 中文版 GPT 模型训练与底层原理教学项目。 | [详情](recommend/how-to-train-your-gpt-zh-20261201.md) |
-| 2026-12-01 | AI 流式 Markdown 渲染 | `高热` · `社区活跃` | [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstream-vue) | AI 内容渲染 | 面向 AI 流式输出场景的高性能 Markdown 渲染组件。 | [详情](recommend/markstream-20261201.md) |
+| 2026-12-01 | 从零训练 GPT | `项目活跃` | [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) | 大模型训练教程 | 中文版 GPT 模型训练与底层原理学习资料。 | [详情](recommend/how-to-train-your-gpt-zh-20261201.md) |
+| 2026-12-01 | AI 流式 Markdown 渲染 | `高热` · `社区活跃` | [Simon-He95/markstream-vue](https://github.com/Simon-He95/markstream-vue) | AI 内容渲染 | 面向 AI 流式输出场景的高性能 Markdown 渲染器。 | [详情](recommend/markstream-20261201.md) |
 | 2026-12-01 | Markdown 转 Word 引擎 | `项目活跃` | [ls-open/md-to-word](https://github.com/ls-open/md-to-word) | 文档格式转换 | 将 Markdown 文档自动转换为 Word 格式。 | [详情](recommend/md-to-word-20261201.md) |
-| 2026-12-01 | 隐私网站分析 | `项目活跃` | [Feasible-Analytics/app.feasible.lol](https://github.com/Feasible-Analytics/app.feasible.lol) | 隐私数据分析 | 无 Cookie 的轻量网站访问分析与统计工具。 | [详情](recommend/Feasible-20261201.md) |
+| 2026-12-01 | 隐私网站分析 | `项目活跃` | [Feasible-Analytics/app.feasible.lol](https://github.com/Feasible-Analytics/app.feasible.lol) | 隐私数据分析 | 无 Cookie 的轻量网站访问分析工具。 | [详情](recommend/Feasible-20261201.md) |
 | 2026-11-30 | Agent 安卓系统 | `项目活跃` | [Taku-OS/taku-os](https://github.com/Taku-OS/taku-os) | AI Agent 系统 | 面向安卓设备的 AI Agent 操作系统。 | [详情](recommend/Taku-OS-20261130.md) |
-| 2026-11-30 | 抖音内容下载器 | `爆款` · `社区活跃` | [jiji262/douyin-downloader](https://github.com/jiji262/douyin-downloader) | 短视频工具 | 批量下载抖音视频并支持 Agent 自动化工作流。 | [详情](recommend/douyin-downloader-20261130.md) |
-| 2026-11-30 | AI 网页抓取搜索 | `爆款` · `社区活跃` | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | AI 网页抓取 | 将网页抓取、结构化转换和搜索能力接入 AI。 | [详情](recommend/firecrawl-20261130.md) |
+| 2026-11-30 | 抖音内容下载器 | `爆款` · `社区活跃` | [jiji262/douyin-downloader](https://github.com/jiji262/douyin-downloader) | 短视频工具 | 批量下载抖音视频并支持 Agent Skill 与命令行操作。 | [详情](recommend/douyin-downloader-20261130.md) |
+| 2026-11-30 | AI 网页抓取搜索 | `爆款` · `社区活跃` | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | AI 网页抓取 | 将网页抓取、结构化转换和搜索能力提供给 AI 应用。 | [详情](recommend/firecrawl-20261130.md) |
 | 2026-11-30 | 实时翻译字幕 | `热门` · `社区活跃` | [yuxino/mimi](https://github.com/yuxino/mimi) | 音视频翻译 | 实时翻译音视频字幕，面向本地会议与观影场景。 | [详情](recommend/mimi-20261130.md) |
 
 > 新增推荐时，请将对应的 Markdown 文件放在本目录，并按文件名中的日期倒序更新本清单。首页只保留最近一周的项目。
