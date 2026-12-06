@@ -4,6 +4,22 @@
 
 > **用户最新开源推荐** [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
 
+🏆 **作者热门推荐**:
+
+标签: 🔥 `人气推荐` 💥 `爆款推荐` 🚀 `趋势推荐` ⭐ `高星推荐` 👍 `值得推荐` ✨ `宝藏推荐`
+
+| 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
+|---|---|---|---|---|
+| 2026-12-05 | <img src="https://github.com/erkamyaman.png?size=24" width="24" height="24" alt="erkamyaman" /> [erkamyaman](https://github.com/erkamyaman) ([#277](https://github.com/OpenGithubs/weekly/pull/277)) | Rust增量迁移验证工具 | [rust-anything](https://github.com/erkamyaman/rust-anything) 🚀⭐ | 先录制原程序行为，再逐块迁移到 Rust，并逐条对比验证输出一致性。 |
+| 2026-12-02 | <img src="https://github.com/EthanYoQ.png?size=24" width="24" height="24" alt="EthanYoQ" /> [EthanYoQ](https://github.com/EthanYoQ) ([#257](https://github.com/OpenGithubs/weekly/pull/257)) | 长篇小说写作工作台 | [Pagekin](https://github.com/EthanYoQ/Pagekin) 🔥⭐ | 开源小说写作软件，将人物设定、章节规划、正文生成、审稿和修订整合在桌面工作流中。 |
+| 2026-12-02 | <img src="https://github.com/yvonneyx.png?size=24" width="24" height="24" alt="yvonneyx" /> [yvonneyx](https://github.com/yvonneyx) ([#260](https://github.com/OpenGithubs/weekly/pull/260)) | AI原生数据分析可视化框架 | [AVA](https://github.com/antvis/AVA) ✨ | AntV 开源的数据分析与可视化框架，支持应用和 AI Agent 接入数据、执行分析并生成图表。 |
+| 2026-12-02 | <img src="https://github.com/LingyiChen-AI.png?size=24" width="24" height="24" alt="LingyiChen-AI" /> [LingyiChen-AI](https://github.com/LingyiChen-AI) ([#256](https://github.com/OpenGithubs/weekly/pull/256)) | AI简历模拟面试平台 | [JadeAI](https://github.com/LingyiChen-AI/JadeAI) ⭐ | 开源 AI 简历编辑与模拟面试平台，提供简历模板、JD 匹配与 ATS 评分，支持 Docker 部署和本地桌面版。 |
+| 2026-12-02 | <img src="https://github.com/wybaby168.png?size=24" width="24" height="24" alt="wybaby168" /> [wybaby168](https://github.com/wybaby168) ([#254](https://github.com/OpenGithubs/weekly/pull/254)) | 浏览器文件预览组件 | [File Viewer](https://github.com/flyfish-dev/file-viewer) 👍 | 企业与私有化环境中的纯前端文件预览组件，支持 Office、PDF、CAD 等格式。 |
+| 2026-12-01 | <img src="https://github.com/magnus-minor.png?size=24" width="24" height="24" alt="magnus-minor" /> [magnus-minor](https://github.com/magnus-minor) ([#242](https://github.com/OpenGithubs/weekly/pull/242)) | 多模型API配置切换工具 | [Folkbench Switch](https://github.com/Folkbench/folkbench) 🔥 | 开源桌面客户端，用于管理多家 API 服务配置，并将配置应用到 Claude Code、Codex、Gemini CLI 等工具。 |
+| 2026-12-01 | <img src="https://github.com/Simon-He95.png?size=24" width="24" height="24" alt="Simon-He95" /> [Simon-He95](https://github.com/Simon-He95) ([#250](https://github.com/OpenGithubs/weekly/pull/250)) | 流式Markdown渲染器 | [Markstream](https://github.com/Simon-He95/markstream-vue) 👍 | 面向 AI 对话和长回复，支持未闭合语法与增量 Markdown 内容实时渲染。 |
+| 2026-12-01 | <img src="https://github.com/kochetkov-ma.png?size=24" width="24" height="24" alt="kochetkov-ma" /> [kochetkov-ma](https://github.com/kochetkov-ma) ([#246](https://github.com/OpenGithubs/weekly/pull/246)) | AI网页一键发布工具 | [brewpage-openapi](https://github.com/kochetkov-ma/brewpage-openapi) 👍 | 提供 BrewPage 发布 API 的 OpenAPI 规范和 MCP 服务器，让 AI Agent 发布网页、文件或 JSON 并获取分享链接。 |
+| 2026-12-01 | <img src="https://github.com/jiji262.png?size=24" width="24" height="24" alt="jiji262" /> [jiji262](https://github.com/jiji262) ([#239](https://github.com/OpenGithubs/weekly/pull/239)) | 抖音智能体下载工具 | [douyin-downloader](https://github.com/jiji262/douyin-downloader) 🔥⭐ | 为 AI Agent 与命令行提供抖音热榜、搜索、直播录制、转写及批量下载能力。 |
+
 🤝 **欢迎投稿，如何参与推荐**：参考[推荐模板](recommend-template.md)，在 `recommend/` 目录提交项目推荐。
 
 ## 二、期刊汇总
