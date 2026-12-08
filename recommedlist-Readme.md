@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (47个)
+## 二、用户推荐项目列表 (50个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,9 @@
 
 | 日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-08 | 面向 AI 的 SSH 运维工具 | `项目活跃` | [shaguocgl/buff-term](https://github.com/shaguocgl/buff-term) | SSH 与服务器运维 | 桌面 SSH/SFTP 工具，内置 AI Agent 编排，并可将主机能力通过 MCP 暴露给外部 AI。 | [详情](recommend/buff-term-20261208.md) |
+| 2026-12-08 | Windows 原生 AirDrop 工具 | `爆款` · `社区活跃` | [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) | 无线互传工具 | 在 Windows 上无需外置网卡即可原生收发苹果 AirDrop，并支持多种跨平台互传协议。 | [详情](recommend/nekodrop-20261208.md) |
+| 2026-12-07 | 播客转 Notion 知识笔记 | `潜力` | [JinghaoZhao/podcast-to-notion-skill](https://github.com/JinghaoZhao/podcast-to-notion-skill) | 播客与知识管理 | 在 Apple Silicon 上本地将播客转录、分离说话人并生成结构化 Notion 知识笔记。 | [详情](recommend/podcast-to-notion-skill-20261207.md) |
 | 2026-12-06 | 免费大模型 API 数据集 | `潜力` | [pacocartones/free-llm-api-hub](https://github.com/pacocartones/free-llm-api-hub) | AI 数据与 API | 汇总免费或试用大模型 API 服务，并提供 JSON 数据接口和只读 MCP 服务。 | [详情](recommend/free-llm-api-hub-20261206.md) |
 | 2026-12-06 | 本地电子发票汇总与打印工具 | `潜力` | [zidliu11-ops/piaohui](https://github.com/zidliu11-ops/piaohui) | 财务文档处理 | 在浏览器本地批量汇总电子发票、查重并生成 Excel 与拼版打印文件。 | [详情](recommend/piaohui-20261206.md) |
 | 2026-12-06 | AI 对话与文档脱敏工具 | `潜力` | [zidliu11-ops/zidliu11-ops.github.io](https://github.com/zidliu11-ops/zidliu11-ops.github.io/tree/main/pii-shield) | 隐私与数据安全 | 纯浏览器离线处理敏感信息，支持脱敏及回复内容的无损还原。 | [详情](recommend/pii-shield-20261206.md) |
