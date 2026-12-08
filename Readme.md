@@ -10,6 +10,7 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-08 | <img src="https://github.com/zheznanohana.png?size=24" width="24" height="24" alt="zheznanohana" /> [zheznanohana](https://github.com/zheznanohana) ([#291](https://github.com/OpenGithubs/weekly/pull/291)) | Windows 原生 AirDrop 互传工具 | [nekodrop](https://github.com/zheznanohana/nekodrop) 🔥⭐ | 利用笔记本自带无线网卡，让 Windows 原生收发苹果 AirDrop，并支持多种跨平台文件互传协议。 |
 | 2026-12-05 | <img src="https://github.com/erkamyaman.png?size=24" width="24" height="24" alt="erkamyaman" /> [erkamyaman](https://github.com/erkamyaman) ([#277](https://github.com/OpenGithubs/weekly/pull/277)) | Rust增量迁移验证工具 | [rust-anything](https://github.com/erkamyaman/rust-anything) 🚀⭐ | 先录制原程序行为，再逐块迁移到 Rust，并逐条对比验证输出一致性。 |
 | 2026-12-02 | <img src="https://github.com/EthanYoQ.png?size=24" width="24" height="24" alt="EthanYoQ" /> [EthanYoQ](https://github.com/EthanYoQ) ([#257](https://github.com/OpenGithubs/weekly/pull/257)) | 长篇小说写作工作台 | [Pagekin](https://github.com/EthanYoQ/Pagekin) 🔥⭐ | 开源小说写作软件，将人物设定、章节规划、正文生成、审稿和修订整合在桌面工作流中。 |
 | 2026-12-02 | <img src="https://github.com/yvonneyx.png?size=24" width="24" height="24" alt="yvonneyx" /> [yvonneyx](https://github.com/yvonneyx) ([#260](https://github.com/OpenGithubs/weekly/pull/260)) | AI原生数据分析可视化框架 | [AVA](https://github.com/antvis/AVA) ✨ | AntV 开源的数据分析与可视化框架，支持应用和 AI Agent 接入数据、执行分析并生成图表。 |
