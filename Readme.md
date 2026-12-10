@@ -10,6 +10,7 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-09 | <img src="https://github.com/fengyiqicoder.png?size=24" width="24" height="24" alt="fengyiqicoder" /> [fengyiqicoder](https://github.com/fengyiqicoder) ([#297](https://github.com/OpenGithubs/weekly/pull/297)) | Claude Fable 5.2作品清单 | [awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) ✨ | 收集 Claude Fable 5.2 创作的 304 个可直接在浏览器打开的游戏、3D 场景和网页工具，以及 175 个视频演示；每项附动图预览、作者和原帖链接。 |
 | 2026-12-08 | <img src="https://github.com/zheznanohana.png?size=24" width="24" height="24" alt="zheznanohana" /> [zheznanohana](https://github.com/zheznanohana) ([#291](https://github.com/OpenGithubs/weekly/pull/291)) | Windows 原生 AirDrop 互传工具 | [nekodrop](https://github.com/zheznanohana/nekodrop) 🔥⭐ | 利用笔记本自带无线网卡，让 Windows 原生收发苹果 AirDrop，并支持多种跨平台文件互传协议。 |
 | 2026-12-05 | <img src="https://github.com/erkamyaman.png?size=24" width="24" height="24" alt="erkamyaman" /> [erkamyaman](https://github.com/erkamyaman) ([#277](https://github.com/OpenGithubs/weekly/pull/277)) | Rust增量迁移验证工具 | [rust-anything](https://github.com/erkamyaman/rust-anything) 🚀⭐ | 先录制原程序行为，再逐块迁移到 Rust，并逐条对比验证输出一致性。 |
 | 2026-12-02 | <img src="https://github.com/EthanYoQ.png?size=24" width="24" height="24" alt="EthanYoQ" /> [EthanYoQ](https://github.com/EthanYoQ) ([#257](https://github.com/OpenGithubs/weekly/pull/257)) | 长篇小说写作工作台 | [Pagekin](https://github.com/EthanYoQ/Pagekin) 🔥⭐ | 开源小说写作软件，将人物设定、章节规划、正文生成、审稿和修订整合在桌面工作流中。 |
