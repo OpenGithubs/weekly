@@ -28,6 +28,10 @@
 
 | 日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-09 | Awesome Fable 5.2 作品清单 | `高热` · `社区活跃` | [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) | AI 创意作品清单 | 收集 Claude Fable 5.2 创作的游戏、3D 场景和网页工具，提供可试玩链接、动图预览与视频演示。 | [详情](recommend/awesome-fable-5.2-20261209.md) |
+| 2026-12-09 | HarmonyOS NEXT AI 编程技能库 | `社区活跃` · `项目活跃` | [linhay/harmony-next.skills](https://github.com/linhay/harmony-next.skills) | HarmonyOS 开发工具 | 为 AI 编程助手提供可离线检索的 HarmonyOS NEXT 开发文档、工具脚本和最小工程模板。 | [详情](recommend/harmony-next.skills-20261209.md) |
+| 2026-12-08 | Hearl 产品讨论收件箱 | `潜力` | [io-oi-ai/hearl](https://github.com/io-oi-ai/hearl) | 产品反馈与社交监听 | 汇集 X、Reddit、Hacker News 等平台上的产品讨论，由 AI 辅助判断是否需要回复并跟进处理。 | [详情](recommend/hearl-20261208.md) |
+| 2026-12-08 | Claude Code 多语言会话侧窗 | `潜力` | [danielrispler/claude-code-sidechat](https://github.com/danielrispler/claude-code-sidechat) | Claude Code 插件 | 在浏览器侧窗实时翻译 Claude Code 会话，并支持会话追问与只读项目调查。 | [详情](recommend/sidechat-20261208.md) |
 | 2026-12-08 | 面向 AI 的 SSH 运维工具 | `项目活跃` | [shaguocgl/buff-term](https://github.com/shaguocgl/buff-term) | SSH 与服务器运维 | 桌面 SSH/SFTP 工具，内置 AI Agent 编排，并可将主机能力通过 MCP 暴露给外部 AI。 | [详情](recommend/buff-term-20261208.md) |
 | 2026-12-08 | Windows 原生 AirDrop 工具 | `爆款` · `社区活跃` | [zheznanohana/nekodrop](https://github.com/zheznanohana/nekodrop) | 无线互传工具 | 在 Windows 上无需外置网卡即可原生收发苹果 AirDrop，并支持多种跨平台互传协议。 | [详情](recommend/nekodrop-20261208.md) |
 | 2026-12-07 | 播客转 Notion 知识笔记 | `潜力` | [JinghaoZhao/podcast-to-notion-skill](https://github.com/JinghaoZhao/podcast-to-notion-skill) | 播客与知识管理 | 在 Apple Silicon 上本地将播客转录、分离说话人并生成结构化 Notion 知识笔记。 | [详情](recommend/podcast-to-notion-skill-20261207.md) |
