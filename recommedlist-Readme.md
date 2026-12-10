@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (50个)
+## 二、用户推荐项目列表 (55个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,7 @@
 
 | 日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-10 | 开源新手 Issue 雷达 | `潜力` · `社区活跃` | [TanbirRamim/open-source-radar](https://github.com/TanbirRamim/open-source-radar) | 开源贡献工具 | 每 12 小时筛选活跃项目中未认领的 good first issue，按语言和主题分类，并提供首次 PR 指南。 | [详情](recommend/open-source-radar-20261210.md) |
 | 2026-12-09 | Awesome Fable 5.2 作品清单 | `高热` · `社区活跃` | [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) | AI 创意作品清单 | 收集 Claude Fable 5.2 创作的游戏、3D 场景和网页工具，提供可试玩链接、动图预览与视频演示。 | [详情](recommend/awesome-fable-5.2-20261209.md) |
 | 2026-12-09 | HarmonyOS NEXT AI 编程技能库 | `社区活跃` · `项目活跃` | [linhay/harmony-next.skills](https://github.com/linhay/harmony-next.skills) | HarmonyOS 开发工具 | 为 AI 编程助手提供可离线检索的 HarmonyOS NEXT 开发文档、工具脚本和最小工程模板。 | [详情](recommend/harmony-next.skills-20261209.md) |
 | 2026-12-08 | Hearl 产品讨论收件箱 | `潜力` | [io-oi-ai/hearl](https://github.com/io-oi-ai/hearl) | 产品反馈与社交监听 | 汇集 X、Reddit、Hacker News 等平台上的产品讨论，由 AI 辅助判断是否需要回复并跟进处理。 | [详情](recommend/hearl-20261208.md) |
