@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (65个)
+## 二、用户推荐项目列表 (66个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -29,6 +29,7 @@
 | 日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-12 | Hup 防刷短视频专注工具 | `潜力` · `项目活跃` | [Yvsleyen00941/Hup](https://github.com/Yvsleyen00941/Hup) | 浏览器专注工具 | 学习时刷短视频会触发提醒，继续浏览则倒数并关闭对应标签页；支持 macOS 和 Windows。 | [详情](recommend/hup-20261212.md) |
+| 2026-12-12 | AutoHorse GitHub README 动态 SVG 卡片与离线工具 | `潜力` | [autohorsetoplab/autohorse](https://github.com/autohorsetoplab/autohorse) | GitHub README 卡片与开发者工具 | 基于 Cloudflare Workers 的动态 SVG 卡片服务，并提供 9 款纯本地离线开发者工具。 | [详情](recommend/autohorse-20261212.md) |
 | 2026-12-11 | Forgetless 上下文管理库 | `潜力` · `项目活跃` | [pzzaworks/forgetless](https://github.com/pzzaworks/forgetless) | 大模型上下文管理 | 用本地向量模型为文本、代码、PDF 和图片切块去重并评分，在 token 预算内保留重要内容。 | [详情](recommend/forgetless-20261228.md) |
 | 2026-12-11 | Astreus AI 智能体框架 | `潜力` · `项目活跃` | [astreus-ai/astreus](https://github.com/astreus-ai/astreus) | TypeScript AI Agent | 为 Node.js 智能体提供持久记忆、RAG、图工作流、子智能体委派和 MCP 工具。 | [详情](recommend/astreus-20261221.md) |
 | 2026-12-11 | PzzaCode 多智能体网格终端 | `潜力` · `项目活跃` | [pzzaworks/pzza-code](https://github.com/pzzaworks/pzza-code) | AI 编程工具 | macOS 网格终端管理器，可并行运行多个 shell 或 AI 编程智能体，并支持 tmux 会话和远程设备。 | [详情](recommend/pzza-code-20261214.md) |
