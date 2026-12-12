@@ -28,10 +28,10 @@
 
 | 日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-12 | Hup 防刷短视频专注工具 | `潜力` · `项目活跃` | [Yvsleyen00941/Hup](https://github.com/Yvsleyen00941/Hup) | 浏览器专注工具 | 学习时刷短视频会触发提醒，继续浏览则倒数并关闭对应标签页；支持 macOS 和 Windows。 | [详情](recommend/hup-20261212.md) |
 | 2026-12-11 | Forgetless 上下文管理库 | `潜力` · `项目活跃` | [pzzaworks/forgetless](https://github.com/pzzaworks/forgetless) | 大模型上下文管理 | 用本地向量模型为文本、代码、PDF 和图片切块去重并评分，在 token 预算内保留重要内容。 | [详情](recommend/forgetless-20261228.md) |
 | 2026-12-11 | Astreus AI 智能体框架 | `潜力` · `项目活跃` | [astreus-ai/astreus](https://github.com/astreus-ai/astreus) | TypeScript AI Agent | 为 Node.js 智能体提供持久记忆、RAG、图工作流、子智能体委派和 MCP 工具。 | [详情](recommend/astreus-20261221.md) |
 | 2026-12-11 | PzzaCode 多智能体网格终端 | `潜力` · `项目活跃` | [pzzaworks/pzza-code](https://github.com/pzzaworks/pzza-code) | AI 编程工具 | macOS 网格终端管理器，可并行运行多个 shell 或 AI 编程智能体，并支持 tmux 会话和远程设备。 | [详情](recommend/pzza-code-20261214.md) |
-| 2026-12-11 | Hup 防刷短视频专注工具 | `潜力` · `项目活跃` | [Yvsleyen00941/Hup](https://github.com/Yvsleyen00941/Hup) | 浏览器专注工具 | 学习时刷短视频会触发提醒，继续浏览则倒数并关闭对应标签页；支持 macOS 和 Windows。 | [详情](recommend/hup-20261212.md) |
 | 2026-12-11 | Eikon React 项目脚手架 | `潜力` | [fmw666/eikon-react](https://github.com/fmw666/eikon-react) | React 开发工具 | 用一条命令生成 React 19 + Vite + Tailwind CSS v4 项目，并附带供多种 AI 编程助手使用的规则与任务技能。 | [详情](recommend/eikon-react-20261211.md) |
 | 2026-12-11 | AI API 中转站监测 CLI | `潜力` · `项目活跃` | [2EU55/jvlang-relay-cli](https://github.com/2EU55/jvlang-relay-cli) | AI API 监测与 MCP | 零依赖 CLI 和只读 MCP 服务，可查询 775+ 家 AI API 中转站的在线状态、失联预警与公开模型报价。 | [详情](recommend/jvlang-relay-cli-20261211.md) |
 | 2026-12-11 | PodLocal 本地 AI 播客工作台 | `潜力` · `项目活跃` | [JinghaoZhao/podlocal](https://github.com/JinghaoZhao/podlocal) | 播客与知识管理 | 本地优先的 AI 播客阅读工具，支持离线转写、双语字幕、播客问答和多种笔记格式导出。 | [详情](recommend/podlocal-20261211.md) |
