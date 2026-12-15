@@ -1,6 +1,6 @@
 # 项目推荐总列表
 
-按推荐文件名中的日期倒序整理全部项目；首页 [`Readme.md`](../Readme.md) 仅展示最近一周的推荐。
+本次补充项目的推荐日期优先采用项目默认分支最近一次提交的 UTC 日期；其他项目沿用推荐文件日期，并按推荐日期倒序整理。首页 [`Readme.md`](../Readme.md) 仅展示最近一周的推荐。
 
 ## 一、🤝 **欢迎投稿，如何参与推荐**
 
@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (66个)
+## 二、用户推荐项目列表 (83个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,16 +28,33 @@
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-15 | Kit JSON 大整数精度检查工具 | `潜力` · `项目活跃` | [chcbz/kit](https://github.com/chcbz/kit) | 文件检查与数据校验 | 在浏览器本地检查 JSON 未加引号整数的精度风险，并按行列定位，不上传或改写文件。 | [详情](recommend/kit-20261213.md) |
+| 2026-12-15 | ECOS 大模型在线自蒸馏校准 | `潜力` · `社区活跃` · `项目活跃` | [AMAP-ML/ECOS](https://github.com/AMAP-ML/ECOS) | 大模型训练与校准 | 提供在线自蒸馏训练与评测代码，可校准目标分布并检查训练是否实际写入校准结果。 | [详情](recommend/ECOS-20261215.md) |
+| 2026-12-15 | DSTZ 证据理论与概率上下界 | `潜力` · `项目活跃` | [ztxtech/dstz](https://github.com/ztxtech/dstz) | 概率建模与证据理论 | 用 Python 计算概率上下界、合并多路传感器观测，并提供中文教程和机器学习示例。 | [详情](recommend/dstz-20261213.md) |
+| 2026-12-15 | WordCut 文稿驱动音视频剪辑 | `潜力` · `项目活跃` | [zzgtylor/WordCut](https://github.com/zzgtylor/WordCut) | 音视频剪辑 | 在浏览器中通过编辑转写文稿剪辑播客和口播视频，文字修改可同步到音视频与字幕。 | [详情](recommend/wordcut-20261213.md) |
+| 2026-12-15 | HiDesign 本地优先原型工作台 | `潜力` · `社区活跃` · `项目活跃` | [YujxZJCN/HiDesign](https://github.com/YujxZJCN/HiDesign) | 产品原型设计 | 将需求梳理、多页线框图、可交互 HTML 原型和直接拖拽编辑整合到本地工作台。 | [详情](recommend/hidesign-20261214.md) |
+| 2026-12-14 | Weights-As-Compute 按需分页 MoE 权重研究平台 | `潜力` · `项目活跃` | [adetion/Weights-As-Compute](https://github.com/adetion/Weights-As-Compute) | 大模型推理与系统研究 | 探索将 MoE 权重保留在 SSD/内存并按 token 分页调用，附可复现的软件、仿真与实验方案。 | [详情](recommend/weights-as-compute-20261215.md) |
+| 2026-12-14 | crossmem 跨编程助手共享项目记忆 | `潜力` · `项目活跃` | [yagcioglutoprak/crossmem](https://github.com/yagcioglutoprak/crossmem) | AI 编程工具 | 通过命令行工具和本地 MCP，让 Codex 读写 Claude Code 的项目记忆。 | [详情](recommend/crossmem-20261214.md) |
+| 2026-12-14 | SciPlot Studio 科研绘图工作台 | `潜力` · `项目活跃` | [Dreamt-Deer-Waking-Fish/sciplot-studio](https://github.com/Dreamt-Deer-Waking-Fish/sciplot-studio) | 科研绘图 | 在浏览器本地生成符合期刊规范的 Matplotlib/Seaborn 绘图源码，支持中英混排和可编辑矢量导出。 | [详情](recommend/sciplot-studio-20261214.md) |
+| 2026-12-14 | InvoiceMerge 电子发票拼版与台账工具 | `潜力` · `项目活跃` | [Dreamt-Deer-Waking-Fish/invoice-merge](https://github.com/Dreamt-Deer-Waking-Fish/invoice-merge) | 财务文档处理 | 在浏览器本地解析电子发票、去重并完成 A4 拼版打印和报销台账导出，全程零上传。 | [详情](recommend/invoice-merge-20261214.md) |
+| 2026-12-14 | BillWrapped 2026 本地账单分析工具 | `潜力` · `项目活跃` | [Dreamt-Deer-Waking-Fish/billwrapped-2026](https://github.com/Dreamt-Deer-Waking-Fish/billwrapped-2026) | 财务数据分析 | 在浏览器本地合并微信与支付宝年度账单，识别内部互转、退款和隐藏订阅并生成复盘图。 | [详情](recommend/billwrapped-2026-20261214.md) |
+| 2026-12-14 | YouTube Transcript Skills 视频字幕技能 | `潜力` · `社区活跃` · `项目活跃` | [tubeagentkit/youtube-transcript-skills](https://github.com/tubeagentkit/youtube-transcript-skills) | AI Agent 技能 | 为 Claude Code、Cursor、Codex 等助手提供 YouTube 字幕读取、视频搜索和频道浏览能力。 | [详情](recommend/youtube-transcript-skills-20261214.md) |
+| 2026-12-14 | 再问一个数：双人数据决策练习 | `潜力` · `项目活跃` | [tryu-ai/one-more-number](https://github.com/tryu-ai/one-more-number) | 数据决策教育 | 通过 12 道中英文互动题练习挑选证据、比较方案和解释决策，附双人题卡与本地模型评分器。 | [详情](recommend/one-more-number-20261214.md) |
+| 2026-12-14 | Clash Sing sing-box 代理客户端 | `潜力` · `项目活跃` | [clash-sing/clash_sing_app](https://github.com/clash-sing/clash_sing_app) | 网络代理客户端 | 面向 Android 和 Windows 的开源客户端，可导入 Clash 订阅并转换为 sing-box 配置。 | [详情](recommend/clash_sing_app-20261214.md) |
+| 2026-12-14 | CopyCraft 可打印字帖生成器 | `潜力` · `社区活跃` · `项目活跃` | [niyongsheng/CopyCraft](https://github.com/niyongsheng/CopyCraft) | 教育与打印工具 | 支持生成 24 种可定制字帖和练习册，并导出 A4 PDF 或 Word；内容在本地处理。 | [详情](recommend/copycraft-20261214.md) |
+| 2026-12-13 | ztxexp Python 实验管理工具 | `潜力` · `项目活跃` | [ztxtech/ztxexp](https://github.com/ztxtech/ztxexp) | 实验管理与分析 | 按已完成记录跳过重复参数实验，并将配置、状态和指标汇总为 pandas 表格。 | [详情](recommend/ztxexp-20261213.md) |
 | 2026-12-12 | AutoHorse GitHub README 动态 SVG 卡片与离线工具 | `潜力` | [autohorsetoplab/autohorse](https://github.com/autohorsetoplab/autohorse) | GitHub README 卡片与开发者工具 | 基于 Cloudflare Workers 的动态 SVG 卡片服务，并提供 9 款纯本地离线开发者工具。 | [详情](recommend/autohorse-20261212.md) |
 | 2026-12-12 | Hup 防刷短视频专注工具 | `潜力` · `项目活跃` | [Yvsleyen00941/Hup](https://github.com/Yvsleyen00941/Hup) | 浏览器专注工具 | 学习时刷短视频会触发提醒，继续浏览则倒数并关闭对应标签页；支持 macOS 和 Windows。 | [详情](recommend/hup-20261212.md) |
+| 2026-12-12 | Astreus AI 智能体框架 | `潜力` · `项目活跃` | [astreus-ai/astreus](https://github.com/astreus-ai/astreus) | TypeScript AI Agent | 为 Node.js 智能体提供持久记忆、RAG、图工作流、子智能体委派和 MCP 工具。 | [详情](recommend/astreus-20261221.md) |
+| 2026-12-12 | Forgetless 上下文管理库 | `潜力` · `项目活跃` | [pzzaworks/forgetless](https://github.com/pzzaworks/forgetless) | 大模型上下文管理 | 用本地向量模型为文本、代码、PDF 和图片切块去重并评分，在 token 预算内保留重要内容。 | [详情](recommend/forgetless-20261228.md) |
 | 2026-12-11 | AI API 中转站监测 CLI | `潜力` · `项目活跃` | [2EU55/jvlang-relay-cli](https://github.com/2EU55/jvlang-relay-cli) | AI API 监测与 MCP | 零依赖 CLI 和只读 MCP 服务，可查询 775+ 家 AI API 中转站的在线状态、失联预警与公开模型报价。 | [详情](recommend/jvlang-relay-cli-20261211.md) |
 | 2026-12-11 | Eikon React 项目脚手架 | `潜力` | [fmw666/eikon-react](https://github.com/fmw666/eikon-react) | React 开发工具 | 用一条命令生成 React 19 + Vite + Tailwind CSS v4 项目，并附带供多种 AI 编程助手使用的规则与任务技能。 | [详情](recommend/eikon-react-20261211.md) |
 | 2026-12-11 | PodLocal 本地 AI 播客工作台 | `潜力` · `项目活跃` | [JinghaoZhao/podlocal](https://github.com/JinghaoZhao/podlocal) | 播客与知识管理 | 本地优先的 AI 播客阅读工具，支持离线转写、双语字幕、播客问答和多种笔记格式导出。 | [详情](recommend/podlocal-20261211.md) |
 | 2026-12-11 | PzzaDocs 文档站框架 | `潜力` · `项目活跃` | [pzzaworks/pzza-docs](https://github.com/pzzaworks/pzza-docs) | Next.js 文档工具 | 将 MDX 文件夹集成到 Next.js 应用，提供侧边栏、搜索、主题、Mermaid、KaTeX 和 llms.txt。 | [详情](recommend/pzza-docs-20261211.md) |
+| 2026-12-11 | Fluent-Qt 桌面控件与可视化设计工具 | `潜力` · `项目活跃` | [calvinhxx/Fluent-Qt](https://github.com/calvinhxx/Fluent-Qt) | Qt 开发工具 | 提供 Qt Widgets 控件库和浏览器页面设计器，可导出 C++、PySide6 代码或 Qt Designer 表单。 | [详情](recommend/Fluent-Qt-20261214.md) |
+| 2026-12-11 | EnvBridge Jupyter 笔记本环境迁移工具 | `潜力` · `项目活跃` | [uniqueopensource/envbridge](https://github.com/uniqueopensource/envbridge) | Python 笔记本工具 | 为 Colab、Kaggle、Jupyter 或 VS Code 生成适配副本，并提供逐单元格检查报告。 | [详情](recommend/envbridge-20261214.md) |
+| 2026-12-11 | PzzaCode 多智能体网格终端 | `潜力` · `项目活跃` | [pzzaworks/pzza-code](https://github.com/pzzaworks/pzza-code) | AI 编程工具 | macOS 网格终端管理器，可并行运行多个 shell 或 AI 编程智能体，并支持 tmux 会话和远程设备。 | [详情](recommend/pzza-code-20261214.md) |
 | 2026-12-10 | Frostline 桌面积雪 | `潜力` · `项目活跃` | [Yvsleyen00941/Frostline](https://github.com/Yvsleyen00941/Frostline) | 桌面个性化工具 | 为 Windows 和 macOS 桌面窗口添加积雪、可交互的雪堆和红色铲雪车效果。 | [详情](recommend/frostline-20261210.md) |
-| 2026-12-10 | Astreus AI 智能体框架 | `潜力` · `项目活跃` | [astreus-ai/astreus](https://github.com/astreus-ai/astreus) | TypeScript AI Agent | 为 Node.js 智能体提供持久记忆、RAG、图工作流、子智能体委派和 MCP 工具。 | [详情](recommend/astreus-20261221.md) |
-| 2026-12-10 | Forgetless 上下文管理库 | `潜力` · `项目活跃` | [pzzaworks/forgetless](https://github.com/pzzaworks/forgetless) | 大模型上下文管理 | 用本地向量模型为文本、代码、PDF 和图片切块去重并评分，在 token 预算内保留重要内容。 | [详情](recommend/forgetless-20261228.md) |
-| 2026-12-10 | PzzaCode 多智能体网格终端 | `潜力` · `项目活跃` | [pzzaworks/pzza-code](https://github.com/pzzaworks/pzza-code) | AI 编程工具 | macOS 网格终端管理器，可并行运行多个 shell 或 AI 编程智能体，并支持 tmux 会话和远程设备。 | [详情](recommend/pzza-code-20261214.md) |
 | 2026-12-10 | 开源新手 Issue 雷达 | `潜力` · `社区活跃` | [TanbirRamim/open-source-radar](https://github.com/TanbirRamim/open-source-radar) | 开源贡献工具 | 每 12 小时筛选活跃项目中未认领的 good first issue，按语言和主题分类，并提供首次 PR 指南。 | [详情](recommend/open-source-radar-20261210.md) |
 | 2026-12-10 | Web2MD 网页转 Markdown 引擎 | `潜力` | [io-oi-ai/web2md](https://github.com/io-oi-ai/web2md) | 网页内容转换 | 将网页提取并转换为干净 Markdown，支持浏览器扩展、CLI 和 MCP server。 | [详情](recommend/web2md-20261210.md) |
 | 2026-12-09 | Awesome Fable 5.2 作品清单 | `高热` · `社区活跃` | [fengyiqicoder/awesome-fable-5.2](https://github.com/fengyiqicoder/awesome-fable-5.2) | AI 创意作品清单 | 收集 Claude Fable 5.2 创作的游戏、3D 场景和网页工具，提供可试玩链接、动图预览与视频演示。 | [详情](recommend/awesome-fable-5.2-20261209.md) |
