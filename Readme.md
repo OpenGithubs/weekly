@@ -4,6 +4,21 @@
 
 > **用户最新开源推荐** [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
 
+## 最新推荐 (展示最近10条)
+| 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 | Swoop 分段进度桌面下载器 | `潜力` · `项目活跃` | [i-mufeng/muffin-swoop](https://github.com/i-mufeng/muffin-swoop) | 桌面下载工具 | Rust 与 egui 编写的下载管理器，支持多连接、断点续传、限速和定时队列，并可视化分段进度。 | [详情](recommend/Swoop-20261216.md) |
+| 2026-12-16 | Moltskin Browser 浏览器测试工作台 | `潜力` · `社区活跃` · `项目活跃` | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | 浏览器自动化与测试 | 基于 Chromium 的浏览器可保留多套隔离登录环境，并通过桌面窗口、CLI 或 MCP 检查网页。 | [详情](recommend/moltskin-browser-20261216.md) |
+| 2026-12-16 | Signal Brief 中英文信号早报 | `潜力` · `项目活跃` | [ChengTang1205/signal-brief](https://github.com/ChengTang1205/signal-brief) | RSS 新闻聚合与去重 | 用 Python 将中英文 RSS 中同一事件的报道归组并保留原文，可回放去重样例并用 GitHub Actions 发布早报。 | [详情](recommend/signal-brief-20261215.md) |
+| 2026-12-15 | DataSimula CC0 测试数据集与校验套件 | `潜力` · `项目活跃` | [aertas77/datasimula-test-fixtures](https://github.com/aertas77/datasimula-test-fixtures) | 测试数据与质量校验 | 提供可复现的 CC0 合成数据集和零依赖 Python 校验脚本，覆盖 SQL、API、JSON Schema 与时序告警场景。 | [详情](recommend/datasimula-test-fixtures-20261215.md) |
+| 2026-12-15 | Rime 结霜专注式 PDF 阅读器 | `潜力` · `项目活跃` | [Yvsleyen00941/Rime](https://github.com/Yvsleyen00941/Rime) | PDF 阅读与专注工具 | 面向 Mac 和 iPad 的 PDF 阅读器，以结霜效果减少屏幕干扰，并保存标准 PDF 批注。 | [详情](recommend/rime-20261215.md) |
+| 2026-12-15 | SeedTopic Reddit 版规预检 MCP | `潜力` · `项目活跃` | [Pocketaigc/seedtopic-mcp](https://github.com/Pocketaigc/seedtopic-mcp) | MCP 与社区运营 | 零第三方依赖的 Python MCP Server，提供 Reddit 版规预检、删帖风险评估和公开可见性核验。 | [详情](recommend/seedtopic-mcp-20261216.md) |
+| 2026-12-15 | Kit JSON 大整数精度检查工具 | `潜力` · `项目活跃` | [chcbz/kit](https://github.com/chcbz/kit) | 文件检查与数据校验 | 在浏览器本地检查 JSON 未加引号整数的精度风险，并按行列定位，不上传或改写文件。 | [详情](recommend/kit-20261213.md) |
+| 2026-12-15 | ECOS 大模型在线自蒸馏校准 | `潜力` · `社区活跃` · `项目活跃` | [AMAP-ML/ECOS](https://github.com/AMAP-ML/ECOS) | 大模型训练与校准 | 提供在线自蒸馏训练与评测代码，可校准目标分布并检查训练是否实际写入校准结果。 | [详情](recommend/ECOS-20261215.md) |
+| 2026-12-15 | DSTZ 证据理论与概率上下界 | `潜力` · `项目活跃` | [ztxtech/dstz](https://github.com/ztxtech/dstz) | 概率建模与证据理论 | 用 Python 计算概率上下界、合并多路传感器观测，并提供中文教程和机器学习示例。 | [详情](recommend/dstz-20261213.md) |
+| 2026-12-15 | WordCut 文稿驱动音视频剪辑 | `潜力` · `项目活跃` | [zzgtylor/WordCut](https://github.com/zzgtylor/WordCut) | 音视频剪辑 | 在浏览器中通过编辑转写文稿剪辑播客和口播视频，文字修改可同步到音视频与字幕。 | [详情](recommend/wordcut-20261213.md) |
+| 2026-12-15 | HiDesign 本地优先原型工作台 | `潜力` · `社区活跃` · `项目活跃` | [YujxZJCN/HiDesign](https://github.com/YujxZJCN/HiDesign) | 产品原型设计 | 将需求梳理、多页线框图、可交互 HTML 原型和直接拖拽编辑整合到本地工作台。 | [详情](recommend/hidesign-20261214.md) |
+
 🏆 **作者热门推荐**:
 
 标签: 🔥 `人气推荐` 💥 `爆款推荐` 🚀 `趋势推荐` ⭐ `高星推荐` 👍 `值得推荐` ✨ `宝藏推荐`
