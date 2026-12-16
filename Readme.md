@@ -1,10 +1,13 @@
 # Github开源项目精选周刊
 
+
+
 ## 一、推荐你的项目
 
 > **用户最新开源推荐** [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
 
-## 最新推荐 (展示最近10条)
+## 1.1最新推荐 (展示最近10条)
+
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-16 | Swoop 分段进度桌面下载器 | `潜力` · `项目活跃` | [i-mufeng/muffin-swoop](https://github.com/i-mufeng/muffin-swoop) | 桌面下载工具 | Rust 与 egui 编写的下载管理器，支持多连接、断点续传、限速和定时队列，并可视化分段进度。 | [详情](recommend/Swoop-20261216.md) |
@@ -19,7 +22,7 @@
 | 2026-12-15 | WordCut 文稿驱动音视频剪辑 | `潜力` · `项目活跃` | [zzgtylor/WordCut](https://github.com/zzgtylor/WordCut) | 音视频剪辑 | 在浏览器中通过编辑转写文稿剪辑播客和口播视频，文字修改可同步到音视频与字幕。 | [详情](recommend/wordcut-20261213.md) |
 | 2026-12-15 | HiDesign 本地优先原型工作台 | `潜力` · `社区活跃` · `项目活跃` | [YujxZJCN/HiDesign](https://github.com/YujxZJCN/HiDesign) | 产品原型设计 | 将需求梳理、多页线框图、可交互 HTML 原型和直接拖拽编辑整合到本地工作台。 | [详情](recommend/hidesign-20261214.md) |
 
-🏆 **作者热门推荐**:
+## 1.2、**作者热门推荐**:
 
 标签: 🔥 `人气推荐` 💥 `爆款推荐` 🚀 `趋势推荐` ⭐ `高星推荐` 👍 `值得推荐` ✨ `宝藏推荐`
 
