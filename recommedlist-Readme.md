@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (97个)
+## 二、用户推荐项目列表 (108个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,17 @@
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 | snagbook 编码代理 bug 仓库 | `潜力` · `项目活跃` | [SnagBook/snagbook](https://github.com/SnagBook/snagbook) | 编码代理协作工具 | 把 bug 和技术债记成 git 仓库里的 Markdown 文件，附带 Agent Skills 让编码代理记下工作中发现的问题，计划时再带上未关闭条目。 | [详情](recommend/snagbook-20261218.md) |
+| 2026-12-17 | Piⁿ Pi 对话旁代码差异工作台 | `潜力` · `项目活跃` | [zhexusun10/Pi-n](https://github.com/zhexusun10/Pi-n) | AI 编程工作台 | 基于 Pi 的本地 AI 编程工作台，可对照代码差异、打开终端复跑测试，跨模块时多个 Pi 按依赖并行工作。 | [详情](recommend/Pi-n-20261217.md) |
+| 2026-12-17 | AI Game Dev Assistant 编程助手游戏开发工具 | `潜力` · `项目活跃` | [DragonKingIO/ai-game-dev-assistant](https://github.com/DragonKingIO/ai-game-dev-assistant) | AI Agent 工具 | 开源 Agent Skill 和 Python CLI，让编程助手导出游戏、检查 WebGL 交互，并按需调用 Google Colab 处理渲染任务。 | [详情](recommend/ai-game-dev-assistant-20261217.md) |
+| 2026-12-17 | Robosled 多代理测试内存队列 | `潜力` · `项目活跃` | [robosled/robosled](https://github.com/robosled/robosled) | 开发工具与内存管理 | Rust 编写的命令行队列，管理编码代理并行运行的测试和构建，记住每条命令上次内存占用，等机器空出足够内存再启动。 | [详情](recommend/robosled-20261217.md) |
+| 2026-12-17 | ScrapingRabbit MCP AI 网页数据接口 | `潜力` · `项目活跃` | [scrapingrabbit/scrapingrabbit-mcp](https://github.com/scrapingrabbit/scrapingrabbit-mcp) | MCP 与网页数据 | MCP 服务器，让 Claude Code、Cursor 等直接获取 YouTube 字幕、TikTok、Amazon 商品、Google 搜索等公开网页数据并返回 JSON。 | [详情](recommend/scrapingrabbit-mcp-20261217.md) |
+| 2026-12-17 | Drybag 编码代理个人规则记忆 | `潜力` · `项目活跃` | [dry-bag/drybag](https://github.com/dry-bag/drybag) | AI 编程工具与个人配置 | 把 Claude Code 的个人规则、技能、钩子和记忆笔记放进私有 git 仓库，按项目加载，项目仓库保持干净。 | [详情](recommend/drybag-20261217.md) |
+| 2026-12-17 | Maiyulao CAD AI 读改 DWG 图纸 | `潜力` · `社区活跃` · `项目活跃` | [daugf2527/maiyulao-cad](https://github.com/daugf2527/maiyulao-cad) | AI MCP 与工程 CAD | 纯 Rust 单文件 MCP 工具，免 AutoCAD/ODA，让 AI 直接读、画、改 DWG/DXF 图纸，算量审图、出矢量 PDF。 | [详情](recommend/maiyulao-cad-20261217.md) |
+| 2026-12-17 | 随言 Cadenza Mac 离线听写 | `潜力` · `项目活跃` | [DragonKingIO/Cadenza-voice](https://github.com/DragonKingIO/Cadenza-voice) | macOS 语音输入与本地化 | 按住 Option 键说话，松开后本地识别文字插到光标处，支持 macOS 14+ 的 Apple 芯片和 Intel Mac。 | [详情](recommend/Cadenza-voice-20261217.md) |
+| 2026-12-16 | sdkm 跨平台 SDK 版本管理器 | `潜力` · `项目活跃` | [borenchan/sdkmate](https://github.com/borenchan/sdkmate) | 开发工具与版本管理 | 纯 Rust 编写的跨平台 SDK 版本管理器，统一管理 Java、Node.js、Python、Go、Maven 等 40+ 开发工具版本，提供 CLI 与 GPUI 桌面端。 | [详情](recommend/sdkmate-20261216.md) |
+| 2026-12-16 | PicoClaw 轻量个人 AI 助手 | `潜力` · `社区活跃` · `项目活跃` | [afjcjsbx/picoclaw](https://github.com/afjcjsbx/picoclaw) | AI Agent 与轻量服务 | Go 编写的社区维护版，单文件二进制、内存 10-20MB，支持 19+ 聊天渠道、30+ 模型 Provider，可运行在树莓派、龙芯等低成本设备。 | [详情](recommend/picoclaw-20261216.md) |
+| 2026-12-16 | a7S Builder Cloudflare AI SaaS 脚手架 | `潜力` · `项目活跃` | [A7s-AI/a7s-builder](https://github.com/A7s-AI/a7s-builder) | SaaS 脚手架与全栈开发 | MIT 开源的 Cloudflare 原生 AI 产品全栈脚手架与 SaaS Starter，基于 TanStack Start 与 Workers/D1/R2，支持免 Docker 3 分钟本地预览。 | [详情](recommend/a7s-builder-20261216.md) |
 | 2026-12-16 | Swoop 分段进度桌面下载器 | `潜力` · `项目活跃` | [i-mufeng/muffin-swoop](https://github.com/i-mufeng/muffin-swoop) | 桌面下载工具 | Rust 与 egui 编写的下载管理器，支持多连接、断点续传、限速和定时队列，并可视化分段进度。 | [详情](recommend/Swoop-20261216.md) |
 | 2026-12-16 | Moltskin Browser 浏览器测试工作台 | `潜力` · `社区活跃` · `项目活跃` | [yushui2022/Moltskin-Browser](https://github.com/yushui2022/Moltskin-Browser) | 浏览器自动化与测试 | 基于 Chromium 的浏览器可保留多套隔离登录环境，并通过桌面窗口、CLI 或 MCP 检查网页。 | [详情](recommend/moltskin-browser-20261216.md) |
 | 2026-12-16 | Signal Brief 中英文信号早报 | `潜力` · `项目活跃` | [ChengTang1205/signal-brief](https://github.com/ChengTang1205/signal-brief) | RSS 新闻聚合与去重 | 用 Python 将中英文 RSS 中同一事件的报道归组并保留原文，可回放去重样例并用 GitHub Actions 发布早报。 | [详情](recommend/signal-brief-20261215.md) |
