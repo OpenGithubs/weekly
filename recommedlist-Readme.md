@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (108个)
+## 二、用户推荐项目列表 (109个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,7 @@
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-18 | WordTap 英文查词与跟打练习 | `潜力` · `项目活跃` | [hawkhai/wordtap.cn](https://github.com/hawkhai/wordtap.cn) | 英语学习与拼写练习 | 粘贴英文段落，点词查音标和中文释义，再用原文逐句跟打，敲错时提示具体哪个字母出了错。 | [详情](recommend/wordtap-20261218.md) |
 | 2026-12-18 | snagbook 编码代理 bug 仓库 | `潜力` · `项目活跃` | [SnagBook/snagbook](https://github.com/SnagBook/snagbook) | 编码代理协作工具 | 把 bug 和技术债记成 git 仓库里的 Markdown 文件，附带 Agent Skills 让编码代理记下工作中发现的问题，计划时再带上未关闭条目。 | [详情](recommend/snagbook-20261218.md) |
 | 2026-12-17 | Piⁿ Pi 对话旁代码差异工作台 | `潜力` · `项目活跃` | [zhexusun10/Pi-n](https://github.com/zhexusun10/Pi-n) | AI 编程工作台 | 基于 Pi 的本地 AI 编程工作台，可对照代码差异、打开终端复跑测试，跨模块时多个 Pi 按依赖并行工作。 | [详情](recommend/Pi-n-20261217.md) |
 | 2026-12-17 | AI Game Dev Assistant 编程助手游戏开发工具 | `潜力` · `项目活跃` | [DragonKingIO/ai-game-dev-assistant](https://github.com/DragonKingIO/ai-game-dev-assistant) | AI Agent 工具 | 开源 Agent Skill 和 Python CLI，让编程助手导出游戏、检查 WebGL 交互，并按需调用 Google Colab 处理渲染任务。 | [详情](recommend/ai-game-dev-assistant-20261217.md) |
