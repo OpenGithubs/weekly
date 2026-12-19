@@ -14,16 +14,16 @@
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-18 | WordTap 英文查词与跟打练习 | `潜力` · `项目活跃` | [hawkhai/wordtap.cn](https://github.com/hawkhai/wordtap.cn) | 英语学习与拼写练习 | 粘贴英文段落，点词查音标和中文释义，再用原文逐句跟打，敲错时提示具体哪个字母出了错。 | [详情](recommend/wordtap-20261218.md) |
-| 2026-12-18 | snagbook 编码代理 bug 仓库 | `潜力` · `项目活跃` | [SnagBook/snagbook](https://github.com/SnagBook/snagbook) | 编码代理协作工具 | 把 bug 和技术债记成 git 仓库里的 Markdown 文件，附带 Agent Skills 让编码代理记下工作中发现的问题，计划时再带上未关闭条目。 | [详情](recommend/snagbook-20261218.md) |
-| 2026-12-17 | Piⁿ Pi 对话旁代码差异工作台 | `潜力` · `项目活跃` | [zhexusun10/Pi-n](https://github.com/zhexusun10/Pi-n) | AI 编程工作台 | 基于 Pi 的本地 AI 编程工作台，可对照代码差异、打开终端复跑测试，跨模块时多个 Pi 按依赖并行工作。 | [详情](recommend/Pi-n-20261217.md) |
-| 2026-12-17 | AI Game Dev Assistant 编程助手游戏开发工具 | `潜力` · `项目活跃` | [DragonKingIO/ai-game-dev-assistant](https://github.com/DragonKingIO/ai-game-dev-assistant) | AI Agent 工具 | 开源 Agent Skill 和 Python CLI，让编程助手导出游戏、检查 WebGL 交互，并按需调用 Google Colab 处理渲染任务。 | [详情](recommend/ai-game-dev-assistant-20261217.md) |
-| 2026-12-17 | Robosled 多代理测试内存队列 | `潜力` · `项目活跃` | [robosled/robosled](https://github.com/robosled/robosled) | 开发工具与内存管理 | Rust 编写的命令行队列，管理编码代理并行运行的测试和构建，记住每条命令上次内存占用，等机器空出足够内存再启动。 | [详情](recommend/robosled-20261217.md) |
-| 2026-12-17 | ScrapingRabbit MCP AI 网页数据接口 | `潜力` · `项目活跃` | [scrapingrabbit/scrapingrabbit-mcp](https://github.com/scrapingrabbit/scrapingrabbit-mcp) | MCP 与网页数据 | MCP 服务器，让 Claude Code、Cursor 等直接获取 YouTube 字幕、TikTok、Amazon 商品、Google 搜索等公开网页数据并返回 JSON。 | [详情](recommend/scrapingrabbit-mcp-20261217.md) |
-| 2026-12-17 | Drybag 编码代理个人规则记忆 | `潜力` · `项目活跃` | [dry-bag/drybag](https://github.com/dry-bag/drybag) | AI 编程工具与个人配置 | 把 Claude Code 的个人规则、技能、钩子和记忆笔记放进私有 git 仓库，按项目加载，项目仓库保持干净。 | [详情](recommend/drybag-20261217.md) |
-| 2026-12-17 | Maiyulao CAD AI 读改 DWG 图纸 | `潜力` · `社区活跃` · `项目活跃` | [daugf2527/maiyulao-cad](https://github.com/daugf2527/maiyulao-cad) | AI MCP 与工程 CAD | 纯 Rust 单文件 MCP 工具，免 AutoCAD/ODA，让 AI 直接读、画、改 DWG/DXF 图纸，算量审图、出矢量 PDF。 | [详情](recommend/maiyulao-cad-20261217.md) |
-| 2026-12-17 | 随言 Cadenza Mac 离线听写 | `潜力` · `项目活跃` | [DragonKingIO/Cadenza-voice](https://github.com/DragonKingIO/Cadenza-voice) | macOS 语音输入与本地化 | 按住 Option 键说话，松开后本地识别文字插到光标处，支持 macOS 14+ 的 Apple 芯片和 Intel Mac。 | [详情](recommend/Cadenza-voice-20261217.md) |
-| 2026-12-16 | sdkm 跨平台 SDK 版本管理器 | `潜力` · `项目活跃` | [borenchan/sdkmate](https://github.com/borenchan/sdkmate) | 开发工具与版本管理 | 纯 Rust 编写的跨平台 SDK 版本管理器，统一管理 Java、Node.js、Python、Go、Maven 等 40+ 开发工具版本，提供 CLI 与 GPUI 桌面端。 | [详情](recommend/sdkmate-20261216.md) |
+| 2026-12-19 | Pitstop 任务排队与检查点切换器 | `潜力` · `项目活跃` | [jackpas23/pitstop](https://github.com/jackpas23/pitstop) | AI 编程工具 | 开源 Python CLI 和 Claude Code 插件，独立任务排队执行，长任务可从本地检查点继续。 | [详情](recommend/pitstop-20261219.md) |
+| 2026-12-19 | Skydive Worker 自进化办公工作台 | `潜力` · `项目活跃` | [octer-ai/skydive_worker](https://github.com/octer-ai/skydive_worker) | AI 办公工作台 | Mac 办公软件，把飞书会话、工作队列、日程和自进化记忆放在一起，让数字员工接着做完之前的事。 | [详情](recommend/skydive_worker-20261219.md) |
+| 2026-12-19 | FluentCopy Windows 文件传输工具 | `潜力` · `项目活跃` | [cao123-2024/FluentCopy](https://github.com/cao123-2024/FluentCopy) | Windows 文件管理 | 面向 Windows 10/11 的文件传输工具，沿用资源管理器拖放习惯，提供进度浮窗、停止并回滚和历史撤销。 | [详情](recommend/FluentCopy-20261219.md) |
+| 2026-12-19 | Android Phone Bridge 手机 MCP 桥接工具 | `潜力` · `社区活跃` · `项目活跃` | [hsd221/android-phone-bridge](https://github.com/hsd221/android-phone-bridge) | AI Agent 移动端 | 自托管、免 Root 的 Android 11+ MCP 桥接，手机主动出站直连，低 Token 控件树与分应用读写控权。 | [详情](recommend/android-phone-bridge-20261219.md) |
+| 2026-12-19 | AI 小说创作工作台 | `人气` · `社区活跃` · `项目活跃` | [ExplosiveCoderflome/AI-Novel-Writing-Assistant](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant) | AI 创意写作 | 免费开源 AI 长篇小说写作桌面软件，约 3,750 星，自动导演从一句灵感规划方向、人物和章节，再逐章写完整长篇。 | [详情](recommend/ai-novel-writing-assistant-20261219.md) |
+| 2026-12-19 | 票汇通 数电发票汇总 Excel | `潜力` · `项目活跃` | [ylty1516/piaohuitong-invoice-excel](https://github.com/ylty1516/piaohuitong-invoice-excel) | 财务文档处理 | 100% 纯本地零上传解析 PDF/OFD/XML 数电发票，一键导出带公式 3 表 Excel 报销汇总与查重标红。 | [详情](recommend/piaohuitong-invoice-excel-20261219.md) |
+| 2026-12-19 | Clash Kill Switch 严格出口保护 | `潜力` · `项目活跃` | [makelifeasier/Clash-Kill-Switch-SuperPower](https://github.com/makelifeasier/Clash-Kill-Switch-SuperPower) | 网络代理客户端 | Windows 11 Clash Verge Rev 防直连工具，改路由前先断流，为指定应用核验专用代理的出口 IP。 | [详情](recommend/clash-kill-switch-20261219.md) |
+| 2026-12-19 | 超星课件极速扫描下载 | `潜力` | [makelifeasier/chaoxing-pdfdownloader-courseware](https://github.com/makelifeasier/chaoxing-pdfdownloader-courseware) | 浏览器扩展 | Chrome/Edge 扩展，最多 6 个课节并行扫描，跨章节预览勾选课件并按类型打包 ZIP，中断后可续。 | [详情](recommend/chaoxing-courseware-20261219.md) |
+| 2026-12-18 | cite-or-die AI 引用核查插件 | `潜力` | [VelVet8418/cite-or-die](https://github.com/VelVet8418/cite-or-die) | AI Agent 工具 | Claude Code 调研插件，给每条说法编号，把原文摘录和最终删改理由一起留在报告旁边。 | [详情](recommend/cite-or-die-20261218.md) |
+| 2026-12-18 | Bklit UI 带动画的 React 图表组件 | `潜力` · `社区活跃` · `项目活跃` | [bklit/bklit-ui](https://github.com/bklit/bklit-ui) | 数据可视化 | 开源 React 动画图表组件库，基于 d3 和 Motion，通过 shadcn registry 安装，支持 20+ 图表类型。 | [详情](recommend/bklit-20261218.md) |
 
 ## 作者热门推荐
 
