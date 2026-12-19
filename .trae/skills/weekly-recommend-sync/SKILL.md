@@ -1,34 +1,34 @@
 ---
 name: weekly-recommend-sync
-description: 将 recommend/ 新 PR 合并的推荐文件同步到 Readme.md 和 recommedlist-Readme.md. Use when the user asks to add latest projects, sync new recommends, or update the two list files from recommend/ directory.
+description: 同步 recommend/ 新 PR 到两个列表文件并刷新作者热门推荐. Use when the user asks to add latest projects, sync new recommends, or update Readme.md and recommedlist-Readme.md.
 ---
 
 # Weekly Recommend Sync
 
-每天（或用户触发时）将 `recommend/` 目录里新提交的项目推荐文件，同步到两个索引文件：
+每天（或用户触发时）执行三件事：
 
-- **首页** `Readme.md` → 「最新推荐-展示近10条」表格，始终只保留最新 10 条
-- **总列表** `recommedlist-Readme.md` → 完整表格，维护总行数计数（`(N个)`）
+1. **首页最新推荐** `Readme.md` → 「最新推荐-展示近10条」表格，始终只保留最新 10 条
+2. **用户推荐总列表** `recommedlist-Readme.md` → 完整表格，维护总行数计数（`(N个)`）
+3. **作者热门推荐** `Readme.md` → 「作者热门推荐」表格，从上游仓库拉取最新榜单
 
-不触碰「作者热门推荐」、期刊汇总、贡献者名单等区块。
+不触碰期刊汇总、贡献者名单等区块。
 
 ## 触发条件
 
 以下请求都应当触发本 skill：
 
-- 「同步/更新推荐列表」「增加最新项目」「整理 skill」
+- 「同步/更新推荐列表」「增加最新项目」「整理推荐」
 - 点名修改 `Readme.md` + `recommedlist-Readme.md` 并从 `recommend/` 读取内容
 - 明确给出新增文件名（如 `recommend/foo-20261218.md`）
+- 单独要求刷新「作者热门推荐」
 
 ## 执行步骤
 
-### 1. 确定增量
+### 1. 确定增量（最新推荐 + 总列表）
 
 ```bash
 cd /opt/projects/weekly
 git fetch origin
-# 推荐文件 = recommend/ 下所有 .md（排除 README.md）
-# 推荐日期 = 文件名末尾 YYYYMMDD，或优先项目 commit 时间（见规则）
 git diff origin/main...HEAD --name-only -- 'recommend/*.md'  # 自上次拉取后新增
 ```
 
@@ -71,7 +71,7 @@ git diff origin/main...HEAD --name-only -- 'recommend/*.md'  # 自上次拉取�
 
 以下分类够用就好，**不要每次都发明新分类**：
 
-`AI Agent 工具` · `AI MCP` · `AI 编程工具` · `大模型训练` · `大模型推理` · `AI 视频创作` · `AI 写作优化` · `AI 创意写作` · `AI 图像工作流` · `AI 教育学习` · `AI Agent 移动工具` · `MCP 与网页数据` · `MCP 与社区运营` · `AI 数据与趋势` · `AI Agent 工具` · `桌面下载工具` · `桌面自动化` · `浏览器自动化与测试` · `浏览器扩展` · `网络代理客户端` · `SaaS 脚手架与全栈开发` · `开发工具与版本管理` · `开发工具与内存管理` · `测试数据与质量校验` · `文件检查与数据校验` · `财务文档处理` · `财务数据分析` · `RSS 新闻聚合` · `音视频剪辑` · `macOS 专注工具` · `macOS 音乐工具` · `macOS 语音输入` · `macOS 金融工具` · `PDF 阅读` · `英语学习与拼写练习` · `无线互传工具` · `短视频工具` · `网页抓取` · `NLP 检索与去重` · `开源贡献工具` · `开源新手 Issue 雷达` · `SSH 与服务器运维` · `HarmonyOS 开发工具` · `Rust 迁移与测试` · `数学形式化工具` · `研究工具` · `知识库与笔记` · `隐私与数据安全` · `工作流引擎` · `实验管理与分析`
+`AI Agent 工具` · `AI MCP` · `AI 编程工具` · `大模型训练` · `大模型推理` · `AI 视频创作` · `AI 写作优化` · `AI 创意写作` · `AI 图像工作流` · `AI 教育学习` · `AI Agent 移动工具` · `MCP 与网页数据` · `MCP 与社区运营` · `AI 数据与趋势` · `桌面下载工具` · `桌面自动化` · `浏览器自动化与测试` · `浏览器扩展` · `网络代理客户端` · `SaaS 脚手架与全栈开发` · `开发工具与版本管理` · `开发工具与内存管理` · `测试数据与质量校验` · `文件检查与数据校验` · `财务文档处理` · `财务数据分析` · `RSS 新闻聚合` · `音视频剪辑` · `macOS 专注工具` · `macOS 音乐工具` · `macOS 语音输入` · `macOS 金融工具` · `PDF 阅读` · `英语学习与拼写练习` · `无线互传工具` · `短视频工具` · `网页抓取` · `NLP 检索与去重` · `开源贡献工具` · `开源新手 Issue 雷达` · `SSH 与服务器运维` · `HarmonyOS 开发工具` · `Rust 迁移与测试` · `数学形式化工具` · `研究工具` · `知识库与笔记` · `隐私与数据安全` · `工作流引擎` · `实验管理与分析` · `Windows 文件管理` · `AI Agent 移动端` · `AI 办公工作台` · `编码代理协作工具` · `iOS 与 AI Agent` · `数据可视化` · `AI Agent 插件`
 
 如果上面找不到，就在列表末尾追加，**保持分类命名统一、不重叠**。
 
@@ -88,11 +88,35 @@ git diff origin/main...HEAD --name-only -- 'recommend/*.md'  # 自上次拉取�
 2. 新项目按推荐日期倒序插入顶部（紧挨表头下一行）
 3. 已存在的项目**不要改动**，除非用户明确要求
 
-### 7. 排序
+### 7. 作者热门推荐（Readme.md）
 
-两个表格都按「推荐日期」列倒序（新在上）。同一天的项目保持稳定顺序（文件名字母序或解析到的顺序即可）。
+**数据源**：上游仓库 `https://github.com/OpenGithubs/OpenGithubs` 的 README，拉取页面内容后定位 `🏆 **作者热门推荐**:` 下方的 Markdown 表格。
 
-### 8. 提交验证
+**更新步骤**：
+
+1. 用 `WebFetch` 拉取 `https://github.com/OpenGithubs/OpenGithubs` 的页面
+2. 从返回内容里抽取「作者热门推荐」区块的完整表格（包含表头、分隔线、所有数据行，直到下一个 `##` 或 `> 三、` 之前）
+3. 将 Readme.md 中 `## 作者热门推荐` 与 `🤝 **欢迎投稿**` 之间的旧表格替换为上游最新表格
+4. 表格格式需转换为本仓库风格：
+   - 作者头像改用 `<img src="https://github.com/<username>.png?size=24" width="24" height="24" /> [username](url) ([#PR](url))`
+   - 项目地址列保留上游的 emoji 后缀（`✨` `🔥` `🚀` `👍` `⭐`），直接跟在链接之后
+   - 上游的简介措辞比本地更精炼，**以上游为准**直接替换
+5. 如果上游今天还没更新（最新一条推荐时间 ≤ 本地已有），跳过此步骤
+
+**替换边界**：
+
+```
+从：  | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
+到：  🤝 **欢迎投稿，如何参与推荐**：参考[推荐模板]
+```
+
+### 8. 排序
+
+最新推荐和总列表两个表格都按「推荐日期」列倒序（新在上）。同一天的项目保持稳定顺序（文件名字母序或解析到的顺序即可）。
+
+作者热门推荐表格天然按推荐时间倒序，直接用上游顺序即可，**不要重排**。
+
+### 9. 提交验证
 
 更新完后必须验证：
 
@@ -102,28 +126,32 @@ cd /opt/projects/weekly
 echo "总数文字: $(grep -oP '\d+(?=个)' recommedlist-Readme.md | head -1)"
 echo "表格行数: $(awk '/^\| 2026-/{c++} END{print c}' recommedlist-Readme.md)"
 
-# Readme.md 首页只展示 10 条
+# Readme.md 最新推荐只展示 10 条
 echo "首页条数: $(awk '/^## 最新推荐-展示近10条/{flag=1; next} /^## 作者热门推荐/{flag=0} flag && /^\| 2026-/{c++} END{print c}' Readme.md)"
+
+# 作者热门推荐不为空
+echo "热门作者: $(awk '/^## 作者热门推荐/{flag=1; next} /^🤝/{flag=0} flag && /^\| 2026-/{c++} END{print c}' Readme.md)"
 
 # git 状态
 git diff --stat
 ```
 
-计数和行数必须一致；首页必须是 10 条。
+计数和行数必须一致；首页必须是 10 条；热门作者至少有一条。
 
 ## 不做的事
 
 - 不修改已有项目的条目（除非用户明确要求改推荐日期或换标签）
 - 不自动生成 commit message；修改完只报告结果，由用户决定是否 commit
-- 不改动「作者热门推荐」表格、期刊汇总、贡献者名单
+- 不改动期刊汇总、贡献者名单、榜单数据区块
 - 不改动 `recommend/` 目录里的任何文件
 
 ## 示例提交说明（用户决定 commit 时参考）
 
 ```
-docs: 同步 recommend/ 新增推荐到 Readme.md 和 recommedlist-Readme.md
+docs: 同步 recommend/ 新增推荐并刷新作者热门推荐
 
 - 新增 N 个项目: aaa, bbb, ccc
 - 总计数从 X 更新为 Y
-- 首页近 10 条同步更新
+- 首页近 10 条同步刷新
+- 作者热门推荐同步到 2026-MM-DD 上游榜单
 ```
