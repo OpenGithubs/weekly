@@ -24,15 +24,28 @@ description: 同步 recommend/ 新 PR 到两个列表文件并刷新作者热门
 
 ## 执行步骤
 
+### 0. 拉取远端最新（同步前必做）
+
+```bash
+cd /opt/projects/weekly
+git pull --rebase origin main
+```
+
+如果 pull 有冲突，提示用户手动解决后再继续。
+
 ### 1. 确定增量（最新推荐 + 总列表）
 
 ```bash
 cd /opt/projects/weekly
-git fetch origin
-git diff origin/main...HEAD --name-only -- 'recommend/*.md'  # 自上次拉取后新增
+# 推荐文件 = recommend/ 下所有 .md（排除 README.md）
+# 推荐日期 = 文件名末尾 YYYYMMDD，或优先项目 commit 时间（见规则）
+git diff HEAD --name-only -- 'recommend/*.md'  # 未合并到 main 的新增/变更文件
+ls recommend/*-2026*.md 2>/dev/null            # 兜底：列出所有推荐文件人工比对
 ```
 
-如果用户明确给出了文件名，直接用给出的文件，跳过 git 对比。
+如果用户明确给出了文件名或起始日期（如「2026-12-20 及以后」），直接用用户范围，跳过 git diff。
+
+比对方法：对每个候选文件，`grep -q "<文件名中的 slug>" recommedlist-Readme.md`，命中则已存在，否则为新增。
 
 ### 2. 解析每个推荐文件
 

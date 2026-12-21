@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (121个)
+## 二、用户推荐项目列表 (127个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,12 @@
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 | FlareTune Cloudflare 私人流媒体音乐站 | `潜力` · `项目活跃` | [arctan303/FlareTune](https://github.com/arctan303/FlareTune) | macOS 音乐工具 | 基于 Cloudflare Workers + D1 + R2 的开源私人流媒体音乐站，Web 曲库 + 原生 Android 客户端，一键部署零 VPS。 | [详情](recommend/flaretune-20261221.md) |
+| 2026-12-20 | 咖啡因半衰期与睡前截止数据集 | `潜力` · `项目活跃` | [carrabre/caffeine-half-life-and-sleep-data](https://github.com/carrabre/caffeine-half-life-and-sleep-data) | 研究工具 | 基于 EFSA 2015 的 31 种饮品咖啡因开放数据集、零依赖 Python 3 CLI 和可打印参考图（CC-BY-4.0）。 | [详情](recommend/caffeine-half-life-and-sleep-data-20261220.md) |
+| 2026-12-20 | CueReplay 听招 Windows 复盘与朗读 | `潜力` · `项目活跃` | [a842869143-source/cuereplay](https://github.com/a842869143-source/cuereplay) | Windows 复盘工具 | Windows 上的复盘与朗读工具，从最近 12 秒采样或录像挑三帧圈出错过的细节，听一句提示再试。 | [详情](recommend/cuereplay-20261220.md) |
+| 2026-12-20 | FolioTrail Rust 双栏文件管理器 | `潜力` · `项目活跃` | [ayanamilmy/foliotrail](https://github.com/ayanamilmy/foliotrail) | Windows 文件管理 | Rust 写的开源双栏文件管理器，Windows 版能按内容核对两个目录，找出换名、被覆盖或找不到的原件。 | [详情](recommend/foliotrail-20261220.md) |
+| 2026-12-20 | rfrp 兼容 frp 的 Rust 内网穿透 | `潜力` · `项目活跃` | [HuChengSheng/rfrp](https://github.com/HuChengSheng/rfrp) | 网络代理客户端 | Rust 重写 frp 核心的高性能内网穿透工具，兼容与原版混合部署，原生模式吞吐量比 frp 高 50.6%。 | [详情](recommend/rfrp-20261220.md) |
+| 2026-12-19 | 知命 ZhiMing 八字星盘塔罗 AI | `潜力` · `项目活跃` | [stanGSA/ZhiMing](https://github.com/stanGSA/ZhiMing) | AI Agent 插件 | 同一份出生资料排八字画星盘，也能自己选牌翻牌让 AI 对照牌面解读，可单独接入 10 个 MCP 工具。 | [详情](recommend/ZhiMing-20261219.md) |
 | 2026-12-19 | Pitstop 任务排队与检查点切换器 | `潜力` · `项目活跃` | [jackpas23/pitstop](https://github.com/jackpas23/pitstop) | AI 编程工具 | 开源 Python CLI 和 Claude Code 插件，独立任务排队执行，长任务可从本地检查点继续。 | [详情](recommend/pitstop-20261219.md) |
 | 2026-12-19 | Skydive Worker 自进化办公工作台 | `潜力` · `项目活跃` | [octer-ai/skydive_worker](https://github.com/octer-ai/skydive_worker) | AI 办公工作台 | Mac 办公软件，把飞书会话、工作队列、日程和自进化记忆放在一起，让数字员工接着做完之前的事。 | [详情](recommend/skydive_worker-20261219.md) |
 | 2026-12-19 | FluentCopy Windows 文件传输工具 | `潜力` · `项目活跃` | [cao123-2024/FluentCopy](https://github.com/cao123-2024/FluentCopy) | Windows 文件管理 | 面向 Windows 10/11 的文件传输工具，沿用资源管理器拖放习惯，提供进度浮窗、停止并回滚和历史撤销。 | [详情](recommend/FluentCopy-20261219.md) |
