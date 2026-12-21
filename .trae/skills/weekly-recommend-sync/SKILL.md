@@ -101,6 +101,18 @@ ls recommend/*-2026*.md 2>/dev/null            # 兜底：列出所有推荐文�
 2. 新项目按推荐日期倒序插入顶部（紧挨表头下一行）
 3. 已存在的项目**不要改动**，除非用户明确要求
 
+### 6.5 同步首页计数（Readme.md）
+
+Readme.md 首页行 11 有一个动态计数引用，格式为：
+
+```
+> **用户最新开源推荐** · 共 **N** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
+```
+
+从 recommedlist-Readme.md 的 `## 二、用户推荐项目列表 (N个)` 提取最新 N 值，把首页行 11 中 `共 **N** 个项目` 的 N 替换成新值。
+
+替换方法：`grep -oP '用户推荐项目列表 \(\K\d+' recommedlist-Readme.md | head -1` 拿到 N，再 `sed` 或 `Edit` 替换首页的数字部分。
+
 ### 7. 作者热门推荐（Readme.md）
 
 **数据源**：上游仓库 `https://github.com/OpenGithubs/OpenGithubs` 的 README，拉取页面内容后定位 `🏆 **作者热门推荐**:` 下方的 Markdown 表格。
