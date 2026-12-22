@@ -8,22 +8,22 @@
 
 ## 一、推荐你的项目
 
-> **用户最新开源推荐** · 共 **127** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
+> **用户最新开源推荐** · 共 **137** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
 
 ## 最新推荐
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-21 | FlareTune Cloudflare 私人流媒体音乐站 | `潜力` · `项目活跃` | [arctan303/FlareTune](https://github.com/arctan303/FlareTune) | macOS 音乐工具 | 基于 Cloudflare Workers + D1 + R2 的开源私人流媒体音乐站，Web 曲库 + 原生 Android 客户端，一键部署零 VPS。 | [详情](recommend/flaretune-20261221.md) |
-| 2026-12-20 | 咖啡因半衰期与睡前截止数据集 | `潜力` · `项目活跃` | [carrabre/caffeine-half-life-and-sleep-data](https://github.com/carrabre/caffeine-half-life-and-sleep-data) | 研究工具 | 基于 EFSA 2015 的 31 种饮品咖啡因开放数据集、零依赖 Python 3 CLI 和可打印参考图（CC-BY-4.0）。 | [详情](recommend/caffeine-half-life-and-sleep-data-20261220.md) |
-| 2026-12-20 | CueReplay 听招 Windows 复盘与朗读 | `潜力` · `项目活跃` | [a842869143-source/cuereplay](https://github.com/a842869143-source/cuereplay) | Windows 复盘工具 | Windows 上的复盘与朗读工具，从最近 12 秒采样或录像挑三帧圈出错过的细节，听一句提示再试。 | [详情](recommend/cuereplay-20261220.md) |
-| 2026-12-20 | FolioTrail Rust 双栏文件管理器 | `潜力` · `项目活跃` | [ayanamilmy/foliotrail](https://github.com/ayanamilmy/foliotrail) | Windows 文件管理 | Rust 写的开源双栏文件管理器，Windows 版能按内容核对两个目录，找出换名、被覆盖或找不到的原件。 | [详情](recommend/foliotrail-20261220.md) |
-| 2026-12-20 | rfrp 兼容 frp 的 Rust 内网穿透 | `潜力` · `项目活跃` | [HuChengSheng/rfrp](https://github.com/HuChengSheng/rfrp) | 网络代理客户端 | Rust 重写 frp 核心的高性能内网穿透工具，兼容与原版混合部署，原生模式吞吐量比 frp 高 50.6%。 | [详情](recommend/rfrp-20261220.md) |
-| 2026-12-19 | 知命 ZhiMing 八字星盘塔罗 AI | `潜力` · `项目活跃` | [stanGSA/ZhiMing](https://github.com/stanGSA/ZhiMing) | AI Agent 插件 | 同一份出生资料排八字画星盘，也能自己选牌翻牌让 AI 对照牌面解读，可单独接入 10 个 MCP 工具。 | [详情](recommend/ZhiMing-20261219.md) |
-| 2026-12-19 | Pitstop 任务排队与检查点切换器 | `潜力` · `项目活跃` | [jackpas23/pitstop](https://github.com/jackpas23/pitstop) | AI 编程工具 | 开源 Python CLI 和 Claude Code 插件，独立任务排队执行，长任务可从本地检查点继续。 | [详情](recommend/pitstop-20261219.md) |
-| 2026-12-19 | Skydive Worker 自进化办公工作台 | `潜力` · `项目活跃` | [octer-ai/skydive_worker](https://github.com/octer-ai/skydive_worker) | AI 办公工作台 | Mac 办公软件，把飞书会话、工作队列、日程和自进化记忆放在一起，让数字员工接着做完之前的事。 | [详情](recommend/skydive_worker-20261219.md) |
-| 2026-12-19 | FluentCopy Windows 文件传输工具 | `潜力` · `项目活跃` | [cao123-2024/FluentCopy](https://github.com/cao123-2024/FluentCopy) | Windows 文件管理 | 面向 Windows 10/11 的文件传输工具，沿用资源管理器拖放习惯，提供进度浮窗、停止并回滚和历史撤销。 | [详情](recommend/FluentCopy-20261219.md) |
-| 2026-12-19 | Android Phone Bridge 手机 MCP 桥接工具 | `潜力` · `社区活跃` · `项目活跃` | [hsd221/android-phone-bridge](https://github.com/hsd221/android-phone-bridge) | AI Agent 移动端 | 自托管、免 Root 的 Android 11+ MCP 桥接，手机主动出站直连，低 Token 控件树与分应用读写控权。 | [详情](recommend/android-phone-bridge-20261219.md) |
+| 2026-12-22 | BatteryHub Windows 托盘无线外设电量 | `潜力` · `项目活跃` | [BigTiger12688/BatteryHub](https://github.com/BigTiger12688/BatteryHub) | 桌面下载工具 | Rust+Tauri2 写的 Windows 托盘工具，同时显示蓝牙与 2.4GHz 外设电量，离线旧数据不触发低电量提醒。 | [详情](recommend/BatteryHub-20261222.md) |
+| 2026-12-21 | anclav microVM AI 编程代理隔离 | `潜力` · `社区活跃` · `项目活跃` | [anclav-dev/anclav](https://github.com/anclav-dev/anclav) | AI 编程工具 | 独立 Debian 13 microVM + 隔离浏览器运行 AI 编程代理，fail-closed 独立出口，跨 macOS/Linux/Windows 11。 | [详情](recommend/anclav-20261221.md) |
+| 2026-12-21 | agent-beat AI 决策回滚账本 | `潜力` · `项目活跃` | [DrizzleGig/agent-beat](https://github.com/DrizzleGig/agent-beat) | AI Agent 工具 | 本地记录 AI 编程助手提交的选项、依据和文件变化，按文件追溯决定、预览改选影响、对照两条路线。 | [详情](recommend/agent-beat-20261221.md) |
+| 2026-12-21 | batch-proof OpenAI Batch JSONL 对账 | `潜力` | [shizhen-yi/batch-proof](https://github.com/shizhen-yi/batch-proof) | 测试数据与质量校验 | 浏览器里按编号核对 JSONL 文件，找到缺失、重复或类型不符的回执，追到原文件具体行号。 | [详情](recommend/batch-proof-20261221.md) |
+| 2026-12-21 | BoxZ Office 多 AI 编程工具协作 | `潜力` · `社区活跃` · `项目活跃` | [Atomheart-Father/BOXZ-Office](https://github.com/Atomheart-Father/BOXZ-Office) | AI 办公工作台 | Mac App + 本机小服务，让 Claude Code/Codex/OpenCode 互相写信派活，一张工作图看全流程，MIT 开源。 | [详情](recommend/boxz-office-20261221.md) |
+| 2026-12-21 | CineShot Studio 本地录屏剪辑智能变焦 | `潜力` · `项目活跃` | [ylty1516/cineshot-studio](https://github.com/ylty1516/cineshot-studio) | 音视频剪辑 | 基于 WebCodecs 的本地录屏剪辑，阻尼弹簧缩放，OBS/系统录屏一键智能变焦扫描，100% 本地零上传。 | [详情](recommend/cineshot-studio-20261221.md) |
+| 2026-12-21 | Magua 麻瓜 对照试稿桌面小说 Agent | `潜力` · `项目活跃` | [DrizzleGig/magua-desktop](https://github.com/DrizzleGig/magua-desktop) | AI 创意写作 | 桌面小说创作 Agent，把试稿与正文分开保存，对照两种写法，按章节版本校验避免旧提案覆盖新正文。 | [详情](recommend/magua-desktop-20261221.md) |
+| 2026-12-21 | 马良 deai 本地去 AI 味扫描与事实锁 | `人气` · `社区活跃` · `项目活跃` | [Deng-m1/maliang-deai](https://github.com/Deng-m1/maliang-deai) | AI 写作优化 | 5 文体本地扫描器 + Fact-Lock v2 事实锚点锁，防改写误伤数字/引用/LaTeX/代码块，含 MCP Server。 | [详情](recommend/maliang-deai-20261221.md) |
+| 2026-12-21 | Nexior 多模态品牌 AI 工作室 | `潜力` · `项目活跃` | [AceDataCloud/Nexior](https://github.com/AceDataCloud/Nexior) | SaaS 脚手架与全栈开发 | Vue + Capacitor 多模态工作台，对话与参考图编辑同场，Docker 自托管，适合 AI 交付流程管理。 | [详情](recommend/nexior-20261221.md) |
+| 2026-12-21 | Photo Breakout 浏览器人像破框编辑器 | `潜力` · `项目活跃` | [holynova/photo-breakout](https://github.com/holynova/photo-breakout) | 网页图像工具 | 纯浏览器本地零框架，MediaPipe 自动人像抠像置顶网格，导出高清 PNG，全程不上传服务器。 | [详情](recommend/photo-breakout-20261221.md) |
 
 ## 作者热门推荐
 
@@ -31,6 +31,8 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-21 | <img src="https://github.com/arctan303.png?size=24" width="24" height="24" alt="arctan303" /> [arctan303](https://github.com/arctan303) ([#406](https://github.com/OpenGithubs/weekly/pull/406)) | 零运维私人流媒体音乐站 | [FlareTune](https://github.com/arctan303/FlareTune) ✨ | 基于Cloudflare Workers与R2一键部署，Web与安卓双端听歌，免VPS运维。 |
+| 2026-12-20 | <img src="https://github.com/HuChengSheng.png?size=24" width="24" height="24" alt="HuChengSheng" /> [HuChengSheng](https://github.com/HuChengSheng) ([#400](https://github.com/OpenGithubs/weekly/pull/400)) | Rust高性能内网穿透工具 | [rfrp](https://github.com/HuChengSheng/rfrp) ✨ | 兼容frp可混合部署，原生模式吞吐比frp高50.6%。 |
 | 2026-12-19 | <img src="https://github.com/hsd221.png?size=24" width="24" height="24" alt="hsd221" /> [hsd221](https://github.com/hsd221) ([#393](https://github.com/OpenGithubs/weekly/pull/393)) | 安卓手机MCP桥接工具 | [android-phone-bridge](https://github.com/hsd221/android-phone-bridge) ✨ | 自托管免Root的MCP桥接，让AI Agent经蜂窝网直接操作Android手机。 |
 | 2026-12-19 | <img src="https://github.com/ExplosiveCoderflome.png?size=24" width="24" height="24" alt="ExplosiveCoderflome" /> [ExplosiveCoderflome](https://github.com/ExplosiveCoderflome) ([#392](https://github.com/OpenGithubs/weekly/pull/392)) | AI长篇小说创作工作台 | [AI-Novel-Writing-Assistant](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant) 🔥 | 从一句灵感规划人物与章节，逐章写出完整长篇，作者全程可控。 |
 | 2026-12-18 | <img src="https://github.com/surpaimb.png?size=24" width="24" height="24" alt="surpaimb" /> [surpaimb](https://github.com/surpaimb) ([#388](https://github.com/OpenGithubs/weekly/pull/388)) | iOS内嵌DeepSeek智能体SDK | [deepseek-harness-ios](https://github.com/surpaimb/deepseek-harness-ios) ✨ | 把DeepSeek Harness打包进App，支持流式会话、工具审批与重启续聊。 |

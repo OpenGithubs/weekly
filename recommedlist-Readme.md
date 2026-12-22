@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (127个)
+## 二、用户推荐项目列表 (137个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,16 @@
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-22 | BatteryHub Windows 托盘无线外设电量 | `潜力` · `项目活跃` | [BigTiger12688/BatteryHub](https://github.com/BigTiger12688/BatteryHub) | 桌面下载工具 | Rust+Tauri2 写的 Windows 托盘工具，同时显示蓝牙与 2.4GHz 外设电量，离线旧数据不触发低电量提醒，零上传。 | [详情](recommend/BatteryHub-20261222.md) |
+| 2026-12-21 | anclav microVM AI 编程代理隔离 | `潜力` · `社区活跃` · `项目活跃` | [anclav-dev/anclav](https://github.com/anclav-dev/anclav) | AI 编程工具 | 独立 Debian 13 microVM + 隔离浏览器运行 AI 编程代理，fail-closed 独立出口，跨 macOS/Linux/Windows 11。 | [详情](recommend/anclav-20261221.md) |
+| 2026-12-21 | agent-beat AI 决策回滚账本 | `潜力` · `项目活跃` | [DrizzleGig/agent-beat](https://github.com/DrizzleGig/agent-beat) | AI Agent 工具 | 本地记录 AI 编程助手提交的选项、依据和文件变化，按文件追溯决定、预览改选影响、对照两条路线的结果。 | [详情](recommend/agent-beat-20261221.md) |
+| 2026-12-21 | batch-proof OpenAI Batch JSONL 对账 | `潜力` | [shizhen-yi/batch-proof](https://github.com/shizhen-yi/batch-proof) | 测试数据与质量校验 | 浏览器里按编号核对 OpenAI Batch 的 JSONL 文件，找到缺失、重复或类型不符的回执，追到原文件具体行号。 | [详情](recommend/batch-proof-20261221.md) |
+| 2026-12-21 | BoxZ Office 多 AI 编程工具协作 | `潜力` · `社区活跃` · `项目活跃` | [Atomheart-Father/BOXZ-Office](https://github.com/Atomheart-Father/BOXZ-Office) | AI 办公工作台 | Mac App + 本机小服务，让 Claude Code/Codex/OpenCode 等互相写信派活，一张工作图看全流程，MIT 开源。 | [详情](recommend/boxz-office-20261221.md) |
+| 2026-12-21 | CineShot Studio 本地录屏剪辑智能变焦 | `潜力` · `项目活跃` | [ylty1516/cineshot-studio](https://github.com/ylty1516/cineshot-studio) | 音视频剪辑 | 基于 WebCodecs 的本地录屏剪辑，阻尼弹簧缩放、动态模糊，OBS/系统录屏一键智能变焦扫描，100% 本地零上传。 | [详情](recommend/cineshot-studio-20261221.md) |
+| 2026-12-21 | Magua 麻瓜 对照试稿桌面小说 Agent | `潜力` · `项目活跃` | [DrizzleGig/magua-desktop](https://github.com/DrizzleGig/magua-desktop) | AI 创意写作 | 桌面小说创作 Agent，把试稿与正文分开保存，对照两种写法，按章节版本校验避免旧提案覆盖新正文。 | [详情](recommend/magua-desktop-20261221.md) |
+| 2026-12-21 | 马良 deai 本地去 AI 味扫描与事实锁 | `人气` · `社区活跃` · `项目活跃` | [Deng-m1/maliang-deai](https://github.com/Deng-m1/maliang-deai) | AI 写作优化 | 5 文体本地扫描器 + Fact-Lock v2 事实锚点锁，防改写误伤数字/引用/LaTeX/代码块，含独立 MCP Server。 | [详情](recommend/maliang-deai-20261221.md) |
+| 2026-12-21 | Nexior 多模态品牌 AI 工作室 | `潜力` · `项目活跃` | [AceDataCloud/Nexior](https://github.com/AceDataCloud/Nexior) | SaaS 脚手架与全栈开发 | Vue + Capacitor 多模态工作台，对话与参考图编辑同场，Docker 自托管，适合 AI 交付流程管理。 | [详情](recommend/nexior-20261221.md) |
+| 2026-12-21 | Photo Breakout 浏览器人像破框编辑器 | `潜力` · `项目活跃` | [holynova/photo-breakout](https://github.com/holynova/photo-breakout) | 网页图像工具 | 纯浏览器本地零框架，MediaPipe 自动人像抠像置顶网格，导出高清 PNG，全程不上传服务器。 | [详情](recommend/photo-breakout-20261221.md) |
 | 2026-12-21 | FlareTune Cloudflare 私人流媒体音乐站 | `潜力` · `项目活跃` | [arctan303/FlareTune](https://github.com/arctan303/FlareTune) | macOS 音乐工具 | 基于 Cloudflare Workers + D1 + R2 的开源私人流媒体音乐站，Web 曲库 + 原生 Android 客户端，一键部署零 VPS。 | [详情](recommend/flaretune-20261221.md) |
 | 2026-12-20 | 咖啡因半衰期与睡前截止数据集 | `潜力` · `项目活跃` | [carrabre/caffeine-half-life-and-sleep-data](https://github.com/carrabre/caffeine-half-life-and-sleep-data) | 研究工具 | 基于 EFSA 2015 的 31 种饮品咖啡因开放数据集、零依赖 Python 3 CLI 和可打印参考图（CC-BY-4.0）。 | [详情](recommend/caffeine-half-life-and-sleep-data-20261220.md) |
 | 2026-12-20 | CueReplay 听招 Windows 复盘与朗读 | `潜力` · `项目活跃` | [a842869143-source/cuereplay](https://github.com/a842869143-source/cuereplay) | Windows 复盘工具 | Windows 上的复盘与朗读工具，从最近 12 秒采样或录像挑三帧圈出错过的细节，听一句提示再试。 | [详情](recommend/cuereplay-20261220.md) |
