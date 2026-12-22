@@ -15,13 +15,13 @@
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-22 | BatteryHub Windows 托盘无线外设电量 | `潜力` · `项目活跃` | [BigTiger12688/BatteryHub](https://github.com/BigTiger12688/BatteryHub) | 桌面下载工具 | Rust+Tauri2 写的 Windows 托盘工具，同时显示蓝牙与 2.4GHz 外设电量，离线旧数据不触发低电量提醒。 | [详情](recommend/BatteryHub-20261222.md) |
-| 2026-12-21 | anclav microVM AI 编程代理隔离 | `潜力` · `社区活跃` · `项目活跃` | [anclav-dev/anclav](https://github.com/anclav-dev/anclav) | AI 编程工具 | 独立 Debian 13 microVM + 隔离浏览器运行 AI 编程代理，fail-closed 独立出口，跨 macOS/Linux/Windows 11。 | [详情](recommend/anclav-20261221.md) |
+| 2026-12-21 | anclav microVM AI 编程代理隔离 | `潜力` · `社区活跃` | [anclav-dev/anclav](https://github.com/anclav-dev/anclav) | AI 编程工具 | 独立 Debian 13 microVM + 隔离浏览器运行 AI 编程代理，fail-closed 独立出口，跨 macOS/Linux/Windows 11。 | [详情](recommend/anclav-20261221.md) |
 | 2026-12-21 | agent-beat AI 决策回滚账本 | `潜力` · `项目活跃` | [DrizzleGig/agent-beat](https://github.com/DrizzleGig/agent-beat) | AI Agent 工具 | 本地记录 AI 编程助手提交的选项、依据和文件变化，按文件追溯决定、预览改选影响、对照两条路线。 | [详情](recommend/agent-beat-20261221.md) |
 | 2026-12-21 | batch-proof OpenAI Batch JSONL 对账 | `潜力` | [shizhen-yi/batch-proof](https://github.com/shizhen-yi/batch-proof) | 测试数据与质量校验 | 浏览器里按编号核对 JSONL 文件，找到缺失、重复或类型不符的回执，追到原文件具体行号。 | [详情](recommend/batch-proof-20261221.md) |
-| 2026-12-21 | BoxZ Office 多 AI 编程工具协作 | `潜力` · `社区活跃` · `项目活跃` | [Atomheart-Father/BOXZ-Office](https://github.com/Atomheart-Father/BOXZ-Office) | AI 办公工作台 | Mac App + 本机小服务，让 Claude Code/Codex/OpenCode 互相写信派活，一张工作图看全流程，MIT 开源。 | [详情](recommend/boxz-office-20261221.md) |
+| 2026-12-21 | BoxZ Office 多 AI 编程工具协作 | `潜力` · `社区活跃` | [Atomheart-Father/BOXZ-Office](https://github.com/Atomheart-Father/BOXZ-Office) | AI 办公工作台 | Mac App + 本机小服务，让 Claude Code/Codex/OpenCode 互相写信派活，一张工作图看全流程，MIT 开源。 | [详情](recommend/boxz-office-20261221.md) |
 | 2026-12-21 | CineShot Studio 本地录屏剪辑智能变焦 | `潜力` · `项目活跃` | [ylty1516/cineshot-studio](https://github.com/ylty1516/cineshot-studio) | 音视频剪辑 | 基于 WebCodecs 的本地录屏剪辑，阻尼弹簧缩放，OBS/系统录屏一键智能变焦扫描，100% 本地零上传。 | [详情](recommend/cineshot-studio-20261221.md) |
 | 2026-12-21 | Magua 麻瓜 对照试稿桌面小说 Agent | `潜力` · `项目活跃` | [DrizzleGig/magua-desktop](https://github.com/DrizzleGig/magua-desktop) | AI 创意写作 | 桌面小说创作 Agent，把试稿与正文分开保存，对照两种写法，按章节版本校验避免旧提案覆盖新正文。 | [详情](recommend/magua-desktop-20261221.md) |
-| 2026-12-21 | 马良 deai 本地去 AI 味扫描与事实锁 | `人气` · `社区活跃` · `项目活跃` | [Deng-m1/maliang-deai](https://github.com/Deng-m1/maliang-deai) | AI 写作优化 | 5 文体本地扫描器 + Fact-Lock v2 事实锚点锁，防改写误伤数字/引用/LaTeX/代码块，含 MCP Server。 | [详情](recommend/maliang-deai-20261221.md) |
+| 2026-12-21 | 马良 deai 本地去 AI 味扫描与事实锁 | `人气` · `社区活跃` | [Deng-m1/maliang-deai](https://github.com/Deng-m1/maliang-deai) | AI 写作优化 | 5 文体本地扫描器 + Fact-Lock v2 事实锚点锁，防改写误伤数字/引用/LaTeX/代码块，含 MCP Server。 | [详情](recommend/maliang-deai-20261221.md) |
 | 2026-12-21 | Nexior 多模态品牌 AI 工作室 | `潜力` · `项目活跃` | [AceDataCloud/Nexior](https://github.com/AceDataCloud/Nexior) | SaaS 脚手架与全栈开发 | Vue + Capacitor 多模态工作台，对话与参考图编辑同场，Docker 自托管，适合 AI 交付流程管理。 | [详情](recommend/nexior-20261221.md) |
 | 2026-12-21 | Photo Breakout 浏览器人像破框编辑器 | `潜力` · `项目活跃` | [holynova/photo-breakout](https://github.com/holynova/photo-breakout) | 网页图像工具 | 纯浏览器本地零框架，MediaPipe 自动人像抠像置顶网格，导出高清 PNG，全程不上传服务器。 | [详情](recommend/photo-breakout-20261221.md) |
 
