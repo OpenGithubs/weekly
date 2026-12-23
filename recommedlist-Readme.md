@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (137个)
+## 二、用户推荐项目列表 (143个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,12 @@
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | Byheart 分辨智能体查过与凭记忆写的代码 | `潜力` · `项目活跃` | [pzzaworks/byheart](https://github.com/pzzaworks/byheart) | AI 编程工具 | Rust 写的 CLI 工具，标注每个包/导入是读过、被告知还是凭记忆写出，对照已安装包逐行校验错误导入。 | [详情](recommend/byheart-20261223.md) |
+| 2026-12-23 | Trodden 为智能体常找错的文件立路标 | `潜力` · `项目活跃` | [pzzaworks/trodden](https://github.com/pzzaworks/trodden) | AI 编程工具 | 读 17 种编程智能体的会话日志，找出找过却不存在的路径，推断真实文件位置并写下路标。 | [详情](recommend/trodden-20261223.md) |
+| 2026-12-23 | Unsaid 找出提示词没说明的决定 | `潜力` · `项目活跃` | [pzzaworks/unsaid](https://github.com/pzzaworks/unsaid) | AI 编程工具 | 同一提示词跑 28 种智能体 CLI，在独立副本里隔离运行，比较数字/依赖/状态码找出提示词没说明的默认决定。 | [详情](recommend/unsaid-20261223.md) |
+| 2026-12-22 | esim-travel-tools 出国前 eSIM 与流量查询 | `潜力` · `项目活跃` | [feivora/esim-travel-tools](https://github.com/feivora/esim-travel-tools) | 旅行工具 | 零依赖 JS 库与 CLI，带官方支持页出处的 eSIM 机型判断表和按天用量的流量估算，另有浏览器插件和 Telegram 机器人。 | [详情](recommend/esim-travel-tools-20261222.md) |
+| 2026-12-22 | official-immigration-sources 32 国移民签证门户 | `潜力` · `项目活跃` | [runwhere-org/official-immigration-sources](https://github.com/runwhere-org/official-immigration-sources) | 数据与趋势 | 32 国 297 个一级政府门户、290 个防钓鱼域名白名单与 58 个政府 RSS，提供 CSV/JSON/OPML 与每日巡检。 | [详情](recommend/official-immigration-sources-20261222.md) |
+| 2026-12-22 | WebGPU storm clouds 浏览器实时雷暴云渲染 | `潜力` · `项目活跃` | [anriku-ventures/webgpu-storm-clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) | 网页图像工具 | 用 WebGPU 渲染积云、雷暴云和闪电，可在浏览器里逐段查看 WGSL 着色器源码并对比渲染耗时。 | [详情](recommend/webgpu-storm-clouds-20261222.md) |
 | 2026-12-22 | BatteryHub Windows 托盘无线外设电量 | `潜力` · `项目活跃` | [BigTiger12688/BatteryHub](https://github.com/BigTiger12688/BatteryHub) | 桌面下载工具 | Rust+Tauri2 写的 Windows 托盘工具，同时显示蓝牙与 2.4GHz 外设电量，离线旧数据不触发低电量提醒，零上传。 | [详情](recommend/BatteryHub-20261222.md) |
 | 2026-12-21 | anclav microVM AI 编程代理隔离 | `潜力` · `社区活跃` | [anclav-dev/anclav](https://github.com/anclav-dev/anclav) | AI 编程工具 | 独立 Debian 13 microVM + 隔离浏览器运行 AI 编程代理，fail-closed 独立出口，跨 macOS/Linux/Windows 11。 | [详情](recommend/anclav-20261221.md) |
 | 2026-12-21 | agent-beat AI 决策回滚账本 | `潜力` · `项目活跃` | [DrizzleGig/agent-beat](https://github.com/DrizzleGig/agent-beat) | AI Agent 工具 | 本地记录 AI 编程助手提交的选项、依据和文件变化，按文件追溯决定、预览改选影响、对照两条路线的结果。 | [详情](recommend/agent-beat-20261221.md) |
