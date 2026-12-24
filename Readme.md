@@ -8,22 +8,22 @@
 
 ## 一、推荐你的项目
 
-> **用户最新开源推荐** · 共 **143** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
+> **用户最新开源推荐** · 共 **154** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
 
 ## 最新推荐
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-23 | Byheart 分辨智能体查过与凭记忆写的代码 | `潜力` · `项目活跃` | [pzzaworks/byheart](https://github.com/pzzaworks/byheart) | AI 编程工具 | Rust 写的 CLI 工具，标注每个包/导入是读过、被告知还是凭记忆写出，对照已安装包逐行校验错误导入。 | [详情](recommend/byheart-20261223.md) |
-| 2026-12-23 | Trodden 为智能体常找错的文件立路标 | `潜力` · `项目活跃` | [pzzaworks/trodden](https://github.com/pzzaworks/trodden) | AI 编程工具 | 读 17 种编程智能体的会话日志，找出找过却不存在的路径，推断真实文件位置并写下路标。 | [详情](recommend/trodden-20261223.md) |
-| 2026-12-23 | Unsaid 找出提示词没说明的决定 | `潜力` · `项目活跃` | [pzzaworks/unsaid](https://github.com/pzzaworks/unsaid) | AI 编程工具 | 同一提示词跑 28 种智能体 CLI，在独立副本里隔离运行，比较数字/依赖/状态码找出提示词没说明的默认决定。 | [详情](recommend/unsaid-20261223.md) |
-| 2026-12-22 | esim-travel-tools 出国前 eSIM 与流量查询 | `潜力` · `项目活跃` | [feivora/esim-travel-tools](https://github.com/feivora/esim-travel-tools) | 旅行工具 | 零依赖 JS 库与 CLI，带官方支持页出处的 eSIM 机型判断表和按天用量的流量估算，另有浏览器插件和 Telegram 机器人。 | [详情](recommend/esim-travel-tools-20261222.md) |
-| 2026-12-22 | official-immigration-sources 32 国移民签证门户 | `潜力` · `项目活跃` | [runwhere-org/official-immigration-sources](https://github.com/runwhere-org/official-immigration-sources) | 数据与趋势 | 32 国 297 个一级政府门户、290 个防钓鱼域名白名单与 58 个政府 RSS，提供 CSV/JSON/OPML 与每日巡检。 | [详情](recommend/official-immigration-sources-20261222.md) |
-| 2026-12-22 | WebGPU storm clouds 浏览器实时雷暴云渲染 | `潜力` · `项目活跃` | [anriku-ventures/webgpu-storm-clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) | 网页图像工具 | 用 WebGPU 渲染积云、雷暴云和闪电，可在浏览器里逐段查看 WGSL 着色器源码并对比渲染耗时。 | [详情](recommend/webgpu-storm-clouds-20261222.md) |
-| 2026-12-22 | BatteryHub Windows 托盘无线外设电量 | `潜力` · `项目活跃` | [BigTiger12688/BatteryHub](https://github.com/BigTiger12688/BatteryHub) | 桌面下载工具 | Rust+Tauri2 写的 Windows 托盘工具，同时显示蓝牙与 2.4GHz 外设电量，离线旧数据不触发低电量提醒。 | [详情](recommend/BatteryHub-20261222.md) |
-| 2026-12-21 | anclav microVM AI 编程代理隔离 | `潜力` · `社区活跃` | [anclav-dev/anclav](https://github.com/anclav-dev/anclav) | AI 编程工具 | 独立 Debian 13 microVM + 隔离浏览器运行 AI 编程代理，fail-closed 独立出口，跨 macOS/Linux/Windows 11。 | [详情](recommend/anclav-20261221.md) |
-| 2026-12-21 | agent-beat AI 决策回滚账本 | `潜力` · `项目活跃` | [DrizzleGig/agent-beat](https://github.com/DrizzleGig/agent-beat) | AI Agent 工具 | 本地记录 AI 编程助手提交的选项、依据和文件变化，按文件追溯决定、预览改选影响、对照两条路线。 | [详情](recommend/agent-beat-20261221.md) |
-| 2026-12-21 | batch-proof OpenAI Batch JSONL 对账 | `潜力` | [shizhen-yi/batch-proof](https://github.com/shizhen-yi/batch-proof) | 测试数据与质量校验 | 浏览器里按编号核对 JSONL 文件，找到缺失、重复或类型不符的回执，追到原文件具体行号。 | [详情](recommend/batch-proof-20261221.md) |
+| 2026-12-23 | cae-lanes AI 有限元分析 MCP 工具 | `潜力` · `项目活跃` | [Amano-Tooko/cae-lanes](https://github.com/Amano-Tooko/cae-lanes) | AI MCP | 把参数化建模、网格细化、求解命令生成和结果解析做成 Python 与 MCP 工具，覆盖 COMSOL、Abaqus、Creo 和 Nastran 部分流程。 | [详情](recommend/cae-lanes-20261223.md) |
+| 2026-12-23 | DesignPod 团队 AI 设计工作室 | `人气` · `社区活跃` | [zhu482/designpod](https://github.com/zhu482/designpod) | AI 创意写作 | 开源可私有化的 AI 设计工作室，DESIGN.md 设计系统 + 无限画布 + 多智能体协作，设计资产形成闭环越用越值钱。 | [详情](recommend/designpod-20261223.md) |
+| 2026-12-23 | dsh-quest AI 后台任务管理系统 | `潜力` · `项目活跃` | [Amano-Tooko/dsh-quest](https://github.com/Amano-Tooko/dsh-quest) | AI Agent 工具 | 给 DSH/Codex 用的后台任务管理，支持任务编排、岗位分权、机器验收和运行记录追踪，减少多人抢活和漏派中断。 | [详情](recommend/dsh-quest-20261223.md) |
+| 2026-12-23 | HeroUI Editor React 富文本编辑器 | `潜力` · `项目活跃` | [tszones/heroui-editor](https://github.com/tszones/heroui-editor) | 桌面下载工具 | React 19 + HeroUI v3 + Lexical 的富文本编辑器，界面跟随 HeroUI 主题，支持表格、评论、修改建议和 Markdown 导入导出。 | [详情](recommend/heroui-editor-20261223.md) |
+| 2026-12-23 | kdev AI 多端统一架构开发 | `潜力` · `项目活跃` | [kongxiaoan/kdev](https://github.com/kongxiaoan/kdev) | AI Agent 移动工具 | 让 AI Agent 在 Android、iOS、Flutter、RN 上按同一套架构写代码，分层和命名统一，接入 Claude Code、Codex 等 MCP 客户端。 | [详情](recommend/kdev-20261223.md) |
+| 2026-12-23 | Kithscope Kubernetes 内存排查桌面客户端 | `潜力` · `项目活跃` | [zchen654/kithscope](https://github.com/zchen654/kithscope) | 桌面下载工具 | Rust 写的 Kubernetes 桌面客户端，跨命名空间按内存用量找 Pod，再查看各容器用量、资源限制和日志。 | [详情](recommend/kithscope-20261223.md) |
+| 2026-12-23 | PedalCue 安卓吉他效果器控制 | `潜力` · `项目活跃` | [asmodeliy/pedalcue](https://github.com/asmodeliy/pedalcue) | macOS 音乐工具 | VALETON GP-5 效果器安卓控制应用，按前奏、Riff、独奏段落切换预设，支持蓝牙和 USB，附带 Frost 固件补丁。 | [详情](recommend/pedalcue-20261223.md) |
+| 2026-12-23 | PhotonTest 多策略组合回测工具 | `潜力` · `项目活跃` | [photon-research/photontest](https://github.com/photon-research/photontest) | 财务数据分析 | 开源组合回测工具，多策略共用账户资金、成本和持仓限制，Rust 核心 850 只股票 20 年日线回测约 5 秒。 | [详情](recommend/photontest-20261223.md) |
+| 2026-12-23 | Rackpal 离线力量训练记录 | `潜力` · `项目活跃` | [asmodeliy/rackpal](https://github.com/asmodeliy/rackpal) | 桌面下载工具 | 安卓力量训练记录应用，显示上次每组重量、今天目标和杠铃一侧装片，58 个动作插图，支持蓝牙配对。 | [详情](recommend/rackpal-20261223.md) |
 
 ## 作者热门推荐
 
@@ -31,6 +31,7 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-23 | <img src="https://github.com/snowball0778.png?size=24" width="24" height="24" alt="snowball0778" /> [snowball0778](https://github.com/snowball0778) ([#427](https://github.com/OpenGithubs/weekly/pull/427)) | 32国官方移民签证清单 | [official-immigration-sources](https://github.com/runwhere-org/official-immigration-sources) ✨ | 收录32国政府移民签证门户、官方域名白名单与政府新闻RSS，可防钓鱼核验。 |
 | 2026-12-22 | <img src="https://github.com/BigTiger12688.png?size=24" width="24" height="24" alt="BigTiger12688" /> [BigTiger12688](https://github.com/BigTiger12688) ([#420](https://github.com/OpenGithubs/weekly/pull/420)) | Windows外设电量托盘 | [BatteryHub](https://github.com/BigTiger12688/BatteryHub) ✨ | 在Windows托盘集中显示蓝牙与2.4G外设电量，可分行查看并设低电量提醒。 |
 | 2026-12-21 | <img src="https://github.com/anclav-dev.png?size=24" width="24" height="24" alt="anclav-dev" /> [anclav-dev](https://github.com/anclav-dev) ([#411](https://github.com/OpenGithubs/weekly/pull/411)) | AI编程代理隔离沙箱 | [anclav](https://github.com/anclav-dev/anclav) ✨ | 用独立Debian microVM隔离运行Claude Code等代理，每环境独享网络出口。 |
 | 2026-12-21 | <img src="https://github.com/arctan303.png?size=24" width="24" height="24" alt="arctan303" /> [arctan303](https://github.com/arctan303) ([#406](https://github.com/OpenGithubs/weekly/pull/406)) | 零运维私人流媒体音乐站 | [FlareTune](https://github.com/arctan303/FlareTune) ✨ | 基于Cloudflare Workers与R2一键部署，Web与安卓双端听歌，免VPS运维。 |
@@ -62,9 +63,30 @@
 
 🤝 **欢迎投稿，如何参与推荐**：参考[推荐模板](recommend-template.md)，在 `recommend/` 目录提交项目推荐。
 
+## 🌟 用户推荐项目
+
+> 社区成员推荐的优质开源项目，欢迎通过 PR 方式投稿。
+
+### 如何推荐
+
+1. Fork 本仓库
+2. 复制 [推荐模板](recommendations/_TEMPLATE.md) 到 `recommendations/` 目录
+3. 填写你的推荐内容，提交 Pull Request
+4. 审核通过后合并，推荐将展示在下方列表
+
+### 推荐列表
+
+| 项目 | 简介 | 语言 | ⭐ | 推荐人 |
+|------|------|------|----|--------|
+| *暂无，快来成为第一个推荐人！* | | | | |
+
+---
+
 ## 二、期刊汇总
 
 📅记录每周 Github 精选项目，每周一更新。
+
+## 期刊内容
 
 > 2026年度
 
