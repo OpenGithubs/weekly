@@ -22,7 +22,7 @@ MIT 协议，发布在 crates.io。
 
 | 类型 | 链接 |
 |------|------|
-| 在线文档 | https://forgetless.org |
+| 在线文档 | https://forgetless.pzza.works |
 | crates.io | https://crates.io/crates/forgetless |
 
 ## 💡 使用心得
