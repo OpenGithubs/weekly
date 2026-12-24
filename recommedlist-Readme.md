@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (143个)
+## 二、用户推荐项目列表 (154个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,17 @@
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | cae-lanes AI 有限元分析 MCP 工具 | `潜力` · `项目活跃` | [Amano-Tooko/cae-lanes](https://github.com/Amano-Tooko/cae-lanes) | AI MCP | 把参数化建模、网格细化、求解命令生成和结果解析做成 Python 与 MCP 工具，覆盖 COMSOL、Abaqus、Creo 和 Nastran 部分流程。 | [详情](recommend/cae-lanes-20261223.md) |
+| 2026-12-23 | DesignPod 团队 AI 设计工作室 | `人气` · `社区活跃` | [zhu482/designpod](https://github.com/zhu482/designpod) | AI 创意写作 | 开源可私有化的 AI 设计工作室，DESIGN.md 设计系统 + 无限画布 + 多智能体协作，设计资产形成闭环越用越值钱。 | [详情](recommend/designpod-20261223.md) |
+| 2026-12-23 | dsh-quest AI 后台任务管理系统 | `潜力` · `项目活跃` | [Amano-Tooko/dsh-quest](https://github.com/Amano-Tooko/dsh-quest) | AI Agent 工具 | 给 DSH/Codex 用的后台任务管理，支持任务编排、岗位分权、机器验收和运行记录追踪，减少多人抢活和漏派中断。 | [详情](recommend/dsh-quest-20261223.md) |
+| 2026-12-23 | HeroUI Editor React 富文本编辑器 | `潜力` · `项目活跃` | [tszones/heroui-editor](https://github.com/tszones/heroui-editor) | 桌面下载工具 | React 19 + HeroUI v3 + Lexical 的富文本编辑器，界面跟随 HeroUI 主题，支持表格、评论、修改建议和 Markdown 导入导出。 | [详情](recommend/heroui-editor-20261223.md) |
+| 2026-12-23 | kdev AI 多端统一架构开发 | `潜力` · `项目活跃` | [kongxiaoan/kdev](https://github.com/kongxiaoan/kdev) | AI Agent 移动工具 | 让 AI Agent 在 Android、iOS、Flutter、RN 上按同一套架构写代码，分层和命名统一，接入 Claude Code、Codex 等 MCP 客户端。 | [详情](recommend/kdev-20261223.md) |
+| 2026-12-23 | Kithscope Kubernetes 内存排查桌面客户端 | `潜力` · `项目活跃` | [zchen654/kithscope](https://github.com/zchen654/kithscope) | 桌面下载工具 | Rust 写的 Kubernetes 桌面客户端，跨命名空间按内存用量找 Pod，再查看各容器用量、资源限制和日志。 | [详情](recommend/kithscope-20261223.md) |
+| 2026-12-23 | PedalCue 安卓吉他效果器控制 | `潜力` · `项目活跃` | [asmodeliy/pedalcue](https://github.com/asmodeliy/pedalcue) | macOS 音乐工具 | VALETON GP-5 效果器安卓控制应用，按前奏、Riff、独奏段落切换预设，支持蓝牙和 USB，附带 Frost 固件补丁。 | [详情](recommend/pedalcue-20261223.md) |
+| 2026-12-23 | PhotonTest 多策略组合回测工具 | `潜力` · `项目活跃` | [photon-research/photontest](https://github.com/photon-research/photontest) | 财务数据分析 | 开源组合回测工具，多策略共用账户资金、成本和持仓限制，Rust 核心 850 只股票 20 年日线回测约 5 秒。 | [详情](recommend/photontest-20261223.md) |
+| 2026-12-23 | Rackpal 离线力量训练记录 | `潜力` · `项目活跃` | [asmodeliy/rackpal](https://github.com/asmodeliy/rackpal) | 桌面下载工具 | 安卓力量训练记录应用，显示上次每组重量、今天目标和杠铃一侧装片，58 个动作插图，支持蓝牙配对。 | [详情](recommend/rackpal-20261223.md) |
+| 2026-12-23 | RunbookPilot AI 值班排障沙箱 | `潜力` · `项目活跃` | [yuzhang-zhong/RunbookPilot](https://github.com/yuzhang-zhong/RunbookPilot) | AI Agent 工具 | AI 值班排障沙箱，模型只读查日志指标，回滚/重启需操作员签字批准，执行完再做健康检查。 | [详情](recommend/runbookpilot-20261223.md) |
+| 2026-12-23 | Taskade CLI AI 客户端 MCP 连接 | `潜力` · `项目活跃` | [taskade/cli](https://github.com/taskade/cli) | AI MCP | 列出本机 AI 客户端并把 Claude Code、Codex、Grok Build 或 VS Code 连接到 Taskade 托管 MCP 服务器，支持 OAuth。 | [详情](recommend/taskade-cli-20261223.md) |
 | 2026-12-23 | Byheart 分辨智能体查过与凭记忆写的代码 | `潜力` · `项目活跃` | [pzzaworks/byheart](https://github.com/pzzaworks/byheart) | AI 编程工具 | Rust 写的 CLI 工具，标注每个包/导入是读过、被告知还是凭记忆写出，对照已安装包逐行校验错误导入。 | [详情](recommend/byheart-20261223.md) |
 | 2026-12-23 | Trodden 为智能体常找错的文件立路标 | `潜力` · `项目活跃` | [pzzaworks/trodden](https://github.com/pzzaworks/trodden) | AI 编程工具 | 读 17 种编程智能体的会话日志，找出找过却不存在的路径，推断真实文件位置并写下路标。 | [详情](recommend/trodden-20261223.md) |
 | 2026-12-23 | Unsaid 找出提示词没说明的决定 | `潜力` · `项目活跃` | [pzzaworks/unsaid](https://github.com/pzzaworks/unsaid) | AI 编程工具 | 同一提示词跑 28 种智能体 CLI，在独立副本里隔离运行，比较数字/依赖/状态码找出提示词没说明的默认决定。 | [详情](recommend/unsaid-20261223.md) |
