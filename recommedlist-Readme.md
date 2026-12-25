@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (154个)
+## 二、用户推荐项目列表 (170个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,22 @@
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-25 | AI Price Memory AI 订阅比价与 API 中转站雷达 | `潜力` · `项目活跃` | [BeterXie/ai_price_radar](https://github.com/BeterXie/ai_price_radar) | 财务数据分析 | 聚合 1,055+ 店铺的 4.3 万+ AI 订阅报价，每小时实测 35+ API 中转站可用率，内置只读 MCP Server。 | [详情](recommend/ai-price-radar-20261225.md) |
+| 2026-12-25 | OverflowBar Mac 菜单栏第二排 | `潜力` · `项目活跃` | [EvanProgramming/OverflowBar](https://github.com/EvanProgramming/OverflowBar) | macOS 专注工具 | 把菜单栏不常点的图标挪到第二排，展开后点一下图标打开原 App 菜单，图标排列自由选。 | [详情](recommend/overflowbar-20261225.md) |
+| 2026-12-25 | Tentako 开源 GitHub 安卓客户端 | `人气` · `社区活跃` | [ProfessorEngineergit/tentako](https://github.com/ProfessorEngineergit/tentako) | AI Agent 移动工具 | 替代官方 App 的 GitHub 安卓客户端，收件箱、代码审查、Issue、Actions 全在一个应用，支持离线和多主题。 | [详情](recommend/tentako-20261225.md) |
+| 2026-12-24 | Agent Kanban 本地 Codex 看板 | `潜力` · `项目活跃` | [nickfast2025/agent-kanban](https://github.com/nickfast2025/agent-kanban) | AI Agent 工具 | 把多个聊天窗口里同一件事串成时间线，按主题查看用量与推理强度建议，改摘要不改动聊天记录。 | [详情](recommend/agent-kanban-20261224.md) |
+| 2026-12-24 | Caption Pace 滚动字幕转文稿 | `潜力` · `项目活跃` | [jsksjosk199-lang/caption-pace](https://github.com/jsksjosk199-lang/caption-pace) | 音视频剪辑 | 浏览器本地批量整理 SRT/WebVTT 字幕，自动去重叠行，逐行恢复查重叠和读速。 | [详情](recommend/caption-pace-20261224.md) |
+| 2026-12-24 | CropJury 离线图片盲测 | `潜力` · `项目活跃` | [haixia-sketch/CropJury](https://github.com/haixia-sketch/CropJury) | AI 图像工作流 | 两张构图一致的图同步取景，每处随机换边盲选，选中的局部打包成离线 HTML 发给朋友投票。 | [详情](recommend/cropjury-20261224.md) |
+| 2026-12-24 | Ctrl+Why 代码行为什么在那里 | `潜力` · `项目活跃` | [DhanushKenkiri/ctrlwhy](https://github.com/DhanushKenkiri/ctrlwhy) | AI 编程工具 | 指着一行代码看到 git 历史和 PR 里的原话原因，跳过格式提交，不用 AI 模型本地运行。 | [详情](recommend/ctrlwhy-20261224.md) |
+| 2026-12-24 | Fireworks Wish 烟花跨年祝福 | `潜力` · `项目活跃` | [Yvsleyen00941/fireworks-wish](https://github.com/Yvsleyen00941/fireworks-wish) | 短视频工具 | 输入名字烟花在夜空写出来，链接发给对方点燃引线即可，15 种语言，纯 JS+Canvas 无依赖。 | [详情](recommend/fireworks-wish-20261223.md) |
+| 2026-12-24 | TradingView 开源指标合集 | `潜力` · `项目活跃` | [FibAlgo/free-tradingview-indicators](https://github.com/FibAlgo/free-tradingview-indicators) | 财务数据分析 | 8 个 TradingView 开源指标 + 1 个 Pine 函数库，涵盖 ICT、威科夫、斐波那契和仓位计算。 | [详情](recommend/free-tradingview-indicators-20261224.md) |
+| 2026-12-24 | 合流 AI 剪辑 Mac 本地工作台 | `潜力` · `项目活跃` | [haoxiaolong1102/heliu-ai-editor](https://github.com/haoxiaolong1102/heliu-ai-editor) | 音视频剪辑 | Apple 芯片 Mac 本地优先视频剪辑，录屏口播粗剪回多轨时间线修改，交付可编辑工程。 | [详情](recommend/heliu-ai-editor-20261224.md) |
+| 2026-12-24 | llx 轻量终端编程智能体 | `潜力` · `项目活跃` | [localixai/localix-cli](https://github.com/localixai/localix-cli) | AI 编程工具 | Rust 写的 3.8MB 单文件终端编程智能体，空闲 23MB 内存，可接 DeepSeek/Ollama/OpenRouter。 | [详情](recommend/localix-cli-20261224.md) |
+| 2026-12-24 | MikroTik MCP VPN 故障回看 | `潜力` · `项目活跃` | [mikrotik-mcp/mikrotik-mcp](https://github.com/mikrotik-mcp/mikrotik-mcp) | AI MCP | 用 MCP 检查 RouterOS VPN 状态，保存设备依赖关系，回看网络故障前后采样记录。 | [详情](recommend/mikrotik-mcp-20261224.md) |
+| 2026-12-24 | OhMyShot Mac 截图标注工具 | `潜力` · `项目活跃` | [MMFoundation/OhMyShot](https://github.com/MMFoundation/OhMyShot) | macOS 专注工具 | 原生 Mac 截图工具，测量结果保存为可编辑标注，对照两版界面，本机识别文字和剪辑录屏。 | [详情](recommend/ohmyshot-20261224.md) |
+| 2026-12-24 | Proxy Workbench 免费代理检测 | `潜力` · `项目活跃` | [DavidVoitenko/proxy-workbench](https://github.com/DavidVoitenko/proxy-workbench) | 网络代理客户端 | 自动寻找免费代理和 VPN 服务器逐个检测，留下能用的一键复制，不依赖固定服务器。 | [详情](recommend/proxy-workbench-20261224.md) |
+| 2026-12-24 | skillchk Agent Skill 供应链扫描 | `潜力` · `项目活跃` | [open-data-benchmarks/skillchk](https://github.com/open-data-benchmarks/skillchk) | 隐私与数据安全 | 零依赖离线扫描 SKILL.md 和 zip，拦截恶意 node_modules、隐藏执行脚本与提示词注入，SARIF CI 门禁。 | [详情](recommend/skillchk-20261224.md) |
+| 2026-12-24 | 技术分析 vs 抛硬币回测 | `潜力` · `项目活跃` | [FibAlgo/technical-analysis-vs-coin-flip](https://github.com/FibAlgo/technical-analysis-vs-coin-flip) | 财务数据分析 | 用 1974 年以来汇率检验 RSI/MACD/AI 模型判断方向是否比抛硬币更准，可换自己的规则。 | [详情](recommend/technical-analysis-vs-coin-flip-20261224.md) |
 | 2026-12-23 | cae-lanes AI 有限元分析 MCP 工具 | `潜力` · `项目活跃` | [Amano-Tooko/cae-lanes](https://github.com/Amano-Tooko/cae-lanes) | AI MCP | 把参数化建模、网格细化、求解命令生成和结果解析做成 Python 与 MCP 工具，覆盖 COMSOL、Abaqus、Creo 和 Nastran 部分流程。 | [详情](recommend/cae-lanes-20261223.md) |
 | 2026-12-23 | DesignPod 团队 AI 设计工作室 | `人气` · `社区活跃` | [zhu482/designpod](https://github.com/zhu482/designpod) | AI 创意写作 | 开源可私有化的 AI 设计工作室，DESIGN.md 设计系统 + 无限画布 + 多智能体协作，设计资产形成闭环越用越值钱。 | [详情](recommend/designpod-20261223.md) |
 | 2026-12-23 | dsh-quest AI 后台任务管理系统 | `潜力` · `项目活跃` | [Amano-Tooko/dsh-quest](https://github.com/Amano-Tooko/dsh-quest) | AI Agent 工具 | 给 DSH/Codex 用的后台任务管理，支持任务编排、岗位分权、机器验收和运行记录追踪，减少多人抢活和漏派中断。 | [详情](recommend/dsh-quest-20261223.md) |

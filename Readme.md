@@ -8,22 +8,22 @@
 
 ## 一、推荐你的项目
 
-> **用户最新开源推荐** · 共 **154** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
+> **用户最新开源推荐** · 共 **170** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
 
 ## 最新推荐
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-23 | Byheart 分辨智能体查过与凭记忆写的代码 | `潜力` · `项目活跃` | [pzzaworks/byheart](https://github.com/pzzaworks/byheart) | AI 编程工具 | Rust 写的 CLI 工具，标注每个包/导入是读过、被告知还是凭记忆写出，对照已安装包逐行校验错误导入。 | [详情](recommend/byheart-20261223.md) |
-| 2026-12-23 | cae-lanes AI 有限元分析 MCP 工具 | `潜力` · `项目活跃` | [Amano-Tooko/cae-lanes](https://github.com/Amano-Tooko/cae-lanes) | AI MCP | 把参数化建模、网格细化、求解命令生成和结果解析做成 Python 与 MCP 工具，覆盖 COMSOL、Abaqus、Creo 和 Nastran 部分流程。 | [详情](recommend/cae-lanes-20261223.md) |
-| 2026-12-23 | DesignPod 团队 AI 设计工作室 | `人气` · `社区活跃` | [zhu482/designpod](https://github.com/zhu482/designpod) | AI 创意写作 | 开源可私有化的 AI 设计工作室，DESIGN.md 设计系统 + 无限画布 + 多智能体协作，设计资产形成闭环越用越值钱。 | [详情](recommend/designpod-20261223.md) |
-| 2026-12-23 | dsh-quest AI 后台任务管理系统 | `潜力` · `项目活跃` | [Amano-Tooko/dsh-quest](https://github.com/Amano-Tooko/dsh-quest) | AI Agent 工具 | 给 DSH/Codex 用的后台任务管理，支持任务编排、岗位分权、机器验收和运行记录追踪，减少多人抢活和漏派中断。 | [详情](recommend/dsh-quest-20261223.md) |
-| 2026-12-23 | HeroUI Editor React 富文本编辑器 | `潜力` · `项目活跃` | [tszones/heroui-editor](https://github.com/tszones/heroui-editor) | 桌面下载工具 | React 19 + HeroUI v3 + Lexical 的富文本编辑器，界面跟随 HeroUI 主题，支持表格、评论、修改建议和 Markdown 导入导出。 | [详情](recommend/heroui-editor-20261223.md) |
-| 2026-12-23 | kdev AI 多端统一架构开发 | `潜力` · `项目活跃` | [kongxiaoan/kdev](https://github.com/kongxiaoan/kdev) | AI Agent 移动工具 | 让 AI Agent 在 Android、iOS、Flutter、RN 上按同一套架构写代码，分层和命名统一，接入 Claude Code、Codex 等 MCP 客户端。 | [详情](recommend/kdev-20261223.md) |
-| 2026-12-23 | Kithscope Kubernetes 内存排查桌面客户端 | `潜力` · `项目活跃` | [zchen654/kithscope](https://github.com/zchen654/kithscope) | 桌面下载工具 | Rust 写的 Kubernetes 桌面客户端，跨命名空间按内存用量找 Pod，再查看各容器用量、资源限制和日志。 | [详情](recommend/kithscope-20261223.md) |
-| 2026-12-23 | PedalCue 安卓吉他效果器控制 | `潜力` · `项目活跃` | [asmodeliy/pedalcue](https://github.com/asmodeliy/pedalcue) | macOS 音乐工具 | VALETON GP-5 效果器安卓控制应用，按前奏、Riff、独奏段落切换预设，支持蓝牙和 USB，附带 Frost 固件补丁。 | [详情](recommend/pedalcue-20261223.md) |
-| 2026-12-23 | PhotonTest 多策略组合回测工具 | `潜力` · `项目活跃` | [photon-research/photontest](https://github.com/photon-research/photontest) | 财务数据分析 | 开源组合回测工具，多策略共用账户资金、成本和持仓限制，Rust 核心 850 只股票 20 年日线回测约 5 秒。 | [详情](recommend/photontest-20261223.md) |
-| 2026-12-23 | Rackpal 离线力量训练记录 | `潜力` · `项目活跃` | [asmodeliy/rackpal](https://github.com/asmodeliy/rackpal) | 桌面下载工具 | 安卓力量训练记录应用，显示上次每组重量、今天目标和杠铃一侧装片，58 个动作插图，支持蓝牙配对。 | [详情](recommend/rackpal-20261223.md) |
+| 2026-12-25 | AI Price Memory AI 订阅比价与 API 中转站雷达 | `潜力` · `项目活跃` | [BeterXie/ai_price_radar](https://github.com/BeterXie/ai_price_radar) | 财务数据分析 | 聚合 1,055+ 店铺的 4.3 万+ AI 订阅报价，每小时实测 35+ API 中转站可用率，内置只读 MCP Server。 | [详情](recommend/ai-price-radar-20261225.md) |
+| 2026-12-25 | OverflowBar Mac 菜单栏第二排 | `潜力` · `项目活跃` | [EvanProgramming/OverflowBar](https://github.com/EvanProgramming/OverflowBar) | macOS 专注工具 | 把菜单栏不常点的图标挪到第二排，展开后点一下图标打开原 App 菜单，图标排列自由选。 | [详情](recommend/overflowbar-20261225.md) |
+| 2026-12-25 | Tentako 开源 GitHub 安卓客户端 | `人气` · `社区活跃` | [ProfessorEngineergit/tentako](https://github.com/ProfessorEngineergit/tentako) | AI Agent 移动工具 | 替代官方 App 的 GitHub 安卓客户端，收件箱、代码审查、Issue、Actions 全在一个应用，支持离线和多主题。 | [详情](recommend/tentako-20261225.md) |
+| 2026-12-24 | Agent Kanban 本地 Codex 看板 | `潜力` · `项目活跃` | [nickfast2025/agent-kanban](https://github.com/nickfast2025/agent-kanban) | AI Agent 工具 | 把多个聊天窗口里同一件事串成时间线，按主题查看用量与推理强度建议，改摘要不改动聊天记录。 | [详情](recommend/agent-kanban-20261224.md) |
+| 2026-12-24 | Caption Pace 滚动字幕转文稿 | `潜力` · `项目活跃` | [jsksjosk199-lang/caption-pace](https://github.com/jsksjosk199-lang/caption-pace) | 音视频剪辑 | 浏览器本地批量整理 SRT/WebVTT 字幕，自动去重叠行，逐行恢复查重叠和读速。 | [详情](recommend/caption-pace-20261224.md) |
+| 2026-12-24 | CropJury 离线图片盲测 | `潜力` · `项目活跃` | [haixia-sketch/CropJury](https://github.com/haixia-sketch/CropJury) | AI 图像工作流 | 两张构图一致的图同步取景，每处随机换边盲选，选中的局部打包成离线 HTML 发给朋友投票。 | [详情](recommend/cropjury-20261224.md) |
+| 2026-12-24 | Ctrl+Why 代码行为什么在那里 | `潜力` · `项目活跃` | [DhanushKenkiri/ctrlwhy](https://github.com/DhanushKenkiri/ctrlwhy) | AI 编程工具 | 指着一行代码看到 git 历史和 PR 里的原话原因，跳过格式提交，不用 AI 模型本地运行。 | [详情](recommend/ctrlwhy-20261224.md) |
+| 2026-12-24 | Fireworks Wish 烟花跨年祝福 | `潜力` · `项目活跃` | [Yvsleyen00941/fireworks-wish](https://github.com/Yvsleyen00941/fireworks-wish) | 短视频工具 | 输入名字烟花在夜空写出来，链接发给对方点燃引线即可，15 种语言，纯 JS+Canvas 无依赖。 | [详情](recommend/fireworks-wish-20261223.md) |
+| 2026-12-24 | TradingView 开源指标合集 | `潜力` · `项目活跃` | [FibAlgo/free-tradingview-indicators](https://github.com/FibAlgo/free-tradingview-indicators) | 财务数据分析 | 8 个 TradingView 开源指标 + 1 个 Pine 函数库，涵盖 ICT、威科夫、斐波那契和仓位计算。 | [详情](recommend/free-tradingview-indicators-20261224.md) |
+| 2026-12-24 | 合流 AI 剪辑 Mac 本地工作台 | `潜力` · `项目活跃` | [haoxiaolong1102/heliu-ai-editor](https://github.com/haoxiaolong1102/heliu-ai-editor) | 音视频剪辑 | Apple 芯片 Mac 本地优先视频剪辑，录屏口播粗剪回多轨时间线修改，交付可编辑工程。 | [详情](recommend/heliu-ai-editor-20261224.md) |
 
 ## 作者热门推荐
 
@@ -31,6 +31,10 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-23 | <img src="https://github.com/johnxie.png?size=24" width="24" height="24" alt="johnxie" /> [johnxie](https://github.com/johnxie) ([#439](https://github.com/OpenGithubs/weekly/pull/439)) | AI客户端接入MCP命令行 | [Taskade CLI](https://github.com/taskade/cli) ✨ | 一条命令把Claude Code、Codex等客户端接到Taskade托管的MCP服务器。 |
+| 2026-12-23 | <img src="https://github.com/asmodeliy.png?size=24" width="24" height="24" alt="asmodeliy" /> [asmodeliy](https://github.com/asmodeliy) ([#438](https://github.com/OpenGithubs/weekly/pull/438)) | 吉他效果器按段落切音色 | [PedalCue](https://github.com/asmodeliy/pedalcue) ✨ | 顽声GP-5效果器的安卓控制端，按前奏独奏等段落直接跳到预设。 |
+| 2026-12-23 | <img src="https://github.com/kongxiaoan.png?size=24" width="24" height="24" alt="kongxiaoan" /> [kongxiaoan](https://github.com/kongxiaoan) ([#435](https://github.com/OpenGithubs/weekly/pull/435)) | 跨端统一架构AI编码工具 | [kdev](https://github.com/kongxiaoan/kdev) ✨ | 让AI按同一套分层架构写Android、iOS、Flutter与RN，跨端好review。 |
+| 2026-12-23 | <img src="https://github.com/Amano-Tooko.png?size=24" width="24" height="24" alt="Amano-Tooko" /> [Amano-Tooko](https://github.com/Amano-Tooko) ([#433](https://github.com/OpenGithubs/weekly/pull/433)) | AI后台任务管理系统 | [dsh-quest](https://github.com/Amano-Tooko/dsh-quest) ✨ | 给DSH与Codex加后台任务编排、岗位分权与按证据验收的控制台。 |
 | 2026-12-23 | <img src="https://github.com/snowball0778.png?size=24" width="24" height="24" alt="snowball0778" /> [snowball0778](https://github.com/snowball0778) ([#427](https://github.com/OpenGithubs/weekly/pull/427)) | 32国官方移民签证清单 | [official-immigration-sources](https://github.com/runwhere-org/official-immigration-sources) ✨ | 收录32国政府移民签证门户、官方域名白名单与政府新闻RSS，可防钓鱼核验。 |
 | 2026-12-22 | <img src="https://github.com/BigTiger12688.png?size=24" width="24" height="24" alt="BigTiger12688" /> [BigTiger12688](https://github.com/BigTiger12688) ([#420](https://github.com/OpenGithubs/weekly/pull/420)) | Windows外设电量托盘 | [BatteryHub](https://github.com/BigTiger12688/BatteryHub) ✨ | 在Windows托盘集中显示蓝牙与2.4G外设电量，可分行查看并设低电量提醒。 |
 | 2026-12-21 | <img src="https://github.com/anclav-dev.png?size=24" width="24" height="24" alt="anclav-dev" /> [anclav-dev](https://github.com/anclav-dev) ([#411](https://github.com/OpenGithubs/weekly/pull/411)) | AI编程代理隔离沙箱 | [anclav](https://github.com/anclav-dev/anclav) ✨ | 用独立Debian microVM隔离运行Claude Code等代理，每环境独享网络出口。 |
