@@ -8,22 +8,22 @@
 
 ## 一、推荐你的项目
 
-> **用户最新开源推荐** · 共 **170** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
+> **用户最新开源推荐** · 共 **180** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
 
 ## 最新推荐
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-25 | AI Price Memory AI 订阅比价与 API 中转站雷达 | `潜力` · `项目活跃` | [BeterXie/ai_price_radar](https://github.com/BeterXie/ai_price_radar) | 财务数据分析 | 聚合 1,055+ 店铺的 4.3 万+ AI 订阅报价，每小时实测 35+ API 中转站可用率，内置只读 MCP Server。 | [详情](recommend/ai-price-radar-20261225.md) |
-| 2026-12-25 | OverflowBar Mac 菜单栏第二排 | `潜力` · `项目活跃` | [EvanProgramming/OverflowBar](https://github.com/EvanProgramming/OverflowBar) | macOS 专注工具 | 把菜单栏不常点的图标挪到第二排，展开后点一下图标打开原 App 菜单，图标排列自由选。 | [详情](recommend/overflowbar-20261225.md) |
-| 2026-12-25 | Tentako 开源 GitHub 安卓客户端 | `人气` · `社区活跃` | [ProfessorEngineergit/tentako](https://github.com/ProfessorEngineergit/tentako) | AI Agent 移动工具 | 替代官方 App 的 GitHub 安卓客户端，收件箱、代码审查、Issue、Actions 全在一个应用，支持离线和多主题。 | [详情](recommend/tentako-20261225.md) |
-| 2026-12-24 | Agent Kanban 本地 Codex 看板 | `潜力` · `项目活跃` | [nickfast2025/agent-kanban](https://github.com/nickfast2025/agent-kanban) | AI Agent 工具 | 把多个聊天窗口里同一件事串成时间线，按主题查看用量与推理强度建议，改摘要不改动聊天记录。 | [详情](recommend/agent-kanban-20261224.md) |
-| 2026-12-24 | Caption Pace 滚动字幕转文稿 | `潜力` · `项目活跃` | [jsksjosk199-lang/caption-pace](https://github.com/jsksjosk199-lang/caption-pace) | 音视频剪辑 | 浏览器本地批量整理 SRT/WebVTT 字幕，自动去重叠行，逐行恢复查重叠和读速。 | [详情](recommend/caption-pace-20261224.md) |
-| 2026-12-24 | CropJury 离线图片盲测 | `潜力` · `项目活跃` | [haixia-sketch/CropJury](https://github.com/haixia-sketch/CropJury) | AI 图像工作流 | 两张构图一致的图同步取景，每处随机换边盲选，选中的局部打包成离线 HTML 发给朋友投票。 | [详情](recommend/cropjury-20261224.md) |
-| 2026-12-24 | Ctrl+Why 代码行为什么在那里 | `潜力` · `项目活跃` | [DhanushKenkiri/ctrlwhy](https://github.com/DhanushKenkiri/ctrlwhy) | AI 编程工具 | 指着一行代码看到 git 历史和 PR 里的原话原因，跳过格式提交，不用 AI 模型本地运行。 | [详情](recommend/ctrlwhy-20261224.md) |
-| 2026-12-24 | Fireworks Wish 烟花跨年祝福 | `潜力` · `项目活跃` | [Yvsleyen00941/fireworks-wish](https://github.com/Yvsleyen00941/fireworks-wish) | 短视频工具 | 输入名字烟花在夜空写出来，链接发给对方点燃引线即可，15 种语言，纯 JS+Canvas 无依赖。 | [详情](recommend/fireworks-wish-20261223.md) |
-| 2026-12-24 | TradingView 开源指标合集 | `潜力` · `项目活跃` | [FibAlgo/free-tradingview-indicators](https://github.com/FibAlgo/free-tradingview-indicators) | 财务数据分析 | 8 个 TradingView 开源指标 + 1 个 Pine 函数库，涵盖 ICT、威科夫、斐波那契和仓位计算。 | [详情](recommend/free-tradingview-indicators-20261224.md) |
-| 2026-12-24 | 合流 AI 剪辑 Mac 本地工作台 | `潜力` · `项目活跃` | [haoxiaolong1102/heliu-ai-editor](https://github.com/haoxiaolong1102/heliu-ai-editor) | 音视频剪辑 | Apple 芯片 Mac 本地优先视频剪辑，录屏口播粗剪回多轨时间线修改，交付可编辑工程。 | [详情](recommend/heliu-ai-editor-20261224.md) |
+| 2026-12-26 | HypePaper for Zotero 论文一句话摘要 | `潜力` · `项目活跃` | [ca1773130n/hypepaper-zotero](https://github.com/ca1773130n/hypepaper-zotero) | 研究工具 | 选中 arXiv 论文右侧显示摘要和代码仓库链接，不注册看摘要，开启后只发 arXiv 编号。 | [详情](recommend/hypepaper-zotero-20261226.md) |
+| 2026-12-26 | itwalks 描述小机器人在仿真里学会走路 | `潜力` · `项目活跃` | [abdumutalipabay0/itwalks](https://github.com/abdumutalipabay0/itwalks) | 大模型推理 | 给 Claude Code 等智能体用的技能，描述想要的小型步行机器人，在 MuJoCo 仿真里找步态并测 100 个世界。 | [详情](recommend/itwalks-20261226.md) |
+| 2026-12-25 | AIduoduo AI 订阅地区标价对照 CLI | `潜力` · `项目活跃` | [RogueAI2077/aiduoduo](https://github.com/RogueAI2077/aiduoduo) | 财务数据分析 | 对比主流 AI 订阅各国公开标价、算清月付/年付及按量 API 成本，附带本机 HTTP/SSE 协议延迟检测 CLI。 | [详情](recommend/aiduoduo-20261225.md) |
+| 2026-12-25 | buymeatokens 分担 AI 编程账单 | `潜力` · `项目活跃` | [Renanuya/buymeatokens-oss](https://github.com/Renanuya/buymeatokens-oss) | 开源贡献工具 | 面向开源维护者的支持页面和实时 README 徽章，让用户帮忙分担做项目的 AI 工具费用，平台抽成 0%。 | [详情](recommend/buymeatokens-20261225.md) |
+| 2026-12-25 | CoreMan 飞书企微共用 Claude Code | `潜力` · `项目活跃` | [wxkingstar/CoreMan](https://github.com/wxkingstar/CoreMan) | AI 办公工作台 | 自托管 AI 员工平台，把 Claude Code、Codex 接进飞书和企业微信，按提问人本人身份鉴权，不写代码也能 @ AI 干活。 | [详情](recommend/coreman-20261225.md) |
+| 2026-12-25 | Doca 项目流程图与进度表知识库 | `潜力` · `项目活跃` | [workhold/doca](https://github.com/workhold/doca) | 知识库与笔记 | 可自托管的团队知识库，支持富文本、Markdown、表格、幻灯片和无限画布，把架构图、决策和进度放同一目录。 | [详情](recommend/doca-20261225.md) |
+| 2026-12-25 | Loomfleet 跨电脑 OpenCode 接单 | `潜力` · `项目活跃` | [xiyuan748-netizen/loomfleet](https://github.com/xiyuan748-netizen/loomfleet) | AI 编程工具 | 项目留在一台电脑，其他电脑用各自 Agent 接单，结果回原电脑复核合并，可信局域网内一次性邀请加入。 | [详情](recommend/loomfleet-20261225.md) |
+| 2026-12-25 | Routara MCP 从运费函数学验证 | `潜力` · `项目活跃` | [36412749-collab/routara-mcp](https://github.com/36412749-collab/routara-mcp) | AI MCP | TypeScript 本地 MCP 服务，给 Cline/Cursor 提供查询、对话、图片生成等五个工具，分离进程启动/工具可见/参数传递三步验证。 | [详情](recommend/routara-mcp-20261225.md) |
+| 2026-12-25 | whatis 光标旁看懂退出码与 cron | `潜力` · `项目活跃` | [Cole-Godfrey/whatis.nvim](https://github.com/Cole-Godfrey/whatis.nvim) | AI 编程工具 | 光标放代码或日志值上显示含义：退出码、错误码、时间戳、cron、正则和魔数，本地规则不联网。 | [详情](recommend/whatis-20261225.md) |
+| 2026-12-25 | Word Atlas 一词一画英语词库 | `人气` · `社区活跃` | [designfuchen/word-atlas](https://github.com/designfuchen/word-atlas) | 英语学习与拼写练习 | 7,298 词场景插画、14,596 句英美双音例句、3D 词根星图与 FSRS-6 间隔重复，网页版免登录，iOS 离线零广告。 | [详情](recommend/word-atlas-20261225.md) |
 
 ## 作者热门推荐
 
