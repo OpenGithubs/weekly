@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (180个)
+## 二、用户推荐项目列表 (191个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,17 @@
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-26 | NOVIP 大学生免费工具箱 | `潜力` · `项目活跃` | [stevengongqwe-code/novip-open](https://github.com/stevengongqwe-code/novip-open) | 文件检查与数据校验 | 约 100 个大学生常用工具免费免登录无水印，文件在浏览器本地处理不上传，证件照、PDF 合并、成绩反推。 | [详情](recommend/NOVIP-20261226.md) |
+| 2026-12-26 | aigc-ultra-video-prompts 视频运镜对照 | `潜力` · `项目活跃` | [yygmind/aigc-ultra-video-prompts](https://github.com/yygmind/aigc-ultra-video-prompts) | AI 视频创作 | 33 组同首帧样片对照，本地脚本检查提示词参数限制，生成前先看镜头计划。 | [详情](recommend/aigc-ultra-video-prompts-20261226.md) |
+| 2026-12-26 | almostgrep 按意思逐行搜索英文 | `潜力` · `项目活跃` | [wll4188/almostgrep](https://github.com/wll4188/almostgrep) | NLP 检索与去重 | 按语义而非关键词逐行搜英文文本，浏览器和 CLI 都能用，离线单文件 HTML 断网也能搜。 | [详情](recommend/almostgrep-20261226.md) |
+| 2026-12-26 | IsIPOK 真假住宅 IP 交叉排查 | `潜力` · `项目活跃` | [RogueAI2077/isipok](https://github.com/RogueAI2077/isipok) | 网络代理客户端 | 零依赖 Node.js CLI，把 BGP 上游、Geofeed、RDAP、PTR 和 15 源 DNSBL 摊在一页辨别真假住宅 IP。 | [详情](recommend/isipok-20261226.md) |
+| 2026-12-26 | LynxDB Go 日志与数据湖引擎 | `潜力` · `项目活跃` | [lynxbase/lynxdb](https://github.com/lynxbase/lynxdb) | 研究工具 | 单二进制运行，支持 SQL/PPL，直接查 S3 上的 Parquet 和 Iceberg，用 .lxidx 索引加速不改原文件。 | [详情](recommend/lynxdb-20261226.md) |
+| 2026-12-26 | Matter Workshop 像素地形水流实验 | `潜力` · `项目活跃` | [shengtenghou4-star/matter-workshop](https://github.com/shengtenghou4-star/matter-workshop) | AI 图像工作流 | 浏览器里挖像素地形，86 种材料试验水流、热与电相互作用，11 种语言，离线包可直接打开。 | [详情](recommend/matter-workshop-20261226.md) |
+| 2026-12-26 | OmegaStar 对话培养 AI 员工 | `潜力` · `项目活跃` | [itsfutsy/OmegaStar](https://github.com/itsfutsy/OmegaStar) | AI Agent 工具 | 开源桌面应用，像带新同事一样对话教 AI 用你已登录的 Claude Code/Codex 干活，教过的内容写进 Skills 可撤销。 | [详情](recommend/omegastar-20261226.md) |
+| 2026-12-26 | RowVista CSV 历史追溯 | `潜力` · `项目活跃` | [kkm6744/rowvista](https://github.com/kkm6744/rowvista) | 测试数据与质量校验 | 给每天导出的 CSV/TSV 留本地历史，按多列对齐追到某批次消失那天，也能把旧表恢复到新文件。 | [详情](recommend/rowvista-20261226.md) |
+| 2026-12-26 | Superstorm Subtitle 双语字幕提取 | `潜力` · `项目活跃` | [huanghe0932-rgb/superstorm-subtitle](https://github.com/huanghe0932-rgb/superstorm-subtitle) | 音视频剪辑 | 从 SRT/LRC 按行拆分双语字幕取出口播稿，也可合并对齐两条字幕，浏览器本地处理免登录。 | [详情](recommend/superstorm-subtitle-20261226.md) |
+| 2026-12-26 | .tandem 多编程智能体桌面管理 | `潜力` · `项目活跃` | [mburaksayici/.tandem](https://github.com/mburaksayici/.tandem) | AI 编程工具 | 免费开源桌面应用，让 Claude Code/Codex/Gemini CLI 并排运行，审批请求集中一个队列，跨 macOS/Windows/Linux。 | [详情](recommend/tandem-20261226.md) |
+| 2026-12-26 | Token Island MacBook 刘海 Token 用量 | `潜力` · `项目活跃` | [Leonezz/token-island](https://github.com/Leonezz/token-island) | macOS 专注工具 | 从本机读取 Claude Code/Codex 用量，在刘海区按项目、模型和日期展示 Token 消耗与预估费用，本机统计免登录。 | [详情](recommend/token-island-20261226.md) |
 | 2026-12-26 | HypePaper for Zotero 论文一句话摘要 | `潜力` · `项目活跃` | [ca1773130n/hypepaper-zotero](https://github.com/ca1773130n/hypepaper-zotero) | 研究工具 | 选中 arXiv 论文右侧显示摘要和代码仓库链接，不注册看摘要，开启后只发 arXiv 编号。 | [详情](recommend/hypepaper-zotero-20261226.md) |
 | 2026-12-26 | itwalks 描述小机器人在仿真里学会走路 | `潜力` · `项目活跃` | [abdumutalipabay0/itwalks](https://github.com/abdumutalipabay0/itwalks) | 大模型推理 | 给 Claude Code 等智能体用的技能，描述想要的小型步行机器人，在 MuJoCo 仿真里找步态并测 100 个世界。 | [详情](recommend/itwalks-20261226.md) |
 | 2026-12-25 | AIduoduo AI 订阅地区标价对照 CLI | `潜力` · `项目活跃` | [RogueAI2077/aiduoduo](https://github.com/RogueAI2077/aiduoduo) | 财务数据分析 | 对比主流 AI 订阅各国公开标价、算清月付/年付及按量 API 成本，附带本机 HTTP/SSE 协议延迟检测 CLI。 | [详情](recommend/aiduoduo-20261225.md) |
