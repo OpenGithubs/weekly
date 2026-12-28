@@ -8,22 +8,22 @@
 
 ## 一、推荐你的项目
 
-> **用户最新开源推荐** · 共 **191** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
+> **用户最新开源推荐** · 共 **204** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
 
 ## 最新推荐
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-26 | NOVIP 大学生免费工具箱 | `潜力` · `项目活跃` | [stevengongqwe-code/novip-open](https://github.com/stevengongqwe-code/novip-open) | 文件检查与数据校验 | 约 100 个大学生常用工具免费免登录无水印，文件在浏览器本地处理不上传，证件照、PDF 合并、成绩反推。 | [详情](recommend/NOVIP-20261226.md) |
-| 2026-12-26 | aigc-ultra-video-prompts 视频运镜对照 | `潜力` · `项目活跃` | [yygmind/aigc-ultra-video-prompts](https://github.com/yygmind/aigc-ultra-video-prompts) | AI 视频创作 | 33 组同首帧样片对照，本地脚本检查提示词参数限制，生成前先看镜头计划。 | [详情](recommend/aigc-ultra-video-prompts-20261226.md) |
-| 2026-12-26 | almostgrep 按意思逐行搜索英文 | `潜力` · `项目活跃` | [wll4188/almostgrep](https://github.com/wll4188/almostgrep) | NLP 检索与去重 | 按语义而非关键词逐行搜英文文本，浏览器和 CLI 都能用，离线单文件 HTML 断网也能搜。 | [详情](recommend/almostgrep-20261226.md) |
-| 2026-12-26 | IsIPOK 真假住宅 IP 交叉排查 | `潜力` · `项目活跃` | [RogueAI2077/isipok](https://github.com/RogueAI2077/isipok) | 网络代理客户端 | 零依赖 Node.js CLI，把 BGP 上游、Geofeed、RDAP、PTR 和 15 源 DNSBL 摊在一页辨别真假住宅 IP。 | [详情](recommend/isipok-20261226.md) |
-| 2026-12-26 | LynxDB Go 日志与数据湖引擎 | `潜力` · `项目活跃` | [lynxbase/lynxdb](https://github.com/lynxbase/lynxdb) | 研究工具 | 单二进制运行，支持 SQL/PPL，直接查 S3 上的 Parquet 和 Iceberg，用 .lxidx 索引加速不改原文件。 | [详情](recommend/lynxdb-20261226.md) |
-| 2026-12-26 | Matter Workshop 像素地形水流实验 | `潜力` · `项目活跃` | [shengtenghou4-star/matter-workshop](https://github.com/shengtenghou4-star/matter-workshop) | AI 图像工作流 | 浏览器里挖像素地形，86 种材料试验水流、热与电相互作用，11 种语言，离线包可直接打开。 | [详情](recommend/matter-workshop-20261226.md) |
-| 2026-12-26 | OmegaStar 对话培养 AI 员工 | `潜力` · `项目活跃` | [itsfutsy/OmegaStar](https://github.com/itsfutsy/OmegaStar) | AI Agent 工具 | 开源桌面应用，像带新同事一样对话教 AI 用你已登录的 Claude Code/Codex 干活，教过的内容写进 Skills 可撤销。 | [详情](recommend/omegastar-20261226.md) |
-| 2026-12-26 | RowVista CSV 历史追溯 | `潜力` · `项目活跃` | [kkm6744/rowvista](https://github.com/kkm6744/rowvista) | 测试数据与质量校验 | 给每天导出的 CSV/TSV 留本地历史，按多列对齐追到某批次消失那天，也能把旧表恢复到新文件。 | [详情](recommend/rowvista-20261226.md) |
-| 2026-12-26 | Superstorm Subtitle 双语字幕提取 | `潜力` · `项目活跃` | [huanghe0932-rgb/superstorm-subtitle](https://github.com/huanghe0932-rgb/superstorm-subtitle) | 音视频剪辑 | 从 SRT/LRC 按行拆分双语字幕取出口播稿，也可合并对齐两条字幕，浏览器本地处理免登录。 | [详情](recommend/superstorm-subtitle-20261226.md) |
-| 2026-12-26 | .tandem 多编程智能体桌面管理 | `潜力` · `项目活跃` | [mburaksayici/.tandem](https://github.com/mburaksayici/.tandem) | AI 编程工具 | 免费开源桌面应用，让 Claude Code/Codex/Gemini CLI 并排运行，审批请求集中一个队列，跨 macOS/Windows/Linux。 | [详情](recommend/tandem-20261226.md) |
+| 2026-12-27 | 49 Agents IDE 一张画布管理所有 AI 编程 Agent | `潜力` · `项目活跃` | [49-Agents/49-IDE](https://github.com/49-Agents/49-IDE) | AI 编程工具 | 2D Agent IDE，把多个 AI 编程 Agent 的终端和多台机器放同一张无限画布，两条命令自托管。 | [详情](recommend/49-IDE-20261227.md) |
+| 2026-12-27 | DirDeck Plugins Mac 文件管理器插件 SDK | `潜力` · `项目活跃` | [fuxiaoai/dirdeck-plugins](https://github.com/fuxiaoai/dirdeck-plugins) | 桌面下载工具 | 用 JavaScript 给 Mac 文件管理器写插件，提供类型声明、8 个示例和脱离宿主运行的校验工具。 | [详情](recommend/dirdeck-plugins-20261227.md) |
+| 2026-12-27 | Framecrumb 录屏短暂故障转 Issue | `潜力` · `项目活跃` | [mokeleke/framecrumb](https://github.com/mokeleke/framecrumb) | 浏览器自动化与测试 | 把录屏中的短暂故障整理成带时间戳的对照图和复现说明，浏览器本地处理无需登录。 | [详情](recommend/framecrumb-20261227.md) |
+| 2026-12-27 | KanaPanel 低视力日文漫画阅读器 | `潜力` · `项目活跃` | [elgansayer/KanaPanel](https://github.com/elgansayer/KanaPanel) | AI 教育学习 | AI 找出每一格并识别文字，对白用大字写在画面下方，支持分词假名、汉字、罗马字和英文翻译。 | [详情](recommend/kanapanel-20261227.md) |
+| 2026-12-27 | Mirabase 多 AI Agent 共用文件与记忆 | `潜力` · `项目活跃` | [mirabase/mirabase](https://github.com/mirabase/mirabase) | AI MCP | 面向 AI Agent 的开源文件与记忆服务，保存每个版本，按词和语义搜索，按 token 预算返回带引用上下文。 | [详情](recommend/mirabase-20261227.md) |
+| 2026-12-27 | Same Nine 工单回复归属核对练习 | `潜力` · `项目活跃` | [mic-david/same-nine](https://github.com/mic-david/same-nine) | 测试数据与质量校验 | 用六份虚构工单清单练习核对回复归属，一个 HTML 文件中英文可切换，断网也能做。 | [详情](recommend/same-nine-20261227.md) |
+| 2026-12-27 | Selkie Mac 触控板边缘音量亮度滑块 | `潜力` · `项目活跃` | [Yvsleyen00941/Selkie](https://github.com/Yvsleyen00941/Selkie) | macOS 专注工具 | 按住右 ⌘ 在触控板右边缘滑动调音量，左边缘调亮度，原生 Swift 默认不联网，MIT 协议。 | [详情](recommend/selkie-20261227.md) |
+| 2026-12-27 | Usage Receipt 离线复算 API 费用 | `潜力` · `项目活跃` | [wlgljh/usage-receipt](https://github.com/wlgljh/usage-receipt) | 财务数据分析 | 浏览器离线复算同一批 API 用量，遇到缺失缓存读数时算出两份报价各自的费用范围。 | [详情](recommend/usage-receipt-20261227.md) |
+| 2026-12-27 | 微信桥 用微信接续电脑 AI 对话 | `潜力` · `项目活跃` | [joinwell52-AI/weixin-bridge](https://github.com/joinwell52-AI/weixin-bridge) | AI MCP | 开源 MCP 工具，在个人微信里接着电脑上的 Codex 对话安排任务、查看进度、收发文件。 | [详情](recommend/weixin-bridge-20261227.md) |
+| 2026-12-27 | 竞赛助手 挑战杯国创赛获奖出处查询 | `潜力` · `项目活跃` | [2011185725jk-ctrl/write-competition-application](https://github.com/2011185725jk-ctrl/write-competition-application) | AI 教育学习 | 按学校、项目名或奖项查挑战杯和国创赛公开名单，跳到原始 PDF 对应页，导出 Word。 | [详情](recommend/write-competition-application-20261227.md) |
 
 ## 作者热门推荐
 
