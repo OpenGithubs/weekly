@@ -78,55 +78,30 @@
 
 🤝 **欢迎投稿，如何参与推荐**：参考[推荐模板](recommend-template.md)，在 `recommend/` 目录提交项目推荐。
 
-## 🌟 用户推荐项目
-
-> 社区成员推荐的优质开源项目，欢迎通过 PR 方式投稿。
-
-### 如何推荐
-
-1. Fork 本仓库
-2. 复制 [推荐模板](recommendations/_TEMPLATE.md) 到 `recommendations/` 目录
-3. 填写你的推荐内容，提交 Pull Request
-4. 审核通过后合并，推荐将展示在下方列表
-
-### 推荐列表
-
-| 项目 | 简介 | 语言 | ⭐ | 推荐人 |
-|------|------|------|----|--------|
-| *暂无，快来成为第一个推荐人！* | | | | |
-
 ---
 
 ## 二、期刊汇总
 
 📅记录每周 Github 精选项目，每周一更新。
 
-## 🌟 用户推荐项目
-
-> 社区成员推荐的优质开源项目，欢迎通过 PR 方式投稿。
-
-### 如何推荐
-
-1. Fork 本仓库
-2. 复制 [推荐模板](recommendations/_TEMPLATE.md) 到 `recommendations/` 目录
-3. 填写你的推荐内容，提交 Pull Request
-4. 审核通过后合并，推荐将展示在下方列表
-
-### 推荐列表
-
-| 项目 | 简介 | 语言 | ⭐ | 推荐人 |
-|------|------|------|----|--------|
-| *暂无，快来成为第一个推荐人！* | | | | |
-
----
-
 ## 期刊内容
+
+> 2027年度
+
+| 🏆 | 🥇 | 🥈 | 🥉 | 🏅 |
+| --- | --- | --- | --- | --- |
+| **6月** | [第 1 周] | [第 2 周] | [第 3 周] | [第 4 周] |
+| **5月** | [第 1 周] | [第 2 周] | [第 3 周] | [第 4 周] |
+| **4月** | [第 1 周] | [第 2 周] | [第 3 周] | [第 4 周] |
+| **3月** | [第 1 周] | [第 2 周] | [第 3 周] | [第 4 周] |
+| **2月** | [第 1 周] | [第 2 周] | [第 3 周] | [第 4 周] |
+| **1月** | [第 1 周] | [第 2 周] | [第 3 周] | [第 4 周] |
 
 > 2026年度
 
 | 🏆 | 🥇 | 🥈 | 🥉 | 🏅 |
 | --- | --- | --- | --- | --- |
-| **12月** | [第 1 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261207.md) | [第 2 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261214.md) | [第 3 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261221.md) | 第 4 周 |
+| **12月** | [第 1 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261207.md) | [第 2 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261214.md) | [第 3 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261221.md) | [第 4 周]((https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/12/20261228.md)) |
 | **11月** | [第 1 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261102.md) | [第 2 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261109.md) | [第 3 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261116.md) | [第 4 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/11/20261124.md) |
 | **10月** | [第 1 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/10/20261005.md) | [第 2 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/10/20261012.md) | [第 3 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/10/20261019.md) | [第 4 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/10/20261026.md) |
 | **9月** | [第 1 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/09/20260907.md) | [第 2 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/09/20260914.md) | [第 3 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/09/20260921.md) | [第 4 周](https://github.com/OpenGithubs/github-weekly-rank/blob/main/2026/09/20260928.md) |
