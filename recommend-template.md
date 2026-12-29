@@ -8,7 +8,7 @@
 
 参考示例：[recommend/firecrawl-20261130.md](https://github.com/OpenGithubs/weekly/blob/main/recommend/firecrawl-20261130.md)
 
-OpenGithub社区查看推广项目：[https://opengithub.cn/](https://opengithub.cn/)
+OpenGithub社区会同步数据：[https://opengithub.cn/](https://opengithub.cn/)
 <img width="1401" height="457" alt="image" src="https://github.com/user-attachments/assets/f00fb21a-167a-4c34-8842-e4cb363e2c63" />
 
 
