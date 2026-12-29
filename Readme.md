@@ -8,22 +8,22 @@
 
 ## 一、推荐你的项目
 
-> **用户最新开源推荐** · 共 **204** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
+> **用户最新开源推荐** · 共 **222** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
 
 ## 最新推荐
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-27 | 49 Agents IDE 一张画布管理所有 AI 编程 Agent | `潜力` · `项目活跃` | [49-Agents/49-IDE](https://github.com/49-Agents/49-IDE) | AI 编程工具 | 2D Agent IDE，把多个 AI 编程 Agent 的终端和多台机器放同一张无限画布，两条命令自托管。 | [详情](recommend/49-IDE-20261227.md) |
-| 2026-12-27 | DirDeck Plugins Mac 文件管理器插件 SDK | `潜力` · `项目活跃` | [fuxiaoai/dirdeck-plugins](https://github.com/fuxiaoai/dirdeck-plugins) | 桌面下载工具 | 用 JavaScript 给 Mac 文件管理器写插件，提供类型声明、8 个示例和脱离宿主运行的校验工具。 | [详情](recommend/dirdeck-plugins-20261227.md) |
-| 2026-12-27 | Framecrumb 录屏短暂故障转 Issue | `潜力` · `项目活跃` | [mokeleke/framecrumb](https://github.com/mokeleke/framecrumb) | 浏览器自动化与测试 | 把录屏中的短暂故障整理成带时间戳的对照图和复现说明，浏览器本地处理无需登录。 | [详情](recommend/framecrumb-20261227.md) |
-| 2026-12-27 | KanaPanel 低视力日文漫画阅读器 | `潜力` · `项目活跃` | [elgansayer/KanaPanel](https://github.com/elgansayer/KanaPanel) | AI 教育学习 | AI 找出每一格并识别文字，对白用大字写在画面下方，支持分词假名、汉字、罗马字和英文翻译。 | [详情](recommend/kanapanel-20261227.md) |
-| 2026-12-27 | Mirabase 多 AI Agent 共用文件与记忆 | `潜力` · `项目活跃` | [mirabase/mirabase](https://github.com/mirabase/mirabase) | AI MCP | 面向 AI Agent 的开源文件与记忆服务，保存每个版本，按词和语义搜索，按 token 预算返回带引用上下文。 | [详情](recommend/mirabase-20261227.md) |
-| 2026-12-27 | Same Nine 工单回复归属核对练习 | `潜力` · `项目活跃` | [mic-david/same-nine](https://github.com/mic-david/same-nine) | 测试数据与质量校验 | 用六份虚构工单清单练习核对回复归属，一个 HTML 文件中英文可切换，断网也能做。 | [详情](recommend/same-nine-20261227.md) |
-| 2026-12-27 | Selkie Mac 触控板边缘音量亮度滑块 | `潜力` · `项目活跃` | [Yvsleyen00941/Selkie](https://github.com/Yvsleyen00941/Selkie) | macOS 专注工具 | 按住右 ⌘ 在触控板右边缘滑动调音量，左边缘调亮度，原生 Swift 默认不联网，MIT 协议。 | [详情](recommend/selkie-20261227.md) |
-| 2026-12-27 | Usage Receipt 离线复算 API 费用 | `潜力` · `项目活跃` | [wlgljh/usage-receipt](https://github.com/wlgljh/usage-receipt) | 财务数据分析 | 浏览器离线复算同一批 API 用量，遇到缺失缓存读数时算出两份报价各自的费用范围。 | [详情](recommend/usage-receipt-20261227.md) |
-| 2026-12-27 | 微信桥 用微信接续电脑 AI 对话 | `潜力` · `项目活跃` | [joinwell52-AI/weixin-bridge](https://github.com/joinwell52-AI/weixin-bridge) | AI MCP | 开源 MCP 工具，在个人微信里接着电脑上的 Codex 对话安排任务、查看进度、收发文件。 | [详情](recommend/weixin-bridge-20261227.md) |
-| 2026-12-27 | 竞赛助手 挑战杯国创赛获奖出处查询 | `潜力` · `项目活跃` | [2011185725jk-ctrl/write-competition-application](https://github.com/2011185725jk-ctrl/write-competition-application) | AI 教育学习 | 按学校、项目名或奖项查挑战杯和国创赛公开名单，跳到原始 PDF 对应页，导出 Word。 | [详情](recommend/write-competition-application-20261227.md) |
+| 2026-12-29 | Glean 拾臻 自托管语音笔记按句回听 | `潜力` · `项目活跃` | [bearea/Glean](https://github.com/bearea/Glean) | macOS 语音输入 | 开源语音笔记，能按句回听录音，也能让 Codex 和 Claude Code 查到同一份工作记录。 | [详情](recommend/Glean-20261229.md) |
+| 2026-12-29 | 听过 Tingo 跨会议搜索录音原话 | `潜力` · `项目活跃` | [tancheng33/tingo](https://github.com/tancheng33/tingo) | macOS 语音输入 | 录音和转写都在本机完成，能区分说话人、跨会议搜索，还能把纪要里的待办和录音对应起来。 | [详情](recommend/tingo-20261229.md) |
+| 2026-12-28 | ASM Angle-Scheduled Muon 优化器 | `潜力` · `项目活跃` | [AMAP-ML/ASM](https://github.com/AMAP-ML/ASM) | 大模型训练 | PyTorch 优化器，保留 Muon 的更新方向，让每个权重矩阵设定相对步长随训练变化的曲线。 | [详情](recommend/ASM-20261228.md) |
+| 2026-12-28 | Autonomous Hive 多智能体工作台 | `潜力` · `项目活跃` | [Zhou-Jia1/Autonomous-Hive](https://github.com/Zhou-Jia1/Autonomous-Hive) | AI Agent 工具 | 可在本机运行的多智能体工作台，点开蜂房能看到工蜂分工和工具操作，完成后可以追到报告引用的证据。 | [详情](recommend/Autonomous-Hive-20261228.md) |
+| 2026-12-28 | PiX 会话可分叉 AI Agent 工作台 | `潜力` · `项目活跃` | [huang-sh/PiX](https://github.com/huang-sh/PiX) | AI Agent 工具 | 基于 Pi 的开源 AI Agent 桌面工作台，将会话组织成可分叉的图，支持从任意一轮提问出发探索不同方案。 | [详情](recommend/PiX-20261228.md) |
+| 2026-12-28 | SonicRoute 按应用分配 Windows 音频输出 | `潜力` · `项目活跃` | [kunkunkunQoQ/SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute) | 桌面下载工具 | 免费开源 Windows 按应用音频路由工具，把每个应用声音同时送到不同输出设备，v2.20 新增原生插件系统。 | [详情](recommend/SonicRoute-20261228.md) |
+| 2026-12-28 | 开源商学院 36 个中英双语商业案例 | `潜力` · `项目活跃` | [AdamAIliu/ai-business-decisions](https://github.com/AdamAIliu/ai-business-decisions) | 财务数据分析 | 中英双语免费商业案例课，36 个虚构经营案例，配 9 张可编辑 Excel 经营表和离线浏览器阅读器。 | [详情](recommend/ai-business-decisions-20261228.md) |
+| 2026-12-28 | 栖光工作室 AI 编程助手桌宠 | `潜力` · `项目活跃` | [51909058-cpu/ai-state-dock](https://github.com/51909058-cpu/ai-state-dock) | 桌面下载工具 | Windows 桌宠，把 Codex、Claude Code、Gemini CLI 等工具的本机状态放进一间 2.5D 小屋。 | [详情](recommend/ai-state-dock-20261228.md) |
+| 2026-12-28 | AI 订阅公开比价数据集与 MCP 查价 | `潜力` · `项目活跃` | [xwdeshenghuo/ai-subscription-price-compare](https://github.com/xwdeshenghuo/ai-subscription-price-compare) | 财务数据分析 | ChatGPT Plus/Claude/Gemini/Grok/Cursor 第三方渠道每日报价，免密钥 JSON 接口 + 远程 MCP 查价。 | [详情](recommend/ai-subscription-price-compare-20261228.md) |
+| 2026-12-28 | Awesome Telegram Channels 246 个中文频道 | `潜力` · `项目活跃` | [ardour11121231/awesome-telegram-channels](https://github.com/ardour11121231/awesome-telegram-channels) | RSS 新闻聚合 | 人工筛选 16 个主题共 246 个干净中文 Telegram 频道，每日自动刷新订阅数与活跃状态。 | [详情](recommend/awesome-telegram-channels-20261228.md) |
 
 ## 作者热门推荐
 
@@ -31,6 +31,9 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-28 | <img src="https://github.com/Yvsleyen00941.png?size=24" width="24" height="24" alt="Yvsleyen00941" /> [Yvsleyen00941](https://github.com/Yvsleyen00941) ([#508](https://github.com/OpenGithubs/weekly/pull/508)) | Mac触控板边缘音量亮度滑块 | [Selkie](https://github.com/Yvsleyen00941/Selkie) ✨ | 按住右⌘从边缘滑动调音量亮度，原生Swift免权限不联网。 |
+| 2026-12-27 | <img src="https://github.com/mirabase.png?size=24" width="24" height="24" alt="mirabase" /> [mirabase](https://github.com/mirabase) ([#500](https://github.com/OpenGithubs/weekly/pull/500)) | AI Agent共用文件记忆服务 | [Mirabase](https://github.com/mirabase/mirabase) 🔥 | 文件每版本存档，按token预算返回带引用的上下文。 |
+| 2026-12-27 | <img src="https://github.com/alpbahadur.png?size=24" width="24" height="24" alt="alpbahadur" /> [alpbahadur](https://github.com/alpbahadur) ([#499](https://github.com/OpenGithubs/weekly/pull/499)) | 画布管理多个AI编程Agent | [49 Agents IDE](https://github.com/49-Agents/49-IDE) 🔥 | 把多个tmux终端摆上无限画布，多机接入一次输入同步发送。 |
 | 2026-12-26 | <img src="https://github.com/yygmind.png?size=24" width="24" height="24" alt="yygmind" /> [yygmind](https://github.com/yygmind) ([#493](https://github.com/OpenGithubs/weekly/pull/493)) | 视频运镜对照检查工具 | [aigc-ultra-video-prompts](https://github.com/yygmind/aigc-ultra-video-prompts) ✨ | 整理33组同首帧样片，生成前检查镜头计划并对照不同模型版本。 |
 | 2026-12-26 | <img src="https://github.com/stevengongqwe-code.png?size=24" width="24" height="24" alt="stevengongqwe-code" /> [stevengongqwe-code](https://github.com/stevengongqwe-code) ([#490](https://github.com/OpenGithubs/weekly/pull/490)) | 大学生免费工具箱 | [NOVIP](https://github.com/stevengongqwe-code/novip-open) ✨ | 约100个学生常用工具免登录无水印，文件在浏览器本地处理不上传。 |
 | 2026-12-26 | <img src="https://github.com/itsfutsy.png?size=24" width="24" height="24" alt="itsfutsy" /> [itsfutsy](https://github.com/itsfutsy) ([#485](https://github.com/OpenGithubs/weekly/pull/485)) | 对话培养AI员工桌面应用 | [OmegaStar](https://github.com/itsfutsy/OmegaStar) ✨ | 描述想招的员工，对话教它做事，复用你已登录的Claude Code。 |

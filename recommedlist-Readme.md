@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (204个)
+## 二、用户推荐项目列表 (222个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,24 @@
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-29 | Glean 拾臻 自托管语音笔记按句回听 | `潜力` · `项目活跃` | [bearea/Glean](https://github.com/bearea/Glean) | macOS 语音输入 | 开源语音笔记，能按句回听录音，也能让 Codex 和 Claude Code 查到同一份工作记录。 | [详情](recommend/Glean-20261229.md) |
+| 2026-12-29 | 听过 Tingo 跨会议搜索录音原话 | `潜力` · `项目活跃` | [tancheng33/tingo](https://github.com/tancheng33/tingo) | macOS 语音输入 | 录音和转写都在本机完成，能区分说话人、跨会议搜索，还能把纪要里的待办和录音对应起来。 | [详情](recommend/tingo-20261229.md) |
+| 2026-12-28 | ASM Angle-Scheduled Muon 优化器 | `潜力` · `项目活跃` | [AMAP-ML/ASM](https://github.com/AMAP-ML/ASM) | 大模型训练 | PyTorch 优化器，保留 Muon 的更新方向，让每个权重矩阵设定相对步长随训练变化的曲线。 | [详情](recommend/ASM-20261228.md) |
+| 2026-12-28 | Autonomous Hive 多智能体工作台 | `潜力` · `项目活跃` | [Zhou-Jia1/Autonomous-Hive](https://github.com/Zhou-Jia1/Autonomous-Hive) | AI Agent 工具 | 可在本机运行的多智能体工作台，点开蜂房能看到工蜂分工和工具操作，完成后可以追到报告引用的证据。 | [详情](recommend/Autonomous-Hive-20261228.md) |
+| 2026-12-28 | PiX 会话可分叉 AI Agent 工作台 | `潜力` · `项目活跃` | [huang-sh/PiX](https://github.com/huang-sh/PiX) | AI Agent 工具 | 基于 Pi 的开源 AI Agent 桌面工作台，将会话组织成可分叉的图，支持从任意一轮提问出发探索不同方案。 | [详情](recommend/PiX-20261228.md) |
+| 2026-12-28 | SonicRoute 按应用分配 Windows 音频输出 | `潜力` · `项目活跃` | [kunkunkunQoQ/SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute) | 桌面下载工具 | 免费开源 Windows 按应用音频路由工具，把每个应用声音同时送到不同输出设备，v2.20 新增原生插件系统。 | [详情](recommend/SonicRoute-20261228.md) |
+| 2026-12-28 | 开源商学院 36 个中英双语商业案例 | `潜力` · `项目活跃` | [AdamAIliu/ai-business-decisions](https://github.com/AdamAIliu/ai-business-decisions) | 财务数据分析 | 中英双语免费商业案例课，36 个虚构经营案例，配 9 张可编辑 Excel 经营表和离线浏览器阅读器。 | [详情](recommend/ai-business-decisions-20261228.md) |
+| 2026-12-28 | 栖光工作室 AI 编程助手桌宠 | `潜力` · `项目活跃` | [51909058-cpu/ai-state-dock](https://github.com/51909058-cpu/ai-state-dock) | 桌面下载工具 | Windows 桌宠，把 Codex、Claude Code、Gemini CLI 等工具的本机状态放进一间 2.5D 小屋。 | [详情](recommend/ai-state-dock-20261228.md) |
+| 2026-12-28 | AI 订阅公开比价数据集与 MCP 查价 | `潜力` · `项目活跃` | [xwdeshenghuo/ai-subscription-price-compare](https://github.com/xwdeshenghuo/ai-subscription-price-compare) | 财务数据分析 | ChatGPT Plus/Claude/Gemini/Grok/Cursor 第三方渠道每日报价，免密钥 JSON 接口 + 远程 MCP 查价。 | [详情](recommend/ai-subscription-price-compare-20261228.md) |
+| 2026-12-28 | Awesome Telegram Channels 246 个中文频道 | `潜力` · `项目活跃` | [ardour11121231/awesome-telegram-channels](https://github.com/ardour11121231/awesome-telegram-channels) | RSS 新闻聚合 | 人工筛选 16 个主题共 246 个干净中文 Telegram 频道，每日自动刷新订阅数与活跃状态。 | [详情](recommend/awesome-telegram-channels-20261228.md) |
+| 2026-12-28 | DooTask 可 Docker 私有化部署团队协作 | `人气` · `社区活跃` | [kuaifan/dootask](https://github.com/kuaifan/dootask) | SaaS 脚手架与全栈开发 | 开源团队协作与项目管理工作台，集成看板、甘特图、端到端加密聊天、协同文档及 MCP/AI 员工工作流。 | [详情](recommend/dootask-20261228.md) |
+| 2026-12-28 | Fireworks Graph MCP 技术图数据校验渲染 | `潜力` · `项目活跃` | [TerryHank/fireworks-graph-mcp](https://github.com/TerryHank/fireworks-graph-mcp) | AI MCP | 让 AI 助手上传技术图数据，检查几何关系，并取回 SVG、PNG 或离线 HTML。 | [详情](recommend/fireworks-graph-mcp-20261228.md) |
+| 2026-12-28 | MartLLM 插件 Claude Code 图片视频配音 | `潜力` · `项目活跃` | [AL-Global-Org/martllm-claude-plugin](https://github.com/AL-Global-Org/martllm-claude-plugin) | AI 视频创作 | 用一个 MartLLM 账号生成图片、视频、视频广告、配音和音乐，生成之前先报价。 | [详情](recommend/martllm-claude-plugin-20261228.md) |
+| 2026-12-28 | Loop Watch OpenCode 中断恢复命令 | `潜力` · `项目活跃` | [shengtenghou4-star/opencode-loop-watch](https://github.com/shengtenghou4-star/opencode-loop-watch) | AI 编程工具 | 给 OpenCode v2 增加一条 /loop-recover 命令，在原会话里接着处理未完成的修改。 | [详情](recommend/opencode-loop-watch-20261228.md) |
+| 2026-12-28 | QuoteMem AI 编程助手共用记忆原话 | `潜力` · `项目活跃` | [QuoteMem/QuoteMem](https://github.com/QuoteMem/QuoteMem) | AI 编程工具 | 让 Claude Code 和 Codex 共用电脑上的记忆，每条记忆都能查到原话，修改后保留旧版。 | [详情](recommend/quotemem-20261228.md) |
+| 2026-12-28 | Tetherless 安卓热点用手机自己的流量 | `潜力` · `项目活跃` | [seeeeeeong/tetherless](https://github.com/seeeeeeong/tetherless) | 网络代理客户端 | 电脑连上安卓手机热点后，所有流量都经过手机上的应用上网，不需要 root。 | [详情](recommend/tetherless-20261228.md) |
+| 2026-12-27 | RELAE 三维人体疼痛记录 | `潜力` · `项目活跃` | [Lyrapower/bodymap](https://github.com/Lyrapower/bodymap) | 研究工具 | 在三维人体上点出哪里疼，可以看到肌肉和骨骼，记下感觉和时间，看医生时拿出一页整理好的记录。 | [详情](recommend/bodymap-20261227.md) |
+| 2026-12-27 | Torto 小龟阅读 专注模式逐块推进 | `潜力` · `项目活跃` | [TortoTech/torto](https://github.com/TortoTech/torto) | 知识库与笔记 | 用 Rust 编写的免费开源跨平台电子书阅读器，专注模式按段落、插图和表格逐块推进。 | [详情](recommend/torto-20261227.md) |
 | 2026-12-27 | 49 Agents IDE 一张画布管理所有 AI 编程 Agent | `潜力` · `项目活跃` | [49-Agents/49-IDE](https://github.com/49-Agents/49-IDE) | AI 编程工具 | 2D Agent IDE，把多个 AI 编程 Agent 的终端和多台机器放同一张无限画布，两条命令自托管。 | [详情](recommend/49-IDE-20261227.md) |
 | 2026-12-27 | DirDeck Plugins Mac 文件管理器插件 SDK | `潜力` · `项目活跃` | [fuxiaoai/dirdeck-plugins](https://github.com/fuxiaoai/dirdeck-plugins) | 桌面下载工具 | 用 JavaScript 给 Mac 文件管理器写插件，提供类型声明、8 个示例和脱离宿主运行的校验工具。 | [详情](recommend/dirdeck-plugins-20261227.md) |
 | 2026-12-27 | Framecrumb 录屏短暂故障转 Issue | `潜力` · `项目活跃` | [mokeleke/framecrumb](https://github.com/mokeleke/framecrumb) | 浏览器自动化与测试 | 把录屏中的短暂故障整理成带时间戳的对照图和复现说明，浏览器本地处理无需登录。 | [详情](recommend/framecrumb-20261227.md) |
