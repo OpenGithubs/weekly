@@ -17,7 +17,7 @@
 | 类型 | 链接 |
 | --- | --- |
 | 免安装试玩 | [点出正在等待的住客](https://51909058-cpu.github.io/ai-state-dock/?lang=zh#waiting) |
-| 视频介绍 | [36 秒看触摸操作、十间单人间和两位住客的对话](https://www.bilibili.com/video/BV1mg2cz7Ejm/) |
+| 触屏实拍 | [10 秒看早期 ESP32-P4 原型的触摸反馈](https://51909058-cpu.github.io/ai-state-dock/?lang=zh#hardware) · [逛十间单人间](https://51909058-cpu.github.io/ai-state-dock/?lang=zh#home-kimi) |
 | 实现与接入 | [事件过期逻辑](https://github.com/51909058-cpu/ai-state-dock/blob/main/state_sources/_agent_events.py) · [本机接入说明](https://github.com/51909058-cpu/ai-state-dock/blob/main/docs/adapters.md) |
 | 硬件 | [ESP32-P4 投屏和触摸回传](https://github.com/51909058-cpu/ai-state-dock/blob/main/firmware/hwayeh-p4-smoke/STUDIO-CONTROLS.md) |
 
