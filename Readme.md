@@ -8,22 +8,22 @@
 
 ## 一、推荐你的项目
 
-> **用户最新开源推荐** · 共 **222** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
+> **用户最新开源推荐** · 共 **234** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
 
 ## 最新推荐
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-29 | Glean 拾臻 自托管语音笔记按句回听 | `潜力` · `项目活跃` | [bearea/Glean](https://github.com/bearea/Glean) | macOS 语音输入 | 开源语音笔记，能按句回听录音，也能让 Codex 和 Claude Code 查到同一份工作记录。 | [详情](recommend/Glean-20261229.md) |
-| 2026-12-29 | 听过 Tingo 跨会议搜索录音原话 | `潜力` · `项目活跃` | [tancheng33/tingo](https://github.com/tancheng33/tingo) | macOS 语音输入 | 录音和转写都在本机完成，能区分说话人、跨会议搜索，还能把纪要里的待办和录音对应起来。 | [详情](recommend/tingo-20261229.md) |
-| 2026-12-28 | ASM Angle-Scheduled Muon 优化器 | `潜力` · `项目活跃` | [AMAP-ML/ASM](https://github.com/AMAP-ML/ASM) | 大模型训练 | PyTorch 优化器，保留 Muon 的更新方向，让每个权重矩阵设定相对步长随训练变化的曲线。 | [详情](recommend/ASM-20261228.md) |
-| 2026-12-28 | Autonomous Hive 多智能体工作台 | `潜力` · `项目活跃` | [Zhou-Jia1/Autonomous-Hive](https://github.com/Zhou-Jia1/Autonomous-Hive) | AI Agent 工具 | 可在本机运行的多智能体工作台，点开蜂房能看到工蜂分工和工具操作，完成后可以追到报告引用的证据。 | [详情](recommend/Autonomous-Hive-20261228.md) |
-| 2026-12-28 | PiX 会话可分叉 AI Agent 工作台 | `潜力` · `项目活跃` | [huang-sh/PiX](https://github.com/huang-sh/PiX) | AI Agent 工具 | 基于 Pi 的开源 AI Agent 桌面工作台，将会话组织成可分叉的图，支持从任意一轮提问出发探索不同方案。 | [详情](recommend/PiX-20261228.md) |
-| 2026-12-28 | SonicRoute 按应用分配 Windows 音频输出 | `潜力` · `项目活跃` | [kunkunkunQoQ/SonicRoute](https://github.com/kunkunkunQoQ/SonicRoute) | 桌面下载工具 | 免费开源 Windows 按应用音频路由工具，把每个应用声音同时送到不同输出设备，v2.20 新增原生插件系统。 | [详情](recommend/SonicRoute-20261228.md) |
-| 2026-12-28 | 开源商学院 36 个中英双语商业案例 | `潜力` · `项目活跃` | [AdamAIliu/ai-business-decisions](https://github.com/AdamAIliu/ai-business-decisions) | 财务数据分析 | 中英双语免费商业案例课，36 个虚构经营案例，配 9 张可编辑 Excel 经营表和离线浏览器阅读器。 | [详情](recommend/ai-business-decisions-20261228.md) |
-| 2026-12-28 | 栖光工作室 AI 编程助手桌宠 | `潜力` · `项目活跃` | [51909058-cpu/ai-state-dock](https://github.com/51909058-cpu/ai-state-dock) | 桌面下载工具 | Windows 桌宠，把 Codex、Claude Code、Gemini CLI 等工具的本机状态放进一间 2.5D 小屋。 | [详情](recommend/ai-state-dock-20261228.md) |
-| 2026-12-28 | AI 订阅公开比价数据集与 MCP 查价 | `潜力` · `项目活跃` | [xwdeshenghuo/ai-subscription-price-compare](https://github.com/xwdeshenghuo/ai-subscription-price-compare) | 财务数据分析 | ChatGPT Plus/Claude/Gemini/Grok/Cursor 第三方渠道每日报价，免密钥 JSON 接口 + 远程 MCP 查价。 | [详情](recommend/ai-subscription-price-compare-20261228.md) |
-| 2026-12-28 | Awesome Telegram Channels 246 个中文频道 | `潜力` · `项目活跃` | [ardour11121231/awesome-telegram-channels](https://github.com/ardour11121231/awesome-telegram-channels) | RSS 新闻聚合 | 人工筛选 16 个主题共 246 个干净中文 Telegram 频道，每日自动刷新订阅数与活跃状态。 | [详情](recommend/awesome-telegram-channels-20261228.md) |
+| 2026-12-29 | Agent Context Diff 对比工作树里的 Codex 指令 | `潜力` · `项目活跃` | [shengtenghou4-star/agent-context-diff](https://github.com/shengtenghou4-star/agent-context-diff) | AI 编程工具 | 对比两个工作目录里 Codex 项目指令的来源、截断和内容指纹，定位缺失的那条指令。 | [详情](recommend/agent-context-diff-20261229.md) |
+| 2026-12-29 | Bid Rejection Checklist Kit 标书防废标离线核对 | `潜力` · `项目活跃` | [ijuaner/bid-rejection-checklist-kit](https://github.com/ijuaner/bid-rejection-checklist-kit) | 文件检查与数据校验 | 政采与工程标书 MIT 开源离线防废标工具包，核对报价大小写、分项加总、模板串项与证照有效期。 | [详情](recommend/bid-rejection-checklist-kit-20261229.md) |
+| 2026-12-29 | ChatBranchKit 单独保存一条 AI 对话分支 | `潜力` · `项目活跃` | [feiguang50-hub/chatbranchkit](https://github.com/feiguang50-hub/chatbranchkit) | 文档格式转换 | 在浏览器打开 ChatGPT 或 Claude 导出包，选一条分支、去掉不想分享的消息，存成离线网页或 Markdown。 | [详情](recommend/ChatBranchKit-20261229.md) |
+| 2026-12-29 | CodeNomad Rust 原生 OpenCode V2 多代理工作区 | `潜力` · `项目活跃` | [NeuralNomadsAI/CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) | AI 编程工具 | 面向 OpenCode V2 的原生跨平台工作区，支持多项目并行会话、递归多代理 Missions 与 Git worktrees 隔离。 | [详情](recommend/codenomad-20261229.md) |
+| 2026-12-29 | DSH 轻舰队 给 DeepSeek Harness 装个人助理 | `潜力` · `项目活跃` | [geyonder/dsh-superagent-fleet](https://github.com/geyonder/dsh-superagent-fleet) | AI Agent 插件 | DeepSeek Harness 开源插件，提供个人助理、一句话路由和跨工具纯 Markdown 记忆，零第三方运行时依赖。 | [详情](recommend/dsh-superagent-fleet-20261229.md) |
+| 2026-12-29 | mcpslim 零依赖 stdio MCP 代理自动瘦身 Token | `潜力` · `项目活跃` | [open-data-benchmarks/mcpslim](https://github.com/open-data-benchmarks/mcpslim) | AI MCP | 零依赖 MIT 开源 stdio MCP 代理，透明裁剪 tools/list Schema 和膨胀返回，节省 55%–95% 上下文 Token。 | [详情](recommend/mcpslim-20261229.md) |
+| 2026-12-29 | Mugsun Boot 企业级全栈模块化后端 | `潜力` · `项目活跃` | [mugsun/mugsun-boot](https://github.com/mugsun/mugsun-boot) | SaaS 脚手架与全栈开发 | 基于 JDK 21 和 Spring Boot 4 的 MIT 开源模块化后端，配套 Vue 3 管理后台，埋点、GIS 与 AI 模块可裁剪。 | [详情](recommend/mugsun-boot-20261229.md) |
+| 2026-12-29 | 词渡 顺着带年份的原句看汉语词义演变 | `潜力` · `项目活跃` | [yuzhang-zhong/passage-of-meaning](https://github.com/yuzhang-zhong/passage-of-meaning) | 研究工具 | 查一个汉语词在不同年代的用例，每条带原句、年份和出处，可以点回去核对。 | [详情](recommend/passage-of-meaning-20261229.md) |
+| 2026-12-29 | skiff Mac 和手机浏览器互传文件和文字 | `潜力` · `项目活跃` | [seeeeeeong/skiff](https://github.com/seeeeeeong/skiff) | 无线互传工具 | Mac 菜单栏应用，手机扫一次二维码就能在浏览器里和 Mac 互传文件、文字和图片，不走服务器。 | [详情](recommend/skiff-20261229.md) |
+| 2026-12-29 | Tender 把安卓手机变成 Mac 第二块屏幕 | `潜力` · `项目活跃` | [seeeeeeong/tender](https://github.com/seeeeeeong/tender) | 跨屏扩展工具 | 在 Mac 上创建虚拟显示器，把画面传到安卓手机上并支持触控，Wi-Fi、热点或 USB 全程加密。 | [详情](recommend/tender-20261229.md) |
 
 ## 作者热门推荐
 

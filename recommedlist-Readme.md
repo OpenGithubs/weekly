@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (222个)
+## 二、用户推荐项目列表 (234个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,18 @@
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-29 | Agent Context Diff 对比工作树里的 Codex 指令 | `潜力` · `项目活跃` | [shengtenghou4-star/agent-context-diff](https://github.com/shengtenghou4-star/agent-context-diff) | AI 编程工具 | 对比两个工作目录里 Codex 项目指令的来源、截断和内容指纹，定位缺失的那条指令。 | [详情](recommend/agent-context-diff-20261229.md) |
+| 2026-12-29 | Bid Rejection Checklist Kit 标书防废标离线核对 | `潜力` · `项目活跃` | [ijuaner/bid-rejection-checklist-kit](https://github.com/ijuaner/bid-rejection-checklist-kit) | 文件检查与数据校验 | 政采与工程标书 MIT 开源离线防废标工具包，核对报价大小写、分项加总、模板串项与证照有效期。 | [详情](recommend/bid-rejection-checklist-kit-20261229.md) |
+| 2026-12-29 | ChatBranchKit 单独保存一条 AI 对话分支 | `潜力` · `项目活跃` | [feiguang50-hub/chatbranchkit](https://github.com/feiguang50-hub/chatbranchkit) | 文档格式转换 | 在浏览器打开 ChatGPT 或 Claude 导出包，选一条分支、去掉不想分享的消息，存成离线网页或 Markdown。 | [详情](recommend/ChatBranchKit-20261229.md) |
+| 2026-12-29 | CodeNomad Rust 原生 OpenCode V2 多代理工作区 | `潜力` · `项目活跃` | [NeuralNomadsAI/CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) | AI 编程工具 | 面向 OpenCode V2 的原生跨平台工作区，支持多项目并行会话、递归多代理 Missions 与 Git worktrees 隔离。 | [详情](recommend/codenomad-20261229.md) |
+| 2026-12-29 | DSH 轻舰队 给 DeepSeek Harness 装个人助理 | `潜力` · `项目活跃` | [geyonder/dsh-superagent-fleet](https://github.com/geyonder/dsh-superagent-fleet) | AI Agent 插件 | DeepSeek Harness 开源插件，提供个人助理、一句话路由和跨工具纯 Markdown 记忆，零第三方运行时依赖。 | [详情](recommend/dsh-superagent-fleet-20261229.md) |
+| 2026-12-29 | mcpslim 零依赖 stdio MCP 代理自动瘦身 Token | `潜力` · `项目活跃` | [open-data-benchmarks/mcpslim](https://github.com/open-data-benchmarks/mcpslim) | AI MCP | 零依赖 MIT 开源 stdio MCP 代理，透明裁剪 tools/list Schema 和膨胀返回，节省 55%–95% 上下文 Token。 | [详情](recommend/mcpslim-20261229.md) |
+| 2026-12-29 | Mugsun Boot 企业级全栈模块化后端 | `潜力` · `项目活跃` | [mugsun/mugsun-boot](https://github.com/mugsun/mugsun-boot) | SaaS 脚手架与全栈开发 | 基于 JDK 21 和 Spring Boot 4 的 MIT 开源模块化后端，配套 Vue 3 管理后台，埋点、GIS 与 AI 模块可裁剪。 | [详情](recommend/mugsun-boot-20261229.md) |
+| 2026-12-29 | 词渡 顺着带年份的原句看汉语词义演变 | `潜力` · `项目活跃` | [yuzhang-zhong/passage-of-meaning](https://github.com/yuzhang-zhong/passage-of-meaning) | 研究工具 | 查一个汉语词在不同年代的用例，每条带原句、年份和出处，可以点回去核对。 | [详情](recommend/passage-of-meaning-20261229.md) |
+| 2026-12-29 | skiff Mac 和手机浏览器互传文件和文字 | `潜力` · `项目活跃` | [seeeeeeong/skiff](https://github.com/seeeeeeong/skiff) | 无线互传工具 | Mac 菜单栏应用，手机扫一次二维码就能在浏览器里和 Mac 互传文件、文字和图片，不走服务器。 | [详情](recommend/skiff-20261229.md) |
+| 2026-12-29 | Tender 把安卓手机变成 Mac 第二块屏幕 | `潜力` · `项目活跃` | [seeeeeeong/tender](https://github.com/seeeeeeong/tender) | 跨屏扩展工具 | 在 Mac 上创建虚拟显示器，把画面传到安卓手机上并支持触控，Wi-Fi、热点或 USB 全程加密。 | [详情](recommend/tender-20261229.md) |
+| 2026-12-28 | Carbium Cookbook Solana 四种语言示例 | `潜力` · `项目活跃` | [carbium-sh/cookbook](https://github.com/carbium-sh/cookbook) | 开发工具 | 用 TypeScript、Python、Rust、Go 各写一遍同一个 Solana 任务，目前十个示例，只输出一行 JSON。 | [详情](recommend/carbium-cookbook-20261228.md) |
+| 2026-12-28 | Orchbee 并排运行多个编程 Agent 的桌面应用 | `潜力` · `项目活跃` | [i-need-token/orchbee](https://github.com/i-need-token/orchbee) | 编码代理协作工具 | 开源桌面应用，把 30 多种命令行 Agent 放在一个窗口并排运行，等你回答的那个会标成黄色。 | [详情](recommend/orchbee-20261228.md) |
 | 2026-12-29 | Glean 拾臻 自托管语音笔记按句回听 | `潜力` · `项目活跃` | [bearea/Glean](https://github.com/bearea/Glean) | macOS 语音输入 | 开源语音笔记，能按句回听录音，也能让 Codex 和 Claude Code 查到同一份工作记录。 | [详情](recommend/Glean-20261229.md) |
 | 2026-12-29 | 听过 Tingo 跨会议搜索录音原话 | `潜力` · `项目活跃` | [tancheng33/tingo](https://github.com/tancheng33/tingo) | macOS 语音输入 | 录音和转写都在本机完成，能区分说话人、跨会议搜索，还能把纪要里的待办和录音对应起来。 | [详情](recommend/tingo-20261229.md) |
 | 2026-12-28 | ASM Angle-Scheduled Muon 优化器 | `潜力` · `项目活跃` | [AMAP-ML/ASM](https://github.com/AMAP-ML/ASM) | 大模型训练 | PyTorch 优化器，保留 Muon 的更新方向，让每个权重矩阵设定相对步长随训练变化的曲线。 | [详情](recommend/ASM-20261228.md) |
