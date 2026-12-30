@@ -8,22 +8,22 @@
 
 ## 一、推荐你的项目
 
-> **用户最新开源推荐** · 共 **234** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
+> **用户最新开源推荐** · 共 **245** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
 
 ## 最新推荐
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-29 | Agent Context Diff 对比工作树里的 Codex 指令 | `潜力` · `项目活跃` | [shengtenghou4-star/agent-context-diff](https://github.com/shengtenghou4-star/agent-context-diff) | AI 编程工具 | 对比两个工作目录里 Codex 项目指令的来源、截断和内容指纹，定位缺失的那条指令。 | [详情](recommend/agent-context-diff-20261229.md) |
-| 2026-12-29 | Bid Rejection Checklist Kit 标书防废标离线核对 | `潜力` · `项目活跃` | [ijuaner/bid-rejection-checklist-kit](https://github.com/ijuaner/bid-rejection-checklist-kit) | 文件检查与数据校验 | 政采与工程标书 MIT 开源离线防废标工具包，核对报价大小写、分项加总、模板串项与证照有效期。 | [详情](recommend/bid-rejection-checklist-kit-20261229.md) |
-| 2026-12-29 | ChatBranchKit 单独保存一条 AI 对话分支 | `潜力` · `项目活跃` | [feiguang50-hub/chatbranchkit](https://github.com/feiguang50-hub/chatbranchkit) | 文档格式转换 | 在浏览器打开 ChatGPT 或 Claude 导出包，选一条分支、去掉不想分享的消息，存成离线网页或 Markdown。 | [详情](recommend/ChatBranchKit-20261229.md) |
-| 2026-12-29 | CodeNomad Rust 原生 OpenCode V2 多代理工作区 | `潜力` · `项目活跃` | [NeuralNomadsAI/CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) | AI 编程工具 | 面向 OpenCode V2 的原生跨平台工作区，支持多项目并行会话、递归多代理 Missions 与 Git worktrees 隔离。 | [详情](recommend/codenomad-20261229.md) |
-| 2026-12-29 | DSH 轻舰队 给 DeepSeek Harness 装个人助理 | `潜力` · `项目活跃` | [geyonder/dsh-superagent-fleet](https://github.com/geyonder/dsh-superagent-fleet) | AI Agent 插件 | DeepSeek Harness 开源插件，提供个人助理、一句话路由和跨工具纯 Markdown 记忆，零第三方运行时依赖。 | [详情](recommend/dsh-superagent-fleet-20261229.md) |
-| 2026-12-29 | mcpslim 零依赖 stdio MCP 代理自动瘦身 Token | `潜力` · `项目活跃` | [open-data-benchmarks/mcpslim](https://github.com/open-data-benchmarks/mcpslim) | AI MCP | 零依赖 MIT 开源 stdio MCP 代理，透明裁剪 tools/list Schema 和膨胀返回，节省 55%–95% 上下文 Token。 | [详情](recommend/mcpslim-20261229.md) |
-| 2026-12-29 | Mugsun Boot 企业级全栈模块化后端 | `潜力` · `项目活跃` | [mugsun/mugsun-boot](https://github.com/mugsun/mugsun-boot) | SaaS 脚手架与全栈开发 | 基于 JDK 21 和 Spring Boot 4 的 MIT 开源模块化后端，配套 Vue 3 管理后台，埋点、GIS 与 AI 模块可裁剪。 | [详情](recommend/mugsun-boot-20261229.md) |
-| 2026-12-29 | 词渡 顺着带年份的原句看汉语词义演变 | `潜力` · `项目活跃` | [yuzhang-zhong/passage-of-meaning](https://github.com/yuzhang-zhong/passage-of-meaning) | 研究工具 | 查一个汉语词在不同年代的用例，每条带原句、年份和出处，可以点回去核对。 | [详情](recommend/passage-of-meaning-20261229.md) |
-| 2026-12-29 | skiff Mac 和手机浏览器互传文件和文字 | `潜力` · `项目活跃` | [seeeeeeong/skiff](https://github.com/seeeeeeong/skiff) | 无线互传工具 | Mac 菜单栏应用，手机扫一次二维码就能在浏览器里和 Mac 互传文件、文字和图片，不走服务器。 | [详情](recommend/skiff-20261229.md) |
-| 2026-12-29 | Tender 把安卓手机变成 Mac 第二块屏幕 | `潜力` · `项目活跃` | [seeeeeeong/tender](https://github.com/seeeeeeong/tender) | 跨屏扩展工具 | 在 Mac 上创建虚拟显示器，把画面传到安卓手机上并支持触控，Wi-Fi、热点或 USB 全程加密。 | [详情](recommend/tender-20261229.md) |
+| 2026-12-30 | AstraDesk 让 AI 在独立的 Windows 桌面操作应用 | `潜力` · `项目活跃` | [Moresyl/AstraDesk](https://github.com/Moresyl/AstraDesk) | 桌面自动化 | 给 Codex、Claude Code 等 MCP 客户端一个单独的 Windows 桌面，AI 操作里面的应用，主桌面照常打字。 | [详情](recommend/astradesk-20261229.md) |
+| 2026-12-30 | FreeSeek 导入旧对话续聊和角色配音的 AI 客户端 | `潜力` · `项目活跃` | [WikG1018/FreeSeekApp](https://github.com/WikG1018/FreeSeekApp) | AI Agent 移动工具 | 免费开源的 Android、Windows 和网页 AI 聊天客户端，导入旧对话用自己的 API Key 续聊，支持角色配音与手机 Agent。 | [详情](recommend/FreeSeek-20261229.md) |
+| 2026-12-30 | Mugsun UI 蒸汽模式五端 uni-app x 组件库 | `潜力` · `项目活跃` | [mugsun/mugsun-uniappx-ui](https://github.com/mugsun/mugsun-uniappx-ui) | 跨端 UI 组件库 | 面向 uni-app x 蒸汽模式和标准 TypeScript 的 MIT 开源 UI 组件库，151 个组件覆盖安卓、iOS、鸿蒙、小程序与 Web。 | [详情](recommend/mugsun-uniappx-ui-20261229.md) |
+| 2026-12-30 | TabRetake 网页改版后用同一份步骤重拍 README 动图 | `人气` · `社区活跃` | [gnawbit/tabretake](https://github.com/gnawbit/tabretake) | 浏览器自动化与测试 | 把网页操作保存为可编辑的 JSON 步骤，改版后在新页面重跑，在本地生成 README 动图和竖屏视频。 | [详情](recommend/TabRetake-20261229.md) |
+| 2026-12-29 | CapyBar 把 macOS 菜单栏图标收进水豚面板 | `人气` · `社区活跃` | [stepn1k/CapyBar](https://github.com/stepn1k/CapyBar) | macOS 专注工具 | macOS 27 菜单栏管理工具，把不常用的图标收进一个面板，需要时点开，菜单里的功能照常使用。 | [详情](recommend/capybar-20261229.md) |
+| 2026-12-29 | CRUSTY LAB 离线音视频故意降质整活工具 | `潜力` · `项目活跃` | [SelenWorks/crusty-lab](https://github.com/SelenWorks/crusty-lab) | 音视频剪辑 | 100% 离线运行的 Windows 音视频故意降质整活软件，可画音解耦、只炸人声，还能导出参数配方分享给朋友。 | [详情](recommend/crusty-lab-20261230.md) |
+| 2026-12-29 | 剪字 CutWord 剪片后把校对过的双语字幕对回去 | `潜力` · `项目活跃` | [wang-builds/cutword](https://github.com/wang-builds/cutword) | 音视频剪辑 | 在浏览器本地用保留片段清单对齐两份已校对字幕，逐条复核被剪到一半的句子，导出 SRT 或 WebVTT。 | [详情](recommend/CutWord-20261229.md) |
+| 2026-12-29 | 水滴·五国舰阵 中文 Three.js 浏览器游戏 | `潜力` · `项目活跃` | [zzkws/droplet-fleet](https://github.com/zzkws/droplet-fleet) | 浏览器游戏 | 免费的中文 Three.js 浏览器游戏，驾驶一枚水滴穿过 300 艘战舰，打完还能切到对面截击机视角重看回放。 | [详情](recommend/droplet-fleet-20261229.md) |
+| 2026-12-29 | PageReflex 识途 让浏览器 Agent 记住查文档步骤 | `潜力` · `项目活跃` | [Longbao521/pagereflex](https://github.com/Longbao521/pagereflex) | 浏览器自动化与测试 | 让浏览器 Agent 记住查文档的步骤，复访时核对链接并读取新页面，支持 CLI 和 MCP。 | [详情](recommend/pagereflex-20261229.md) |
+| 2026-12-29 | PeelCSS 精简 CSS 布局问题的复现代码 | `潜力` · `项目活跃` | [Anthony-Pan/peelcss](https://github.com/Anthony-Pan/peelcss) | 浏览器自动化与测试 | 用浏览器精简 HTML 和 CSS，逐个宽度复测溢出、重叠或换行，导出一个可离线打开的 HTML 文件。 | [详情](recommend/PeelCSS-20261229.md) |
 
 ## 作者热门推荐
 
@@ -31,6 +31,9 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-30 | <img src="https://github.com/pascalandr.png?size=24" width="24" height="24" alt="pascalandr" /> [pascalandr](https://github.com/pascalandr) ([#565](https://github.com/OpenGithubs/weekly/pull/565)) | Rust原生多代理工作区 | [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) 👍 | 基于Rust与Rune的OpenCode V2多代理工作区，支持Git worktree隔离与手机远程审批。 |
+| 2026-12-29 | <img src="https://github.com/seeeeeeong.png?size=24" width="24" height="24" alt="seeeeeeong" /> [seeeeeeong](https://github.com/seeeeeeong) ([#540](https://github.com/OpenGithubs/weekly/pull/540)) | 安卓手机变Mac副屏 | [Tender](https://github.com/seeeeeeong/tender) ✨ | 在Mac上创建虚拟显示器投到安卓手机，支持触控与加密直连。 |
+| 2026-12-29 | <img src="https://github.com/i-need-token.png?size=24" width="24" height="24" alt="i-need-token" /> [i-need-token](https://github.com/i-need-token) ([#536](https://github.com/OpenGithubs/weekly/pull/536)) | 多编程Agent并排运行工具 | [Orchbee](https://github.com/i-need-token/orchbee) ✨ | 把30多种命令行编程Agent放进一个窗口，标出正在等待回答的那个。 |
 | 2026-12-28 | <img src="https://github.com/ardour11121231.png?size=24" width="24" height="24" alt="ardour11121231" /> [ardour11121231](https://github.com/ardour11121231) ([#530](https://github.com/OpenGithubs/weekly/pull/530)) | 中文Telegram频道精选清单 | [awesome-telegram-channels](https://github.com/ardour11121231/awesome-telegram-channels) ✨ | 16个主题246个干净中文频道，每日自动保活剔除失效。 |
 | 2026-12-28 | <img src="https://github.com/51909058-cpu.png?size=24" width="24" height="24" alt="51909058-cpu" /> [51909058-cpu](https://github.com/51909058-cpu) ([#529](https://github.com/OpenGithubs/weekly/pull/529)) | 桌宠小屋显示AI编程状态 | [ai-state-dock](https://github.com/51909058-cpu/ai-state-dock) ✨ | 2.5D小屋展示Codex、Claude Code等待确认状态，可投ESP32触屏。 |
 | 2026-12-28 | <img src="https://github.com/L-Chris.png?size=24" width="24" height="24" alt="L-Chris" /> [L-Chris](https://github.com/L-Chris) ([#517](https://github.com/OpenGithubs/weekly/pull/517)) | 逐块精读跨平台电子书 | [Torto](https://github.com/TortoTech/torto) 👍 | Rust编写，按段落插图表格逐块推进，原位查看脚注。 |
@@ -53,7 +56,6 @@
 | 2026-12-23 | <img src="https://github.com/asmodeliy.png?size=24" width="24" height="24" alt="asmodeliy" /> [asmodeliy](https://github.com/asmodeliy) ([#438](https://github.com/OpenGithubs/weekly/pull/438)) | 吉他效果器按段落切音色 | [PedalCue](https://github.com/asmodeliy/pedalcue) ✨ | 顽声GP-5效果器的安卓控制端，按前奏独奏等段落直接跳到预设。 |
 | 2026-12-23 | <img src="https://github.com/kongxiaoan.png?size=24" width="24" height="24" alt="kongxiaoan" /> [kongxiaoan](https://github.com/kongxiaoan) ([#435](https://github.com/OpenGithubs/weekly/pull/435)) | 跨端统一架构AI编码工具 | [kdev](https://github.com/kongxiaoan/kdev) ✨ | 让AI按同一套分层架构写Android、iOS、Flutter与RN，跨端好review。 |
 | 2026-12-23 | <img src="https://github.com/Amano-Tooko.png?size=24" width="24" height="24" alt="Amano-Tooko" /> [Amano-Tooko](https://github.com/Amano-Tooko) ([#433](https://github.com/OpenGithubs/weekly/pull/433)) | AI后台任务管理系统 | [dsh-quest](https://github.com/Amano-Tooko/dsh-quest) ✨ | 给DSH与Codex加后台任务编排、岗位分权与按证据验收的控制台。 |
-| 2026-12-23 | <img src="https://github.com/snowball0778.png?size=24" width="24" height="24" alt="snowball0778" /> [snowball0778](https://github.com/snowball0778) ([#427](https://github.com/OpenGithubs/weekly/pull/427)) | 32国官方移民签证清单 | [official-immigration-sources](https://github.com/runwhere-org/official-immigration-sources) ✨ | 收录32国政府移民签证门户、官方域名白名单与政府新闻RSS，可防钓鱼核验。 |
 | 2026-12-22 | <img src="https://github.com/BigTiger12688.png?size=24" width="24" height="24" alt="BigTiger12688" /> [BigTiger12688](https://github.com/BigTiger12688) ([#420](https://github.com/OpenGithubs/weekly/pull/420)) | Windows外设电量托盘 | [BatteryHub](https://github.com/BigTiger12688/BatteryHub) ✨ | 在Windows托盘集中显示蓝牙与2.4G外设电量，可分行查看并设低电量提醒。 |
 | 2026-12-21 | <img src="https://github.com/anclav-dev.png?size=24" width="24" height="24" alt="anclav-dev" /> [anclav-dev](https://github.com/anclav-dev) ([#411](https://github.com/OpenGithubs/weekly/pull/411)) | AI编程代理隔离沙箱 | [anclav](https://github.com/anclav-dev/anclav) ✨ | 用独立Debian microVM隔离运行Claude Code等代理，每环境独享网络出口。 |
 | 2026-12-21 | <img src="https://github.com/arctan303.png?size=24" width="24" height="24" alt="arctan303" /> [arctan303](https://github.com/arctan303) ([#406](https://github.com/OpenGithubs/weekly/pull/406)) | 零运维私人流媒体音乐站 | [FlareTune](https://github.com/arctan303/FlareTune) ✨ | 基于Cloudflare Workers与R2一键部署，Web与安卓双端听歌，免VPS运维。 |

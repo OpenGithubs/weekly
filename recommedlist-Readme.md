@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (234个)
+## 二、用户推荐项目列表 (245个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,17 @@
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-30 | AstraDesk 让 AI 在独立的 Windows 桌面操作应用 | `潜力` · `项目活跃` | [Moresyl/AstraDesk](https://github.com/Moresyl/AstraDesk) | 桌面自动化 | 给 Codex、Claude Code 等 MCP 客户端一个单独的 Windows 桌面，AI 操作里面的应用，主桌面照常打字。 | [详情](recommend/astradesk-20261229.md) |
+| 2026-12-30 | FreeSeek 导入旧对话续聊和角色配音的 AI 客户端 | `潜力` · `项目活跃` | [WikG1018/FreeSeekApp](https://github.com/WikG1018/FreeSeekApp) | AI Agent 移动工具 | 免费开源的 Android、Windows 和网页 AI 聊天客户端，导入旧对话用自己的 API Key 续聊，支持角色配音与手机 Agent。 | [详情](recommend/FreeSeek-20261229.md) |
+| 2026-12-30 | Mugsun UI 蒸汽模式五端 uni-app x 组件库 | `潜力` · `项目活跃` | [mugsun/mugsun-uniappx-ui](https://github.com/mugsun/mugsun-uniappx-ui) | 跨端 UI 组件库 | 面向 uni-app x 蒸汽模式和标准 TypeScript 的 MIT 开源 UI 组件库，151 个组件覆盖安卓、iOS、鸿蒙、小程序与 Web。 | [详情](recommend/mugsun-uniappx-ui-20261229.md) |
+| 2026-12-30 | TabRetake 网页改版后用同一份步骤重拍 README 动图 | `人气` · `社区活跃` | [gnawbit/tabretake](https://github.com/gnawbit/tabretake) | 浏览器自动化与测试 | 把网页操作保存为可编辑的 JSON 步骤，改版后在新页面重跑，在本地生成 README 动图和竖屏视频。 | [详情](recommend/TabRetake-20261229.md) |
+| 2026-12-29 | CapyBar 把 macOS 菜单栏图标收进水豚面板 | `人气` · `社区活跃` | [stepn1k/CapyBar](https://github.com/stepn1k/CapyBar) | macOS 专注工具 | macOS 27 菜单栏管理工具，把不常用的图标收进一个面板，需要时点开，菜单里的功能照常使用。 | [详情](recommend/capybar-20261229.md) |
+| 2026-12-29 | CRUSTY LAB 离线音视频故意降质整活工具 | `潜力` · `项目活跃` | [SelenWorks/crusty-lab](https://github.com/SelenWorks/crusty-lab) | 音视频剪辑 | 100% 离线运行的 Windows 音视频故意降质整活软件，可画音解耦、只炸人声，还能导出参数配方分享给朋友。 | [详情](recommend/crusty-lab-20261230.md) |
+| 2026-12-29 | 剪字 CutWord 剪片后把校对过的双语字幕对回去 | `潜力` · `项目活跃` | [wang-builds/cutword](https://github.com/wang-builds/cutword) | 音视频剪辑 | 在浏览器本地用保留片段清单对齐两份已校对字幕，逐条复核被剪到一半的句子，导出 SRT 或 WebVTT。 | [详情](recommend/CutWord-20261229.md) |
+| 2026-12-29 | 水滴·五国舰阵 中文 Three.js 浏览器游戏 | `潜力` · `项目活跃` | [zzkws/droplet-fleet](https://github.com/zzkws/droplet-fleet) | 浏览器游戏 | 免费的中文 Three.js 浏览器游戏，驾驶一枚水滴穿过 300 艘战舰，打完还能切到对面截击机视角重看回放。 | [详情](recommend/droplet-fleet-20261229.md) |
+| 2026-12-29 | PageReflex 识途 让浏览器 Agent 记住查文档步骤 | `潜力` · `项目活跃` | [Longbao521/pagereflex](https://github.com/Longbao521/pagereflex) | 浏览器自动化与测试 | 让浏览器 Agent 记住查文档的步骤，复访时核对链接并读取新页面，支持 CLI 和 MCP。 | [详情](recommend/pagereflex-20261229.md) |
+| 2026-12-29 | PeelCSS 精简 CSS 布局问题的复现代码 | `潜力` · `项目活跃` | [Anthony-Pan/peelcss](https://github.com/Anthony-Pan/peelcss) | 浏览器自动化与测试 | 用浏览器精简 HTML 和 CSS，逐个宽度复测溢出、重叠或换行，导出一个可离线打开的 HTML 文件。 | [详情](recommend/PeelCSS-20261229.md) |
+| 2026-12-28 | Postman GPUI Rust 原生接口客户端与 HTTP+SQL E2E 测试 | `人气` · `社区活跃` | [847850277/postman-gpui](https://github.com/847850277/postman-gpui) | 开发工具 | 基于 Rust 与 GPUI 的原生接口客户端，内置 CLI 与 MCP，用 YAML 串联 HTTP 请求与数据库落库断言。 | [详情](recommend/postman-gpui-20261229.md) |
 | 2026-12-29 | Agent Context Diff 对比工作树里的 Codex 指令 | `潜力` · `项目活跃` | [shengtenghou4-star/agent-context-diff](https://github.com/shengtenghou4-star/agent-context-diff) | AI 编程工具 | 对比两个工作目录里 Codex 项目指令的来源、截断和内容指纹，定位缺失的那条指令。 | [详情](recommend/agent-context-diff-20261229.md) |
 | 2026-12-29 | Bid Rejection Checklist Kit 标书防废标离线核对 | `潜力` · `项目活跃` | [ijuaner/bid-rejection-checklist-kit](https://github.com/ijuaner/bid-rejection-checklist-kit) | 文件检查与数据校验 | 政采与工程标书 MIT 开源离线防废标工具包，核对报价大小写、分项加总、模板串项与证照有效期。 | [详情](recommend/bid-rejection-checklist-kit-20261229.md) |
 | 2026-12-29 | ChatBranchKit 单独保存一条 AI 对话分支 | `潜力` · `项目活跃` | [feiguang50-hub/chatbranchkit](https://github.com/feiguang50-hub/chatbranchkit) | 文档格式转换 | 在浏览器打开 ChatGPT 或 Claude 导出包，选一条分支、去掉不想分享的消息，存成离线网页或 Markdown。 | [详情](recommend/ChatBranchKit-20261229.md) |
