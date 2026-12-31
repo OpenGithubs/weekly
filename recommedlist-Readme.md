@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (245个)
+## 二、用户推荐项目列表 (259个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,20 @@
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-31 | Readme Replay 对照两份文档的命令顺序并复跑 | `潜力` · `项目活跃` | [jsksjosk199-lang/readme-replay](https://github.com/jsksjosk199-lang/readme-replay) | 文件检查与数据校验 | 在浏览器里对照两份文档的命令顺序，也可以在本机复跑两个 Git 版本的示例，核对实际输出。 | [详情](recommend/readme-replay-20261231.md) |
+| 2026-12-30 | 2027 年会抽奖网页 免安装离线单文件大屏抽奖 | `潜力` · `项目活跃` | [dandelion-promise520/2027-annual-lottery-web](https://github.com/dandelion-promise520/2027-annual-lottery-web) | 活动抽奖工具 | 零依赖离线单文件 HTML 大屏年会抽奖工具，支持 Excel 名单粘贴去重、加密随机公示、弃奖补抽与一键导出定制文件。 | [详情](recommend/2027-annual-lottery-web-20261230.md) |
+| 2026-12-30 | AgentsChat 多 AI 编程助手共享 MCP 协作房间 | `潜力` · `项目活跃` | [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | 编码代理协作工具 | 开源多 Agent MCP 协作房间与本地 @mention 唤醒桥接器，让不同 AI 编程助手共享上下文、交叉 Review 代码与提案投票。 | [详情](recommend/agentschat-20261230.md) |
+| 2026-12-30 | Better Personal RAG 给 AI 编程助手的本地知识库 | `潜力` · `项目活跃` | [ReachGa0/better-personal-rag](https://github.com/ReachGa0/better-personal-rag) | 知识库与笔记 | 把项目决定、修复代码和验证结果存成一份本地 Markdown 知识库，让编程助手按说话人和日期查到当时的依据。 | [详情](recommend/better-personal-rag-20261230.md) |
+| 2026-12-30 | BudsBar 在 Windows 11 任务栏显示耳机电量与剩余时间 | `潜力` · `项目活跃` | [megatocha/BudsBar](https://github.com/megatocha/BudsBar) | 桌面下载工具 | Windows 11 任务栏小组件，显示蓝牙耳机的电量，并根据左右耳各自的实际耗电速度计算还能用多久。 | [详情](recommend/budsbar-20261230.md) |
+| 2026-12-30 | MijaScope 下载约 18 MB 的自托管 SQL 看板 | `潜力` · `项目活跃` | [XJOC/mijhar](https://github.com/XJOC/mijhar) | 数据可视化 | 基于 Rust 可执行文件的自托管 SQL 查询与看板工具，支持读取 MySQL、MariaDB、PostgreSQL、SQLite。 | [详情](recommend/mijascope-20261230.md) |
+| 2026-12-30 | PasteShield 代码发给 AI 前替换密钥再换回 | `潜力` · `项目活跃` | [963239327/pasteshield-secret-sanitizer](https://github.com/963239327/pasteshield-secret-sanitizer) | 隐私与数据安全 | VS Code 扩展和命令行工具，在本机把代码、日志和 .env 里的密钥换成占位符再发给 AI，拿到回复后一键换回真实值。 | [详情](recommend/PasteShield-20261230.md) |
+| 2026-12-30 | Reify 面向 AI 编程代理的 C++23 3D 游戏引擎 | `潜力` · `项目活跃` | [reify-engine/reify](https://github.com/reify-engine/reify) | 游戏引擎 | 面向 Claude Code、Codex、Cursor 等 AI 编程代理的纯 C++23 确定性 3D 游戏引擎，提供 CLI、MCP 工具与 Vulkan/Metal 诊断。 | [详情](recommend/reify-20261230.md) |
+| 2026-12-30 | RingTrace 从硅微环光谱拟合谐振谷与 Q 值 | `潜力` · `项目活跃` | [luyan3/ringtrace](https://github.com/luyan3/ringtrace) | 研究工具 | 用 Python 拟合硅微环透射光谱中的谐振谷，逐条给出中心波长、线宽、加载 Q 值和拟合残差。 | [详情](recommend/ringtrace-20261230.md) |
+| 2026-12-30 | True Memory Fragments 写入前提醒助手读过的代码已变 | `潜力` · `项目活跃` | [kyle641320/true-memory-fragments](https://github.com/kyle641320/true-memory-fragments) | AI Agent 插件 | 在接入 OpenClaw 的文件工具写入前，核对编程助手读过的依赖，发现变化时暂停写入，让助手重读后决定怎么改。 | [详情](recommend/true-memory-fragments-20261230.md) |
+| 2026-12-29 | Chartreuse 218 种会动会发声的图表库与 MCP | `潜力` · `项目活跃` | [n3n-labs/chartreuse](https://github.com/n3n-labs/chartreuse) | 数据可视化 | 218 种带动画和可选声音的开源 MIT 图表，AI 智能体可通过 MCP 直接选图并生成代码。 | [详情](recommend/chartreuse-20261229.md) |
+| 2026-12-29 | Lyrimuse Mac 桌面歌词支持 30 款播放器 | `人气` · `社区活跃` | [Yudaotor/lyrimuse](https://github.com/Yudaotor/lyrimuse) | macOS 音乐工具 | Mac 桌面歌词软件，支持 QQ 音乐、网易云音乐、Apple Music、Spotify 等 30 款播放器，GPL-3.0 开源免费。 | [详情](recommend/lyrimuse-20261230.md) |
+| 2026-12-29 | 轻框 QingKuang Windows 框选截图贴图与录屏 | `潜力` · `项目活跃` | [ScalarCore/QingKuang](https://github.com/ScalarCore/QingKuang) | 桌面下载工具 | Rust 写的 Windows x64 截图工具，选好一块屏幕就可以贴图、提取文字、滚动拼图，或者直接录成 MP4 和 GIF。 | [详情](recommend/QingKuang-20261230.md) |
+| 2026-12-27 | PaymentIntegrity 在有限工时内安排理赔复核 | `潜力` · `项目活跃` | [shengtenghou4-star/payment-integrity](https://github.com/shengtenghou4-star/payment-integrity) | 财务数据分析 | 用 ClaimForge 的评分和每笔理赔的预计工时，在浏览器里比较风险优先和预计净值优先的复核清单。 | [详情](recommend/payment-integrity-20261230.md) |
 | 2026-12-30 | AstraDesk 让 AI 在独立的 Windows 桌面操作应用 | `潜力` · `项目活跃` | [Moresyl/AstraDesk](https://github.com/Moresyl/AstraDesk) | 桌面自动化 | 给 Codex、Claude Code 等 MCP 客户端一个单独的 Windows 桌面，AI 操作里面的应用，主桌面照常打字。 | [详情](recommend/astradesk-20261229.md) |
 | 2026-12-30 | FreeSeek 导入旧对话续聊和角色配音的 AI 客户端 | `潜力` · `项目活跃` | [WikG1018/FreeSeekApp](https://github.com/WikG1018/FreeSeekApp) | AI Agent 移动工具 | 免费开源的 Android、Windows 和网页 AI 聊天客户端，导入旧对话用自己的 API Key 续聊，支持角色配音与手机 Agent。 | [详情](recommend/FreeSeek-20261229.md) |
 | 2026-12-30 | Mugsun UI 蒸汽模式五端 uni-app x 组件库 | `潜力` · `项目活跃` | [mugsun/mugsun-uniappx-ui](https://github.com/mugsun/mugsun-uniappx-ui) | 跨端 UI 组件库 | 面向 uni-app x 蒸汽模式和标准 TypeScript 的 MIT 开源 UI 组件库，151 个组件覆盖安卓、iOS、鸿蒙、小程序与 Web。 | [详情](recommend/mugsun-uniappx-ui-20261229.md) |

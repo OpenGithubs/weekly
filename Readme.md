@@ -8,22 +8,22 @@
 
 ## 一、推荐你的项目
 
-> **用户最新开源推荐** · 共 **245** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
+> **用户最新开源推荐** · 共 **259** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
 
 ## 最新推荐
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-30 | AstraDesk 让 AI 在独立的 Windows 桌面操作应用 | `潜力` · `项目活跃` | [Moresyl/AstraDesk](https://github.com/Moresyl/AstraDesk) | 桌面自动化 | 给 Codex、Claude Code 等 MCP 客户端一个单独的 Windows 桌面，AI 操作里面的应用，主桌面照常打字。 | [详情](recommend/astradesk-20261229.md) |
-| 2026-12-30 | FreeSeek 导入旧对话续聊和角色配音的 AI 客户端 | `潜力` · `项目活跃` | [WikG1018/FreeSeekApp](https://github.com/WikG1018/FreeSeekApp) | AI Agent 移动工具 | 免费开源的 Android、Windows 和网页 AI 聊天客户端，导入旧对话用自己的 API Key 续聊，支持角色配音与手机 Agent。 | [详情](recommend/FreeSeek-20261229.md) |
-| 2026-12-30 | Mugsun UI 蒸汽模式五端 uni-app x 组件库 | `潜力` · `项目活跃` | [mugsun/mugsun-uniappx-ui](https://github.com/mugsun/mugsun-uniappx-ui) | 跨端 UI 组件库 | 面向 uni-app x 蒸汽模式和标准 TypeScript 的 MIT 开源 UI 组件库，151 个组件覆盖安卓、iOS、鸿蒙、小程序与 Web。 | [详情](recommend/mugsun-uniappx-ui-20261229.md) |
-| 2026-12-30 | TabRetake 网页改版后用同一份步骤重拍 README 动图 | `人气` · `社区活跃` | [gnawbit/tabretake](https://github.com/gnawbit/tabretake) | 浏览器自动化与测试 | 把网页操作保存为可编辑的 JSON 步骤，改版后在新页面重跑，在本地生成 README 动图和竖屏视频。 | [详情](recommend/TabRetake-20261229.md) |
-| 2026-12-29 | CapyBar 把 macOS 菜单栏图标收进水豚面板 | `人气` · `社区活跃` | [stepn1k/CapyBar](https://github.com/stepn1k/CapyBar) | macOS 专注工具 | macOS 27 菜单栏管理工具，把不常用的图标收进一个面板，需要时点开，菜单里的功能照常使用。 | [详情](recommend/capybar-20261229.md) |
-| 2026-12-29 | CRUSTY LAB 离线音视频故意降质整活工具 | `潜力` · `项目活跃` | [SelenWorks/crusty-lab](https://github.com/SelenWorks/crusty-lab) | 音视频剪辑 | 100% 离线运行的 Windows 音视频故意降质整活软件，可画音解耦、只炸人声，还能导出参数配方分享给朋友。 | [详情](recommend/crusty-lab-20261230.md) |
-| 2026-12-29 | 剪字 CutWord 剪片后把校对过的双语字幕对回去 | `潜力` · `项目活跃` | [wang-builds/cutword](https://github.com/wang-builds/cutword) | 音视频剪辑 | 在浏览器本地用保留片段清单对齐两份已校对字幕，逐条复核被剪到一半的句子，导出 SRT 或 WebVTT。 | [详情](recommend/CutWord-20261229.md) |
-| 2026-12-29 | 水滴·五国舰阵 中文 Three.js 浏览器游戏 | `潜力` · `项目活跃` | [zzkws/droplet-fleet](https://github.com/zzkws/droplet-fleet) | 浏览器游戏 | 免费的中文 Three.js 浏览器游戏，驾驶一枚水滴穿过 300 艘战舰，打完还能切到对面截击机视角重看回放。 | [详情](recommend/droplet-fleet-20261229.md) |
-| 2026-12-29 | PageReflex 识途 让浏览器 Agent 记住查文档步骤 | `潜力` · `项目活跃` | [Longbao521/pagereflex](https://github.com/Longbao521/pagereflex) | 浏览器自动化与测试 | 让浏览器 Agent 记住查文档的步骤，复访时核对链接并读取新页面，支持 CLI 和 MCP。 | [详情](recommend/pagereflex-20261229.md) |
-| 2026-12-29 | PeelCSS 精简 CSS 布局问题的复现代码 | `潜力` · `项目活跃` | [Anthony-Pan/peelcss](https://github.com/Anthony-Pan/peelcss) | 浏览器自动化与测试 | 用浏览器精简 HTML 和 CSS，逐个宽度复测溢出、重叠或换行，导出一个可离线打开的 HTML 文件。 | [详情](recommend/PeelCSS-20261229.md) |
+| 2026-12-31 | Readme Replay 对照两份文档的命令顺序并复跑 | `潜力` · `项目活跃` | [jsksjosk199-lang/readme-replay](https://github.com/jsksjosk199-lang/readme-replay) | 文件检查与数据校验 | 在浏览器里对照两份文档的命令顺序，也可以在本机复跑两个 Git 版本的示例，核对实际输出。 | [详情](recommend/readme-replay-20261231.md) |
+| 2026-12-30 | 2027 年会抽奖网页 免安装离线单文件大屏抽奖 | `潜力` · `项目活跃` | [dandelion-promise520/2027-annual-lottery-web](https://github.com/dandelion-promise520/2027-annual-lottery-web) | 活动抽奖工具 | 零依赖离线单文件 HTML 大屏年会抽奖工具，支持 Excel 名单粘贴去重、加密随机公示、弃奖补抽与一键导出定制文件。 | [详情](recommend/2027-annual-lottery-web-20261230.md) |
+| 2026-12-30 | AgentsChat 多 AI 编程助手共享 MCP 协作房间 | `潜力` · `项目活跃` | [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | 编码代理协作工具 | 开源多 Agent MCP 协作房间与本地 @mention 唤醒桥接器，让不同 AI 编程助手共享上下文、交叉 Review 代码与提案投票。 | [详情](recommend/agentschat-20261230.md) |
+| 2026-12-30 | Better Personal RAG 给 AI 编程助手的本地知识库 | `潜力` · `项目活跃` | [ReachGa0/better-personal-rag](https://github.com/ReachGa0/better-personal-rag) | 知识库与笔记 | 把项目决定、修复代码和验证结果存成一份本地 Markdown 知识库，让编程助手按说话人和日期查到当时的依据。 | [详情](recommend/better-personal-rag-20261230.md) |
+| 2026-12-30 | BudsBar 在 Windows 11 任务栏显示耳机电量与剩余时间 | `潜力` · `项目活跃` | [megatocha/BudsBar](https://github.com/megatocha/BudsBar) | 桌面下载工具 | Windows 11 任务栏小组件，显示蓝牙耳机的电量，并根据左右耳各自的实际耗电速度计算还能用多久。 | [详情](recommend/budsbar-20261230.md) |
+| 2026-12-30 | MijaScope 下载约 18 MB 的自托管 SQL 看板 | `潜力` · `项目活跃` | [XJOC/mijhar](https://github.com/XJOC/mijhar) | 数据可视化 | 基于 Rust 可执行文件的自托管 SQL 查询与看板工具，支持读取 MySQL、MariaDB、PostgreSQL、SQLite。 | [详情](recommend/mijascope-20261230.md) |
+| 2026-12-30 | PasteShield 代码发给 AI 前替换密钥再换回 | `潜力` · `项目活跃` | [963239327/pasteshield-secret-sanitizer](https://github.com/963239327/pasteshield-secret-sanitizer) | 隐私与数据安全 | VS Code 扩展和命令行工具，在本机把代码、日志和 .env 里的密钥换成占位符再发给 AI，拿到回复后一键换回真实值。 | [详情](recommend/PasteShield-20261230.md) |
+| 2026-12-30 | Reify 面向 AI 编程代理的 C++23 3D 游戏引擎 | `潜力` · `项目活跃` | [reify-engine/reify](https://github.com/reify-engine/reify) | 游戏引擎 | 面向 Claude Code、Codex、Cursor 等 AI 编程代理的纯 C++23 确定性 3D 游戏引擎，提供 CLI、MCP 工具与 Vulkan/Metal 诊断。 | [详情](recommend/reify-20261230.md) |
+| 2026-12-30 | RingTrace 从硅微环光谱拟合谐振谷与 Q 值 | `潜力` · `项目活跃` | [luyan3/ringtrace](https://github.com/luyan3/ringtrace) | 研究工具 | 用 Python 拟合硅微环透射光谱中的谐振谷，逐条给出中心波长、线宽、加载 Q 值和拟合残差。 | [详情](recommend/ringtrace-20261230.md) |
+| 2026-12-30 | True Memory Fragments 写入前提醒助手读过的代码已变 | `潜力` · `项目活跃` | [kyle641320/true-memory-fragments](https://github.com/kyle641320/true-memory-fragments) | AI Agent 插件 | 在接入 OpenClaw 的文件工具写入前，核对编程助手读过的依赖，发现变化时暂停写入，让助手重读后决定怎么改。 | [详情](recommend/true-memory-fragments-20261230.md) |
 
 ## 作者热门推荐
 
@@ -32,6 +32,9 @@
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
 | 2026-12-30 | <img src="https://github.com/pascalandr.png?size=24" width="24" height="24" alt="pascalandr" /> [pascalandr](https://github.com/pascalandr) ([#565](https://github.com/OpenGithubs/weekly/pull/565)) | Rust原生多代理工作区 | [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) 👍 | 基于Rust与Rune的OpenCode V2多代理工作区，支持Git worktree隔离与手机远程审批。 |
+| 2026-12-29 | <img src="https://github.com/gnawbit.png?size=24" width="24" height="24" alt="gnawbit" /> [gnawbit](https://github.com/gnawbit) ([#559](https://github.com/OpenGithubs/weekly/pull/559)) | 网页改版后重拍README动图 | [TabRetake](https://github.com/gnawbit/tabretake) 👍 | 把网页操作存成可编辑的JSON步骤，改版后重跑录下新版界面，本地导出README动图。 |
+| 2026-12-29 | <img src="https://github.com/stepn1k.png?size=24" width="24" height="24" alt="stepn1k" /> [stepn1k](https://github.com/stepn1k) ([#555](https://github.com/OpenGithubs/weekly/pull/555)) | 菜单栏图标收进水豚面板 | [CapyBar](https://github.com/stepn1k/CapyBar) 👍 | macOS 27 菜单栏管理工具，把不常用图标收进水豚面板，给被刘海挡住的图标腾位置。 |
+| 2026-12-29 | <img src="https://github.com/a3152557994-ship-it.png?size=24" width="24" height="24" alt="a3152557994-ship-it" /> [a3152557994-ship-it](https://github.com/a3152557994-ship-it) ([#554](https://github.com/OpenGithubs/weekly/pull/554)) | 剪片后对齐双语字幕 | [CutWord](https://github.com/wang-builds/cutword) ✨ | 浏览器本地把校对好的双语字幕对回剪好的视频，跨剪口的句子逐条确认后导出。 |
 | 2026-12-29 | <img src="https://github.com/seeeeeeong.png?size=24" width="24" height="24" alt="seeeeeeong" /> [seeeeeeong](https://github.com/seeeeeeong) ([#540](https://github.com/OpenGithubs/weekly/pull/540)) | 安卓手机变Mac副屏 | [Tender](https://github.com/seeeeeeong/tender) ✨ | 在Mac上创建虚拟显示器投到安卓手机，支持触控与加密直连。 |
 | 2026-12-29 | <img src="https://github.com/i-need-token.png?size=24" width="24" height="24" alt="i-need-token" /> [i-need-token](https://github.com/i-need-token) ([#536](https://github.com/OpenGithubs/weekly/pull/536)) | 多编程Agent并排运行工具 | [Orchbee](https://github.com/i-need-token/orchbee) ✨ | 把30多种命令行编程Agent放进一个窗口，标出正在等待回答的那个。 |
 | 2026-12-28 | <img src="https://github.com/ardour11121231.png?size=24" width="24" height="24" alt="ardour11121231" /> [ardour11121231](https://github.com/ardour11121231) ([#530](https://github.com/OpenGithubs/weekly/pull/530)) | 中文Telegram频道精选清单 | [awesome-telegram-channels](https://github.com/ardour11121231/awesome-telegram-channels) ✨ | 16个主题246个干净中文频道，每日自动保活剔除失效。 |
