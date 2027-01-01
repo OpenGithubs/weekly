@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (270个)
+## 二、用户推荐项目列表 (277个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,13 @@
 
 | #PR | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [#602](https://github.com/OpenGithubs/weekly/pull/602) | 2027-01-01 | CI Replay 把 Windows 测试挪到夜里看哪个 PR 会漏报 | `潜力` · `项目活跃` | [cubxxw/ci-replay](https://github.com/cubxxw/ci-replay) | 测试数据与质量校验 | 在本地回放 GitHub Actions 历史，模拟少跑一项检查，找出哪些失败会被漏掉，可独立运行也可作为编程助手 Skill 使用。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/ci-replay-20270101.md) |
+| [#598](https://github.com/OpenGithubs/weekly/pull/598) | 2027-01-01 | 按键时代 在浏览器里玩老功能机 Java 游戏 | `潜力` · `项目活跃` | [xianliflc/java_port_games](https://github.com/xianliflc/java_port_games) | 浏览器游戏 | 老 Java（J2ME）手机游戏的非官方高清重制移植版，打开浏览器就能玩，支持触屏按键、键盘和手柄。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/java_port_games-20261231.md) |
+| [#601](https://github.com/OpenGithubs/weekly/pull/601) | 2026-12-31 | Candela 让 Mac 帮你保护 OLED 显示器 | `潜力` · `项目活跃` | [Rydersel/Candela](https://github.com/Rydersel/Candela) | 桌面下载工具 | 免费开源的 macOS 显示器管理工具，能根据屏幕内容动态调暗高亮静止区域，降低 OLED 烧屏风险。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/Candela-20270101.md) |
+| [#599](https://github.com/OpenGithubs/weekly/pull/599) | 2026-12-31 | FeedLatch 按仓库找出被总数抵消的盘点差异 | `潜力` · `项目活跃` | [kinglongxxx/feedlatch](https://github.com/kinglongxxx/feedlatch) | 文件检查与数据校验 | 用本地 CSV 核对货号和仓库，找出盘亏、盘盈、漏扫和未填数量，支持在营业中按时间核对出入库。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/FeedLatch-20270101.md) |
+| [#596](https://github.com/OpenGithubs/weekly/pull/596) | 2026-12-31 | 物理工作台 全离线高考物理 Android 应用与双栏 A4 出卷器 | `潜力` · `项目活跃` | [luozong206-beep/gaokao-physics-workbench](https://github.com/luozong206-beep/gaokao-physics-workbench) | 教育与打印工具 | 零后端、零广告、全离线的高中物理原生 Android 复习工作台，附带免下载浏览器双栏 A4 出卷器。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/gaokao-physics-workbench-20270101.md) |
+| [#597](https://github.com/OpenGithubs/weekly/pull/597) | 2026-12-31 | TraceDiff 从耗时回退追到上游字段变化 | `潜力` · `项目活跃` | [windsup516/TraceDiff](https://github.com/windsup516/TraceDiff) | 开发工具与版本管理 | 本地对比两次程序运行，查看执行路径、字段级输入输出、分步耗时，以及哪些 Python 改动行没有命中。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/tracediff-20270101.md) |
+| [#604](https://github.com/OpenGithubs/weekly/pull/604) | 2026-12-26 | 千城路线实验室 猜猜回到起点的那条路还能短多少 | `潜力` · `项目活跃` | [shengtenghou4-star/tour-1000](https://github.com/shengtenghou4-star/tour-1000) | 数据可视化 | 在一张固定的千城地图上，亲手调整旅行商路线，逐步观察距离变化，也可以导入自己的路线复算。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/tour-1000-20270101.md) |
 | [#583](https://github.com/OpenGithubs/weekly/pull/583) | 2027-01-01 | Lair 一个对话里把活分给另一家的 AI | `潜力` · `项目活跃` | [elitekid/lair](https://github.com/elitekid/lair) | 编码代理协作工具 | 在一个窗口里使用本机装好的 Claude Code、Codex 等编程助手，对话之间可以分派任务，改动先放副本再决定是否合并。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/Lair-20261231.md) |
 | [#593](https://github.com/OpenGithubs/weekly/pull/593) | 2026-12-31 | AibotOps Community 自托管 Linux 运维面板 | `潜力` · `项目活跃` | [whatmryang/AibotOps-Community](https://github.com/whatmryang/AibotOps-Community) | SSH 与服务器运维 | 自托管 Linux 运维面板，集中查看最多 3 台主机的资源告警，按需请 AI 解读读数，再由管理员打开对应主机的 SSH 终端排查。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/aibotops-community-20261231.md) |
 | [#595](https://github.com/OpenGithubs/weekly/pull/595) | 2026-12-31 | Ember 哪个应用让电脑发烫就亮起它的窗口 | `潜力` · `项目活跃` | [Yvsleyen00941/Ember](https://github.com/Yvsleyen00941/Ember) | 桌面下载工具 | 哪个应用让电脑发烫或占满内存，就在它自己的窗口底部亮起一道短暂的光并说明是谁，Mac 和 Windows 双端原生、不联网。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/ember-20261231.md) |
