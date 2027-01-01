@@ -53,13 +53,14 @@ ls recommend/*-2026*.md 2>/dev/null            # 兜底：列出所有推荐文�
 
 | 表格列 | 来源 |
 | --- | --- |
+| #PR | 新增该推荐文件且已合并的 PR 号，写成 `[#NNN](https://github.com/OpenGithubs/weekly/pull/NNN)`；找不到对应 PR 写 `-` |
 | 推荐日期 | 项目默认分支最近一次 commit 的 UTC 日期（优先）；取不到时用文件名里的日期 |
 | 项目名 | 文件一级标题；去掉开头的 `# ` |
 | 推荐标签 | 按下方「标签生成规则」 |
 | 项目地址 | `- **项目地址**：` 后的 URL |
 | 分类 | 按下方「分类规则」 |
 | 项目介绍 | `- **项目简介**：` 内容，控制在 40 字左右 |
-| 详情页 | `recommend/<原文件名>` |
+| 详情页 | `[详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/<原文件名>)`（绝对路径） |
 
 项目地址和项目简介若缺失，从推荐理由首段补全。
 
@@ -94,12 +95,32 @@ ls recommend/*-2026*.md 2>/dev/null            # 兜底：列出所有推荐文�
 2. 把新项目按推荐日期倒序插入
 3. 如果总行数超过 10，**从底部**移出多余的（最旧的），保持正好 10 条
 4. 不动表头、分隔线、区块标题
+5. 首页表格保持 7 列（`推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页`），不加 `#PR` 列，详情页保持相对路径 `[详情](recommend/<原文件名>)`；8 列绝对路径格式只用于总列表
 
 ### 6. 写入 recommedlist-Readme.md（总列表）
 
+表格固定 **8 列**，表头与分隔线如下；新项目按推荐日期倒序插入（放在分隔线后、已有行之前）：
+
+```markdown
+| #PR | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+```
+
+单行示例（`#PR` 与 `详情页` 均为链接）：
+
+```markdown
+| [#583](https://github.com/OpenGithubs/weekly/pull/583) | 2027-01-01 | 项目名 | `潜力` · `项目活跃` | [owner/name](https://github.com/owner/name) | 分类 | 项目介绍 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/<原文件名>) |
+```
+
 1. 更新顶部计数：`## 二、用户推荐项目列表 (N个)` → N+新增数
-2. 新项目按推荐日期倒序插入顶部（紧挨表头下一行）
-3. 已存在的项目**不要改动**，除非用户明确要求
+2. 新项目按推荐日期倒序插入顶部（紧挨表头分隔线下一行）
+3. `#PR` 列取该推荐文件对应的 PR 编号，格式 `[#NNN](https://github.com/OpenGithubs/weekly/pull/NNN)`：
+   - 拉取 `https://api.github.com/repos/OpenGithubs/weekly/pulls?state=all&per_page=100` 全量 PR（分页取完）
+   - 逐个取 `/pulls/<n>/files`（分页），找到 `filename == recommend/<原文件名>` 且 `status == added`、PR 已合并（`merged_at` 非空）的那个 PR 号
+   - 同一个 PR 新增多个推荐文件时，这些行共用该 PR 号
+   - 找不到对应 PR（维护者直接提交添加）时，`#PR` 列写 `-`
+4. 详情页统一写**绝对路径**：`[详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/<原文件名>)`
+5. 已存在的项目**不要改动**，除非用户明确要求
 
 ### 6.5 同步首页计数（Readme.md）
 
@@ -149,7 +170,10 @@ Readme.md 首页行 11 有一个动态计数引用，格式为：
 cd /opt/projects/weekly
 # recommedlist-Readme.md 的计数文字 == 表格数据行数
 echo "总数文字: $(grep -oP '\d+(?=个)' recommedlist-Readme.md | head -1)"
-echo "表格行数: $(awk '/^\| 2026-/{c++} END{print c}' recommedlist-Readme.md)"
+echo "表格行数: $(grep -cE '^\| (\[#[0-9]+\]\(https://github\.com/OpenGithubs/weekly/pull/[0-9]+\)|-) \| 20' recommedlist-Readme.md)"
+# 每行应为 8 列（9 个 |），且不再残留相对详情链接
+grep -E '^\| (\[#[0-9]+\]|- )' recommedlist-Readme.md | awk -F'|' 'NF!=10{print "列数异常:", $0}' | head
+grep -n '\[详情\](recommend/' recommedlist-Readme.md | head
 
 # Readme.md 最新推荐只展示 10 条
 echo "首页条数: $(awk '/^## 最新推荐-展示近10条/{flag=1; next} /^## 作者热门推荐/{flag=0} flag && /^\| 2026-/{c++} END{print c}' Readme.md)"
