@@ -8,22 +8,22 @@
 
 ## 一、推荐你的项目
 
-> **用户最新开源推荐** · 共 **259** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
+> **用户最新开源推荐** · 共 **270** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
 
 ## 最新推荐
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2026-12-31 | Readme Replay 对照两份文档的命令顺序并复跑 | `潜力` · `项目活跃` | [jsksjosk199-lang/readme-replay](https://github.com/jsksjosk199-lang/readme-replay) | 文件检查与数据校验 | 在浏览器里对照两份文档的命令顺序，也可以在本机复跑两个 Git 版本的示例，核对实际输出。 | [详情](recommend/readme-replay-20261231.md) |
-| 2026-12-30 | 2027 年会抽奖网页 免安装离线单文件大屏抽奖 | `潜力` · `项目活跃` | [dandelion-promise520/2027-annual-lottery-web](https://github.com/dandelion-promise520/2027-annual-lottery-web) | 活动抽奖工具 | 零依赖离线单文件 HTML 大屏年会抽奖工具，支持 Excel 名单粘贴去重、加密随机公示、弃奖补抽与一键导出定制文件。 | [详情](recommend/2027-annual-lottery-web-20261230.md) |
-| 2026-12-30 | AgentsChat 多 AI 编程助手共享 MCP 协作房间 | `潜力` · `项目活跃` | [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | 编码代理协作工具 | 开源多 Agent MCP 协作房间与本地 @mention 唤醒桥接器，让不同 AI 编程助手共享上下文、交叉 Review 代码与提案投票。 | [详情](recommend/agentschat-20261230.md) |
-| 2026-12-30 | Better Personal RAG 给 AI 编程助手的本地知识库 | `潜力` · `项目活跃` | [ReachGa0/better-personal-rag](https://github.com/ReachGa0/better-personal-rag) | 知识库与笔记 | 把项目决定、修复代码和验证结果存成一份本地 Markdown 知识库，让编程助手按说话人和日期查到当时的依据。 | [详情](recommend/better-personal-rag-20261230.md) |
-| 2026-12-30 | BudsBar 在 Windows 11 任务栏显示耳机电量与剩余时间 | `潜力` · `项目活跃` | [megatocha/BudsBar](https://github.com/megatocha/BudsBar) | 桌面下载工具 | Windows 11 任务栏小组件，显示蓝牙耳机的电量，并根据左右耳各自的实际耗电速度计算还能用多久。 | [详情](recommend/budsbar-20261230.md) |
-| 2026-12-30 | MijaScope 下载约 18 MB 的自托管 SQL 看板 | `潜力` · `项目活跃` | [XJOC/mijhar](https://github.com/XJOC/mijhar) | 数据可视化 | 基于 Rust 可执行文件的自托管 SQL 查询与看板工具，支持读取 MySQL、MariaDB、PostgreSQL、SQLite。 | [详情](recommend/mijascope-20261230.md) |
-| 2026-12-30 | PasteShield 代码发给 AI 前替换密钥再换回 | `潜力` · `项目活跃` | [963239327/pasteshield-secret-sanitizer](https://github.com/963239327/pasteshield-secret-sanitizer) | 隐私与数据安全 | VS Code 扩展和命令行工具，在本机把代码、日志和 .env 里的密钥换成占位符再发给 AI，拿到回复后一键换回真实值。 | [详情](recommend/PasteShield-20261230.md) |
-| 2026-12-30 | Reify 面向 AI 编程代理的 C++23 3D 游戏引擎 | `潜力` · `项目活跃` | [reify-engine/reify](https://github.com/reify-engine/reify) | 游戏引擎 | 面向 Claude Code、Codex、Cursor 等 AI 编程代理的纯 C++23 确定性 3D 游戏引擎，提供 CLI、MCP 工具与 Vulkan/Metal 诊断。 | [详情](recommend/reify-20261230.md) |
-| 2026-12-30 | RingTrace 从硅微环光谱拟合谐振谷与 Q 值 | `潜力` · `项目活跃` | [luyan3/ringtrace](https://github.com/luyan3/ringtrace) | 研究工具 | 用 Python 拟合硅微环透射光谱中的谐振谷，逐条给出中心波长、线宽、加载 Q 值和拟合残差。 | [详情](recommend/ringtrace-20261230.md) |
-| 2026-12-30 | True Memory Fragments 写入前提醒助手读过的代码已变 | `潜力` · `项目活跃` | [kyle641320/true-memory-fragments](https://github.com/kyle641320/true-memory-fragments) | AI Agent 插件 | 在接入 OpenClaw 的文件工具写入前，核对编程助手读过的依赖，发现变化时暂停写入，让助手重读后决定怎么改。 | [详情](recommend/true-memory-fragments-20261230.md) |
+| 2027-01-01 | Lair 一个对话里把活分给另一家的 AI | `潜力` · `项目活跃` | [elitekid/lair](https://github.com/elitekid/lair) | 编码代理协作工具 | 在一个窗口里使用本机装好的 Claude Code、Codex 等编程助手，对话之间可以分派任务，改动先放副本再决定是否合并。 | [详情](recommend/Lair-20261231.md) |
+| 2026-12-31 | AibotOps Community 自托管 Linux 运维面板 | `潜力` · `项目活跃` | [whatmryang/AibotOps-Community](https://github.com/whatmryang/AibotOps-Community) | SSH 与服务器运维 | 自托管 Linux 运维面板，集中查看最多 3 台主机的资源告警，按需请 AI 解读读数，再由管理员打开对应主机的 SSH 终端排查。 | [详情](recommend/aibotops-community-20261231.md) |
+| 2026-12-31 | Ember 哪个应用让电脑发烫就亮起它的窗口 | `潜力` · `项目活跃` | [Yvsleyen00941/Ember](https://github.com/Yvsleyen00941/Ember) | 桌面下载工具 | 哪个应用让电脑发烫或占满内存，就在它自己的窗口底部亮起一道短暂的光并说明是谁，Mac 和 Windows 双端原生、不联网。 | [详情](recommend/ember-20261231.md) |
+| 2026-12-31 | EvalDesk 用同一套题检查 AI Skill 改动 | `潜力` · `项目活跃` | [yuruotong1/EvalDesk](https://github.com/yuruotong1/EvalDesk) | 测试数据与质量校验 | 在本地为 AI Skill 建题库、设定评分规则并保存版本，关键判据可设为必过项，自动评估针对 SKILL.md 文本而不执行附带脚本。 | [详情](recommend/evaldesk-20261231.md) |
+| 2026-12-31 | 免费额度雷达 聚合核验 40 项官方免费额度 | `潜力` · `项目活跃` | [Kaw4d/free-quota-radar](https://github.com/Kaw4d/free-quota-radar) | 免费额度聚合 | 聚合核验 40 项官方免费额度，标注核验日期、绑卡与商用限制要求，变动日志公开，AI 辅助整理。 | [详情](recommend/free-quota-radar-20261231.md) |
+| 2026-12-31 | mituan 投稿追踪 稿件状态有变化就提醒 | `潜力` · `项目活跃` | [mituan-ai/manuscript-tracker](https://github.com/mituan-ai/manuscript-tracker) | 浏览器扩展 | Edge / Chrome 插件，登录一次期刊投稿系统后定时查询稿件状态，有变化就提醒并记下每个阶段的日期，支持 40 多家出版社与 OpenReview。 | [详情](recommend/manuscript-tracker-20261231.md) |
+| 2026-12-31 | RouteGuard 在 Mac 菜单栏单独断开一组域名 | `潜力` · `项目活跃` | [Anthony-Pan/routeguard-macos](https://github.com/Anthony-Pan/routeguard-macos) | 网络代理客户端 | 让选定域名的 HTTPS 请求走自备的 WireGuard 隧道，可以在 Mac 菜单栏单独关掉一组代理连接，其他组继续使用同一条隧道。 | [详情](recommend/RouteGuard-20261231.md) |
+| 2026-12-30 | scraper-antibot-diagnose-mcp 离线排查 403/429 根因 | `潜力` · `项目活跃` | [open-data-benchmarks/scraper-antibot-diagnose-mcp](https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp) | 网页抓取 | 零依赖 MIT 开源排障 CLI 与 stdio MCP Server，识别 403/429 限流、反爬特征与 TLS 指纹拦截并给出结构化修复建议。 | [详情](recommend/scraper-antibot-diagnose-mcp-20261231.md) |
+| 2026-12-30 | via54Download 纯 Python 标准库多连接下载引擎 | `潜力` · `项目活跃` | [veawho/via54Download](https://github.com/veawho/via54Download) | 桌面下载工具 | 纯 Python 标准库实现的多连接下载引擎，提供桌面 GUI、CLI、HTTP REST 与 MCP 控制面，支持断点续传、多源镜像与 BT/磁力链。 | [详情](recommend/via54download-20261231.md) |
+| 2026-12-29 | Forecast Check 分清气温预报偏冷偏热 | `潜力` · `项目活跃` | [shengtenghou4-star/forecast-check](https://github.com/shengtenghou4-star/forecast-check) | 数据可视化 | 把气温预报和实测按城市、提前天数放在一起，分清预报通常偏冷还是偏热，以及一次通常会差几度。 | [详情](recommend/forecast-check-20261231.md) |
 
 ## 作者热门推荐
 
@@ -31,6 +31,8 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2026-12-30 | <img src="https://github.com/moonsunkim.png?size=24" width="24" height="24" alt="moonsunkim" /> [moonsunkim](https://github.com/moonsunkim) ([#573](https://github.com/OpenGithubs/weekly/pull/573)) | 面向AI编程代理的3D游戏引擎 | [Reify](https://github.com/reify-engine/reify) ✨ | 纯C++23确定性3D游戏引擎，提供CLI与MCP工具，专为AI编程代理打造。 |
+| 2026-12-30 | <img src="https://github.com/Yudaotor.png?size=24" width="24" height="24" alt="Yudaotor" /> [Yudaotor](https://github.com/Yudaotor) ([#568](https://github.com/OpenGithubs/weekly/pull/568)) | Mac桌面歌词支持30款播放器 | [Lyrimuse](https://github.com/Yudaotor/lyrimuse) 👍 | Mac桌面歌词软件，支持QQ音乐、网易云音乐、Spotify等30款播放器。 |
 | 2026-12-30 | <img src="https://github.com/pascalandr.png?size=24" width="24" height="24" alt="pascalandr" /> [pascalandr](https://github.com/pascalandr) ([#565](https://github.com/OpenGithubs/weekly/pull/565)) | Rust原生多代理工作区 | [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) 👍 | 基于Rust与Rune的OpenCode V2多代理工作区，支持Git worktree隔离与手机远程审批。 |
 | 2026-12-29 | <img src="https://github.com/gnawbit.png?size=24" width="24" height="24" alt="gnawbit" /> [gnawbit](https://github.com/gnawbit) ([#559](https://github.com/OpenGithubs/weekly/pull/559)) | 网页改版后重拍README动图 | [TabRetake](https://github.com/gnawbit/tabretake) 👍 | 把网页操作存成可编辑的JSON步骤，改版后重跑录下新版界面，本地导出README动图。 |
 | 2026-12-29 | <img src="https://github.com/stepn1k.png?size=24" width="24" height="24" alt="stepn1k" /> [stepn1k](https://github.com/stepn1k) ([#555](https://github.com/OpenGithubs/weekly/pull/555)) | 菜单栏图标收进水豚面板 | [CapyBar](https://github.com/stepn1k/CapyBar) 👍 | macOS 27 菜单栏管理工具，把不常用图标收进水豚面板，给被刘海挡住的图标腾位置。 |

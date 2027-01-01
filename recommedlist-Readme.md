@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (259个)
+## 二、用户推荐项目列表 (270个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,17 @@
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-01 | Lair 一个对话里把活分给另一家的 AI | `潜力` · `项目活跃` | [elitekid/lair](https://github.com/elitekid/lair) | 编码代理协作工具 | 在一个窗口里使用本机装好的 Claude Code、Codex 等编程助手，对话之间可以分派任务，改动先放副本再决定是否合并。 | [详情](recommend/Lair-20261231.md) |
+| 2026-12-31 | AibotOps Community 自托管 Linux 运维面板 | `潜力` · `项目活跃` | [whatmryang/AibotOps-Community](https://github.com/whatmryang/AibotOps-Community) | SSH 与服务器运维 | 自托管 Linux 运维面板，集中查看最多 3 台主机的资源告警，按需请 AI 解读读数，再由管理员打开对应主机的 SSH 终端排查。 | [详情](recommend/aibotops-community-20261231.md) |
+| 2026-12-31 | Ember 哪个应用让电脑发烫就亮起它的窗口 | `潜力` · `项目活跃` | [Yvsleyen00941/Ember](https://github.com/Yvsleyen00941/Ember) | 桌面下载工具 | 哪个应用让电脑发烫或占满内存，就在它自己的窗口底部亮起一道短暂的光并说明是谁，Mac 和 Windows 双端原生、不联网。 | [详情](recommend/ember-20261231.md) |
+| 2026-12-31 | EvalDesk 用同一套题检查 AI Skill 改动 | `潜力` · `项目活跃` | [yuruotong1/EvalDesk](https://github.com/yuruotong1/EvalDesk) | 测试数据与质量校验 | 在本地为 AI Skill 建题库、设定评分规则并保存版本，关键判据可设为必过项，自动评估针对 SKILL.md 文本而不执行附带脚本。 | [详情](recommend/evaldesk-20261231.md) |
+| 2026-12-31 | 免费额度雷达 聚合核验 40 项官方免费额度 | `潜力` · `项目活跃` | [Kaw4d/free-quota-radar](https://github.com/Kaw4d/free-quota-radar) | 免费额度聚合 | 聚合核验 40 项官方免费额度，标注核验日期、绑卡与商用限制要求，变动日志公开，AI 辅助整理。 | [详情](recommend/free-quota-radar-20261231.md) |
+| 2026-12-31 | mituan 投稿追踪 稿件状态有变化就提醒 | `潜力` · `项目活跃` | [mituan-ai/manuscript-tracker](https://github.com/mituan-ai/manuscript-tracker) | 浏览器扩展 | Edge / Chrome 插件，登录一次期刊投稿系统后定时查询稿件状态，有变化就提醒并记下每个阶段的日期，支持 40 多家出版社与 OpenReview。 | [详情](recommend/manuscript-tracker-20261231.md) |
+| 2026-12-31 | RouteGuard 在 Mac 菜单栏单独断开一组域名 | `潜力` · `项目活跃` | [Anthony-Pan/routeguard-macos](https://github.com/Anthony-Pan/routeguard-macos) | 网络代理客户端 | 让选定域名的 HTTPS 请求走自备的 WireGuard 隧道，可以在 Mac 菜单栏单独关掉一组代理连接，其他组继续使用同一条隧道。 | [详情](recommend/RouteGuard-20261231.md) |
+| 2026-12-30 | scraper-antibot-diagnose-mcp 离线排查 403/429 根因 | `潜力` · `项目活跃` | [open-data-benchmarks/scraper-antibot-diagnose-mcp](https://github.com/open-data-benchmarks/scraper-antibot-diagnose-mcp) | 网页抓取 | 零依赖 MIT 开源排障 CLI 与 stdio MCP Server，识别 403/429 限流、反爬特征与 TLS 指纹拦截并给出结构化修复建议。 | [详情](recommend/scraper-antibot-diagnose-mcp-20261231.md) |
+| 2026-12-30 | via54Download 纯 Python 标准库多连接下载引擎 | `潜力` · `项目活跃` | [veawho/via54Download](https://github.com/veawho/via54Download) | 桌面下载工具 | 纯 Python 标准库实现的多连接下载引擎，提供桌面 GUI、CLI、HTTP REST 与 MCP 控制面，支持断点续传、多源镜像与 BT/磁力链。 | [详情](recommend/via54download-20261231.md) |
+| 2026-12-29 | Forecast Check 分清气温预报偏冷偏热 | `潜力` · `项目活跃` | [shengtenghou4-star/forecast-check](https://github.com/shengtenghou4-star/forecast-check) | 数据可视化 | 把气温预报和实测按城市、提前天数放在一起，分清预报通常偏冷还是偏热，以及一次通常会差几度。 | [详情](recommend/forecast-check-20261231.md) |
+| 2026-12-27 | LEGO Style Video 一句剧情先排出一条积木定格小样 | `潜力` · `项目活跃` | [yuzhang-zhong/lego-style-video](https://github.com/yuzhang-zhong/lego-style-video) | AI 视频创作 | 给 Claude Code、Codex 用的 Skill，把一句剧情拆成四个镜头，在本地渲染竖屏积木定格预演，先固定人仔造型避免跑偏。 | [详情](recommend/lego-style-video-20261231.md) |
 | 2026-12-31 | Readme Replay 对照两份文档的命令顺序并复跑 | `潜力` · `项目活跃` | [jsksjosk199-lang/readme-replay](https://github.com/jsksjosk199-lang/readme-replay) | 文件检查与数据校验 | 在浏览器里对照两份文档的命令顺序，也可以在本机复跑两个 Git 版本的示例，核对实际输出。 | [详情](recommend/readme-replay-20261231.md) |
 | 2026-12-30 | 2027 年会抽奖网页 免安装离线单文件大屏抽奖 | `潜力` · `项目活跃` | [dandelion-promise520/2027-annual-lottery-web](https://github.com/dandelion-promise520/2027-annual-lottery-web) | 活动抽奖工具 | 零依赖离线单文件 HTML 大屏年会抽奖工具，支持 Excel 名单粘贴去重、加密随机公示、弃奖补抽与一键导出定制文件。 | [详情](recommend/2027-annual-lottery-web-20261230.md) |
 | 2026-12-30 | AgentsChat 多 AI 编程助手共享 MCP 协作房间 | `潜力` · `项目活跃` | [swswordholy-tech/AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | 编码代理协作工具 | 开源多 Agent MCP 协作房间与本地 @mention 唤醒桥接器，让不同 AI 编程助手共享上下文、交叉 Review 代码与提案投票。 | [详情](recommend/agentschat-20261230.md) |
