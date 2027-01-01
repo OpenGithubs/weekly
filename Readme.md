@@ -15,7 +15,7 @@
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2027-01-01 | CI Replay 把 Windows 测试挪到夜里看哪个 PR 会漏报 | `潜力` · `项目活跃` | [cubxxw/ci-replay](https://github.com/cubxxw/ci-replay) | 测试数据与质量校验 | 在本地回放 GitHub Actions 历史，模拟少跑一项检查，找出哪些失败会被漏掉，可独立运行也可作为编程助手 Skill 使用。 | [详情](recommend/ci-replay-20270101.md) |
-| 2027-01-01 | 按键时代 在浏览器里玩老功能机 Java 游戏 | `潜力` · `项目活跃` | [xianliflc/java_port_games](https://github.com/xianliflc/java_port_games) | 浏览器游戏 | 老 Java（J2ME）手机游戏的非官方高清重制移植版，打开浏览器就能玩，支持触屏按键、键盘和手柄。 | [详情](recommend/java_port_games-20261231.md) |
+| 2027-01-01 | 按键时代 老功能机 Java 游戏多平台移植 | `潜力` · `项目活跃` | [xianliflc/java_port_games](https://github.com/xianliflc/java_port_games) | 多平台游戏移植 | 老 Java（J2ME）手机游戏的非官方高清重制移植版，支持 Windows、macOS、Linux、Android 和网页，可下载也可在线玩。 | [详情](recommend/java_port_games-20261231.md) |
 | 2027-01-01 | Lair 一个对话里把活分给另一家的 AI | `潜力` · `项目活跃` | [elitekid/lair](https://github.com/elitekid/lair) | 编码代理协作工具 | 在一个窗口里使用本机装好的 Claude Code、Codex 等编程助手，对话之间可以分派任务，改动先放副本再决定是否合并。 | [详情](recommend/Lair-20261231.md) |
 | 2026-12-31 | Candela 让 Mac 帮你保护 OLED 显示器 | `潜力` · `项目活跃` | [Rydersel/Candela](https://github.com/Rydersel/Candela) | 桌面下载工具 | 免费开源的 macOS 显示器管理工具，能根据屏幕内容动态调暗高亮静止区域，降低 OLED 烧屏风险。 | [详情](recommend/Candela-20270101.md) |
 | 2026-12-31 | FeedLatch 按仓库找出被总数抵消的盘点差异 | `潜力` · `项目活跃` | [kinglongxxx/feedlatch](https://github.com/kinglongxxx/feedlatch) | 文件检查与数据校验 | 用本地 CSV 核对货号和仓库，找出盘亏、盘盈、漏扫和未填数量，支持在营业中按时间核对出入库。 | [详情](recommend/FeedLatch-20270101.md) |
