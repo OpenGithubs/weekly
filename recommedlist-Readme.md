@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (283个)
+## 二、用户推荐项目列表 (291个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,14 @@
 
 | #PR | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [#621](https://github.com/OpenGithubs/weekly/pull/621) | 2027-01-02 | Manifest 可自部署的开源大模型网关 | `人气` · `项目活跃` | [mnfst/manifest](https://github.com/mnfst/manifest) | 大模型推理 | 可以自己部署的开源大模型网关，把 API 密钥、订阅和本地模型统一成一个兼容 OpenAI 的接口，并记录每次请求的内容和费用。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/manifest-20270102.md) |
+| [#619](https://github.com/OpenGithubs/weekly/pull/619) | 2027-01-02 | TappyTV 安卓电视与电视盒子的 IPTV 播放器 | `潜力` · `项目活跃` | [tylerdurden4285/TappyTV](https://github.com/tylerdurden4285/TappyTV) | 影音播放工具 | 为安卓电视和电视盒子设计的免费 IPTV 播放器，播放用户自己添加的 M3U 列表，遥控器操作、支持收藏搜索与最长 30 秒缓冲。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/tappytv-20270102.md) |
+| [#618](https://github.com/OpenGithubs/weekly/pull/618) | 2027-01-01 | HowToLiveBetter 漫画发布与用户兴趣分析 | `潜力` · `项目活跃` | [ZhishaBai-web/HowToLiveBetter-Comic-Redbook](https://github.com/ZhishaBai-web/HowToLiveBetter-Comic-Redbook) | AI 数据与趋势 | 将《高性价比人生指南》改编为漫画，在小红书发布后用创作者后台数据复盘不同选题的传播表现与受众兴趣。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/HowToLiveBetter-Comic-Redbook-20270102.md) |
+| [#617](https://github.com/OpenGithubs/weekly/pull/617) | 2026-12-31 | Astron RPA 机器人代做重复网页与桌面操作 | `人气` · `项目活跃` | [iflytek/astron-rpa](https://github.com/iflytek/astron-rpa) | 桌面自动化 | 把网页取数、桌面录入和表格处理等重复操作编成流程，提供 300 多项预置能力，支持定时执行、API 和 MCP 调用。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/astron-rpa-20270102.md) |
+| [#614](https://github.com/OpenGithubs/weekly/pull/614) | 2026-12-31 | SkillHub 给团队搭一个私有的 Agent 技能库 | `人气` · `项目活跃` | [iflytek/skillhub](https://github.com/iflytek/skillhub) | AI Agent 工具 | 自托管的 Agent 技能仓库，支持发布、审核、搜索、安装和版本管理。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/skillhub-20270102.md) |
+| [#613](https://github.com/OpenGithubs/weekly/pull/613) | 2026-12-31 | SparkACEHarness 让小模型离线做表格和写报告 | `潜力` · `项目活跃` | [XHToken/spark-ace-harness](https://github.com/XHToken/spark-ace-harness) | AI Agent 工具 | 适用于 macOS 和 Windows 的本地 Agent 框架，让小模型调用工具、执行预设脚本，并在交付前检查磁盘上的文件。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/spark-ace-harness-20270102.md) |
+| [#616](https://github.com/OpenGithubs/weekly/pull/616) | 2026-12-30 | Astron Agent 把 AI 工作流接进现有应用 | `人气` · `项目活跃` | [iflytek/astron-agent](https://github.com/iflytek/astron-agent) | 工作流引擎 | 在可视化画布上编排模型、知识库和工具，把工作流发布为服务，已有应用可通过 HTTP 调用并用 SSE 接收流式结果。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/astron-agent-20270102.md) |
+| [#615](https://github.com/OpenGithubs/weekly/pull/615) | 2026-12-02 | Spark-X2.6 端侧小模型可切换思考深度 | `潜力` · `项目活跃` | [XHToken/Spark-X2.6](https://github.com/XHToken/Spark-X2.6) | 大模型推理 | 面向端侧部署的 1.7B 和 4B 开源语言模型，支持工具调用和多步任务，4B 版可关闭思考或选择低、高两档推理强度。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/spark-x2.6-20270102.md) |
 | [#612](https://github.com/OpenGithubs/weekly/pull/612) | 2027-01-02 | Rowfox 核对 AI 生成表格与源数据 | `潜力` · `项目活跃` | [danielfullsite/rowfox](https://github.com/danielfullsite/rowfox) | 文件检查与数据校验 | 本地对照源数据，发现 AI 生成表格中遗漏或被修改的行，另提供可选 MCP 服务接入 AI 工作流。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/rowfox-20270101.md) |
 | [#609](https://github.com/OpenGithubs/weekly/pull/609) | 2027-01-01 | EditAnyText 直接改照片和 PDF 里的文字 | `潜力` · `项目活跃` | [vo1dfull/editanytext](https://github.com/vo1dfull/editanytext) | AI 图像工作流 | 选中照片或 PDF 里的一个词，输入新的内容，字体、颜色和背景会自动对上。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/editanytext-20270101.md) |
 | [#610](https://github.com/OpenGithubs/weekly/pull/610) | 2027-01-01 | NuboTrip 离线出境通关与漫游避坑 MCP 工具箱 | `潜力` · `项目活跃` | [YANW-RGB/nubotrip-global-visa-arrival-mcp](https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp) | AI MCP | 面向旅客与 AI Agent 的免费离线出境工具箱与开源数据集，覆盖签证与入境卡、eSIM 测算和 EU261 延误赔付规则。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/nubotrip-20270101.md) |
