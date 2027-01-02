@@ -8,22 +8,22 @@
 
 ## 一、推荐你的项目
 
-> **用户最新开源推荐** · 共 **277** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
+> **用户最新开源推荐** · 共 **283** 个项目 [查看全部用户推荐 →](https://github.com/OpenGithubs/weekly/blob/main/recommedlist-Readme.md)
 
 ## 最新推荐
 
 | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-02 | Rowfox 核对 AI 生成表格与源数据 | `潜力` · `项目活跃` | [danielfullsite/rowfox](https://github.com/danielfullsite/rowfox) | 文件检查与数据校验 | 本地对照源数据，发现 AI 生成表格中遗漏或被修改的行，另提供可选 MCP 服务接入 AI 工作流。 | [详情](recommend/rowfox-20270101.md) |
+| 2027-01-01 | EditAnyText 直接改照片和 PDF 里的文字 | `潜力` · `项目活跃` | [vo1dfull/editanytext](https://github.com/vo1dfull/editanytext) | AI 图像工作流 | 选中照片或 PDF 里的一个词，输入新的内容，字体、颜色和背景会自动对上。 | [详情](recommend/editanytext-20270101.md) |
+| 2027-01-01 | NuboTrip 离线出境通关与漫游避坑 MCP 工具箱 | `潜力` · `项目活跃` | [YANW-RGB/nubotrip-global-visa-arrival-mcp](https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp) | AI MCP | 面向旅客与 AI Agent 的免费离线出境工具箱与开源数据集，覆盖签证与入境卡、eSIM 测算和 EU261 延误赔付规则。 | [详情](recommend/nubotrip-20270101.md) |
+| 2027-01-01 | Rustype 候选窗看声调与英文释义的离线拼音输入法 | `潜力` · `项目活跃` | [poopsterbate/Rustype](https://github.com/poopsterbate/Rustype) | 输入法 | 开源离线拼音输入法，在候选窗里显示声调和英文释义，支持 Windows、macOS 和 Linux。 | [详情](recommend/Rustype-20270101.md) |
+| 2027-01-01 | vvapi-cost-check 本地核对模型缓存读写费用 | `潜力` · `项目活跃` | [vvapi-labs/vvapi-cost-check](https://github.com/vvapi-labs/vvapi-cost-check) | 财务数据分析 | 用 Node.js 在本地读取 JSON 报价，分别计算普通输入、输出、缓存读取和写入的人民币成本。 | [详情](recommend/vvapi-cost-check-20270101.md) |
+| 2026-12-29 | 轻画 AI 图标实测 9 个几乎透明的像素让提灯缩小一半 | `潜力` · `项目活跃` | [wanggeorge978-web/lightcanvas-image-api](https://github.com/wanggeorge978-web/lightcanvas-image-api) | AI 图像工作流 | 轻画 AI 团队维护的 Python 示例，含批量生图与离线 PNG 检查脚本，配套网页可免费 AI 生图，免注册无水印。 | [详情](recommend/lightcanvas-image-api-20270101.md) |
 | 2027-01-01 | CI Replay 把 Windows 测试挪到夜里看哪个 PR 会漏报 | `潜力` · `项目活跃` | [cubxxw/ci-replay](https://github.com/cubxxw/ci-replay) | 测试数据与质量校验 | 在本地回放 GitHub Actions 历史，模拟少跑一项检查，找出哪些失败会被漏掉，可独立运行也可作为编程助手 Skill 使用。 | [详情](recommend/ci-replay-20270101.md) |
 | 2027-01-01 | 按键时代 老功能机 Java 游戏多平台移植 | `潜力` · `项目活跃` | [xianliflc/java_port_games](https://github.com/xianliflc/java_port_games) | 多平台游戏移植 | 老 Java（J2ME）手机游戏的非官方高清重制移植版，支持 Windows、macOS、Linux、Android 和网页，可下载也可在线玩。 | [详情](recommend/java_port_games-20261231.md) |
 | 2027-01-01 | Lair 一个对话里把活分给另一家的 AI | `潜力` · `项目活跃` | [elitekid/lair](https://github.com/elitekid/lair) | 编码代理协作工具 | 在一个窗口里使用本机装好的 Claude Code、Codex 等编程助手，对话之间可以分派任务，改动先放副本再决定是否合并。 | [详情](recommend/Lair-20261231.md) |
 | 2026-12-31 | Candela 让 Mac 帮你保护 OLED 显示器 | `潜力` · `项目活跃` | [Rydersel/Candela](https://github.com/Rydersel/Candela) | 桌面下载工具 | 免费开源的 macOS 显示器管理工具，能根据屏幕内容动态调暗高亮静止区域，降低 OLED 烧屏风险。 | [详情](recommend/Candela-20270101.md) |
-| 2026-12-31 | FeedLatch 按仓库找出被总数抵消的盘点差异 | `潜力` · `项目活跃` | [kinglongxxx/feedlatch](https://github.com/kinglongxxx/feedlatch) | 文件检查与数据校验 | 用本地 CSV 核对货号和仓库，找出盘亏、盘盈、漏扫和未填数量，支持在营业中按时间核对出入库。 | [详情](recommend/FeedLatch-20270101.md) |
-| 2026-12-31 | 物理工作台 全离线高考物理 Android 应用与双栏 A4 出卷器 | `潜力` · `项目活跃` | [luozong206-beep/gaokao-physics-workbench](https://github.com/luozong206-beep/gaokao-physics-workbench) | 教育与打印工具 | 零后端、零广告、全离线的高中物理原生 Android 复习工作台，附带免下载浏览器双栏 A4 出卷器。 | [详情](recommend/gaokao-physics-workbench-20270101.md) |
-| 2026-12-31 | TraceDiff 从耗时回退追到上游字段变化 | `潜力` · `项目活跃` | [windsup516/TraceDiff](https://github.com/windsup516/TraceDiff) | 开发工具与版本管理 | 本地对比两次程序运行，查看执行路径、字段级输入输出、分步耗时，以及哪些 Python 改动行没有命中。 | [详情](recommend/tracediff-20270101.md) |
-| 2026-12-31 | AibotOps Community 自托管 Linux 运维面板 | `潜力` · `项目活跃` | [whatmryang/AibotOps-Community](https://github.com/whatmryang/AibotOps-Community) | SSH 与服务器运维 | 自托管 Linux 运维面板，集中查看最多 3 台主机的资源告警，按需请 AI 解读读数，再由管理员打开对应主机的 SSH 终端排查。 | [详情](recommend/aibotops-community-20261231.md) |
-| 2026-12-31 | Ember 哪个应用让电脑发烫就亮起它的窗口 | `潜力` · `项目活跃` | [Yvsleyen00941/Ember](https://github.com/Yvsleyen00941/Ember) | 桌面下载工具 | 哪个应用让电脑发烫或占满内存，就在它自己的窗口底部亮起一道短暂的光并说明是谁，Mac 和 Windows 双端原生、不联网。 | [详情](recommend/ember-20261231.md) |
-| 2026-12-31 | EvalDesk 用同一套题检查 AI Skill 改动 | `潜力` · `项目活跃` | [yuruotong1/EvalDesk](https://github.com/yuruotong1/EvalDesk) | 测试数据与质量校验 | 在本地为 AI Skill 建题库、设定评分规则并保存版本，关键判据可设为必过项，自动评估针对 SKILL.md 文本而不执行附带脚本。 | [详情](recommend/evaldesk-20261231.md) |
 
 ## 作者热门推荐
 
@@ -31,6 +31,8 @@
 
 | 推荐时间 | 作者名(PR) | 项目名 | 项目地址 | 简介 |
 |---|---|---|---|---|
+| 2027-01-01 | <img src="https://github.com/Rydersel.png?size=24" width="24" height="24" alt="Rydersel" /> [Rydersel](https://github.com/Rydersel) ([#601](https://github.com/OpenGithubs/weekly/pull/601)) | 动态调暗高亮静止区域防烧屏 | [Candela](https://github.com/Rydersel/Candela) ✨ | 免费开源的macOS显示器管理工具，把屏幕分成240区动态调暗高亮静止区域，降低OLED烧屏风险。 |
+| 2027-01-01 | <img src="https://github.com/luozong206-beep.png?size=24" width="24" height="24" alt="luozong206-beep" /> [luozong206-beep](https://github.com/luozong206-beep) ([#596](https://github.com/OpenGithubs/weekly/pull/596)) | 全离线高考物理复习与A4出卷 | [物理工作台](https://github.com/luozong206-beep/gaokao-physics-workbench) ✨ | 零后端、零广告、全离线的高中物理原生Android复习工作台，附带免下载浏览器双栏A4出卷器。 |
 | 2026-12-31 | <img src="https://github.com/Yvsleyen00941.png?size=24" width="24" height="24" alt="Yvsleyen00941" /> [Yvsleyen00941](https://github.com/Yvsleyen00941) ([#595](https://github.com/OpenGithubs/weekly/pull/595)) | 发烫应用窗口亮起提醒光 | [Ember](https://github.com/Yvsleyen00941/Ember) ✨ | 哪个应用让电脑发烫或占满内存，就在其窗口底部亮起一道短暂的光并说明是谁，Mac与Windows双端原生、不联网。 |
 | 2026-12-30 | <img src="https://github.com/moonsunkim.png?size=24" width="24" height="24" alt="moonsunkim" /> [moonsunkim](https://github.com/moonsunkim) ([#573](https://github.com/OpenGithubs/weekly/pull/573)) | 面向AI编程代理的3D游戏引擎 | [Reify](https://github.com/reify-engine/reify) ✨ | 纯C++23确定性3D游戏引擎，提供CLI与MCP工具，专为AI编程代理打造。 |
 | 2026-12-30 | <img src="https://github.com/Yudaotor.png?size=24" width="24" height="24" alt="Yudaotor" /> [Yudaotor](https://github.com/Yudaotor) ([#568](https://github.com/OpenGithubs/weekly/pull/568)) | Mac桌面歌词支持30款播放器 | [Lyrimuse](https://github.com/Yudaotor/lyrimuse) 👍 | Mac桌面歌词软件，支持QQ音乐、网易云音乐、Spotify等30款播放器。 |

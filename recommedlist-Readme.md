@@ -14,7 +14,7 @@
 
 [发布到DiscoverHub社区 →](https://discoverhub.cn)
 
-## 二、用户推荐项目列表 (277个)
+## 二、用户推荐项目列表 (283个)
 
 推荐标签依据整理时 GitHub 可见的 Stars、Forks 和最近代码更新时间标注。热度标签按「潜力 → 人气 → 热门 → 高热 → 爆款」递进；「社区活跃」和「项目活跃」分别表示社区关注度和项目维护状态。
 
@@ -28,6 +28,12 @@
 
 | #PR | 推荐日期 | 项目名 | 推荐标签 | 项目地址 | 分类 | 项目介绍 | 详情页 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [#612](https://github.com/OpenGithubs/weekly/pull/612) | 2027-01-02 | Rowfox 核对 AI 生成表格与源数据 | `潜力` · `项目活跃` | [danielfullsite/rowfox](https://github.com/danielfullsite/rowfox) | 文件检查与数据校验 | 本地对照源数据，发现 AI 生成表格中遗漏或被修改的行，另提供可选 MCP 服务接入 AI 工作流。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/rowfox-20270101.md) |
+| [#609](https://github.com/OpenGithubs/weekly/pull/609) | 2027-01-01 | EditAnyText 直接改照片和 PDF 里的文字 | `潜力` · `项目活跃` | [vo1dfull/editanytext](https://github.com/vo1dfull/editanytext) | AI 图像工作流 | 选中照片或 PDF 里的一个词，输入新的内容，字体、颜色和背景会自动对上。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/editanytext-20270101.md) |
+| [#610](https://github.com/OpenGithubs/weekly/pull/610) | 2027-01-01 | NuboTrip 离线出境通关与漫游避坑 MCP 工具箱 | `潜力` · `项目活跃` | [YANW-RGB/nubotrip-global-visa-arrival-mcp](https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp) | AI MCP | 面向旅客与 AI Agent 的免费离线出境工具箱与开源数据集，覆盖签证与入境卡、eSIM 测算和 EU261 延误赔付规则。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/nubotrip-20270101.md) |
+| [#607](https://github.com/OpenGithubs/weekly/pull/607) | 2027-01-01 | Rustype 候选窗看声调与英文释义的离线拼音输入法 | `潜力` · `项目活跃` | [poopsterbate/Rustype](https://github.com/poopsterbate/Rustype) | 输入法 | 开源离线拼音输入法，在候选窗里显示声调和英文释义，支持 Windows、macOS 和 Linux。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/Rustype-20270101.md) |
+| [#606](https://github.com/OpenGithubs/weekly/pull/606) | 2027-01-01 | vvapi-cost-check 本地核对模型缓存读写费用 | `潜力` · `项目活跃` | [vvapi-labs/vvapi-cost-check](https://github.com/vvapi-labs/vvapi-cost-check) | 财务数据分析 | 用 Node.js 在本地读取 JSON 报价，分别计算普通输入、输出、缓存读取和写入的人民币成本。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/vvapi-cost-check-20270101.md) |
+| [#608](https://github.com/OpenGithubs/weekly/pull/608) | 2026-12-29 | 轻画 AI 图标实测 9 个几乎透明的像素让提灯缩小一半 | `潜力` · `项目活跃` | [wanggeorge978-web/lightcanvas-image-api](https://github.com/wanggeorge978-web/lightcanvas-image-api) | AI 图像工作流 | 轻画 AI 团队维护的 Python 示例，含批量生图与离线 PNG 检查脚本，配套网页可免费 AI 生图，免注册无水印。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/lightcanvas-image-api-20270101.md) |
 | [#602](https://github.com/OpenGithubs/weekly/pull/602) | 2027-01-01 | CI Replay 把 Windows 测试挪到夜里看哪个 PR 会漏报 | `潜力` · `项目活跃` | [cubxxw/ci-replay](https://github.com/cubxxw/ci-replay) | 测试数据与质量校验 | 在本地回放 GitHub Actions 历史，模拟少跑一项检查，找出哪些失败会被漏掉，可独立运行也可作为编程助手 Skill 使用。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/ci-replay-20270101.md) |
 | [#598](https://github.com/OpenGithubs/weekly/pull/598) | 2027-01-01 | 按键时代 老功能机 Java 游戏多平台移植 | `潜力` · `项目活跃` | [xianliflc/java_port_games](https://github.com/xianliflc/java_port_games) | 多平台游戏移植 | 老 Java（J2ME）手机游戏的非官方高清重制移植版，支持 Windows、macOS、Linux、Android 和网页，可下载也可在线玩。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/java_port_games-20261231.md) |
 | [#601](https://github.com/OpenGithubs/weekly/pull/601) | 2026-12-31 | Candela 让 Mac 帮你保护 OLED 显示器 | `潜力` · `项目活跃` | [Rydersel/Candela](https://github.com/Rydersel/Candela) | 桌面下载工具 | 免费开源的 macOS 显示器管理工具，能根据屏幕内容动态调暗高亮静止区域，降低 OLED 烧屏风险。 | [详情](https://github.com/OpenGithubs/weekly/blob/main/recommend/Candela-20270101.md) |
