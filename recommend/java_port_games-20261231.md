@@ -1,15 +1,15 @@
-# 项目短标题: 按键时代，在浏览器里玩老功能机 Java 游戏
+# 项目短标题: 按键时代，老功能机 Java 游戏多平台移植
 
 ## 📌 项目信息
 
 - **项目名称**：java_port_games
 - **项目地址**：https://github.com/xianliflc/java_port_games
-- **项目简介**：老 Java（J2ME）手机游戏的非官方高清重制移植版，打开浏览器就能玩。
+- **项目简介**：老 Java（J2ME）手机游戏的非官方高清重制移植版，支持 Windows、macOS、Linux、Android 和网页，可下载也可在线玩。
 - **项目图片**：https://raw.githubusercontent.com/xianliflc/java_port_games/master/site/templates/social-preview.png
 
 ## ✍️ 推荐理由
 
-按键手机时代的 Java 游戏，现在很难在原来的设备上玩到。本项目用 Godot 重新编写这些游戏，网页版不用安装，也不用注册。
+按键手机时代的 Java 游戏，现在很难在原来的设备上玩到。本项目用 Godot 重新编写这些游戏，网页版不用安装，也不用注册。移植完成的游戏还可以下载安装。
 
 - 不只是移植：高清重制、修复原版缺陷、优化操作、增加新内容。
 - 手机上有触屏按键，电脑上支持键盘和手柄。
